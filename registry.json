@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T18:56:08.161Z",
+  "generatedAt": "2026-11-29T22:46:50.848Z",
   "topic": "safelight-extension",
-  "count": 141,
+  "count": 145,
   "categories": [
     {
       "slug": "library",
@@ -112,7 +112,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 210
+      "downloads": 212
     },
     {
       "fullName": "OPGERUIMD97/safelight-border",
@@ -269,7 +269,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 166
+      "downloads": 168
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
@@ -363,7 +363,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 119
+      "downloads": 120
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -398,7 +398,7 @@
         ],
         "minAppVersion": "2.5.0"
       },
-      "downloads": 132
+      "downloads": 135
     },
     {
       "fullName": "anthonyreimche/Batch-Tools",
@@ -435,7 +435,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 79
+      "downloads": 80
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
@@ -573,7 +573,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 138
+      "downloads": 139
     },
     {
       "fullName": "anthonyreimche/Colour-Equaliser",
@@ -621,7 +621,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 148
+      "downloads": 149
     },
     {
       "fullName": "anthonyreimche/Colour-Harmonizer",
@@ -668,7 +668,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 132
+      "downloads": 133
     },
     {
       "fullName": "anthonyreimche/Continuous-2D-Color-Editor",
@@ -713,7 +713,7 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 125
+      "downloads": 127
     },
     {
       "fullName": "anthonyreimche/Contrast-Equalizer",
@@ -755,7 +755,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 158
+      "downloads": 160
     },
     {
       "fullName": "anthonyreimche/Custom-Cursors",
@@ -798,7 +798,7 @@
         ],
         "minAppVersion": "2.4.3"
       },
-      "downloads": 70
+      "downloads": 72
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
@@ -848,7 +848,7 @@
         ],
         "minAppVersion": "2.5.4"
       },
-      "downloads": 77
+      "downloads": 79
     },
     {
       "fullName": "anthonyreimche/Darkroom-Amber-Theme",
@@ -973,7 +973,7 @@
         ],
         "minAppVersion": "2.5.1"
       },
-      "downloads": 117
+      "downloads": 118
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -1144,7 +1144,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 116
+      "downloads": 117
     },
     {
       "fullName": "anthonyreimche/Image-Warp",
@@ -1189,7 +1189,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 141
+      "downloads": 143
     },
     {
       "fullName": "anthonyreimche/Ivory-Theme",
@@ -1267,7 +1267,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 135
+      "downloads": 137
     },
     {
       "fullName": "anthonyreimche/Panel-Toggle",
@@ -1313,7 +1313,7 @@
         ],
         "minAppVersion": "2.4.3"
       },
-      "downloads": 82
+      "downloads": 84
     },
     {
       "fullName": "anthonyreimche/Red-Eye-Correction",
@@ -1348,7 +1348,7 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 115
+      "downloads": 116
     },
     {
       "fullName": "anthonyreimche/Scopes",
@@ -1395,7 +1395,7 @@
         ],
         "minAppVersion": "2.5.4"
       },
-      "downloads": 129
+      "downloads": 130
     },
     {
       "fullName": "anthonyreimche/Slate-Theme",
@@ -1509,7 +1509,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 80
+      "downloads": 81
     },
     {
       "fullName": "anthonyreimche/Spektrafilm-Support",
@@ -1551,7 +1551,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 118
+      "downloads": 121
     },
     {
       "fullName": "anthonyreimche/Virtual-Copies",
@@ -1635,7 +1635,7 @@
         ],
         "minAppVersion": "2.4.4"
       },
-      "downloads": 68
+      "downloads": 69
     },
     {
       "fullName": "anthonyreimche/XMP-Tools",
@@ -2212,7 +2212,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 296
+      "downloads": 299
     },
     {
       "fullName": "anthonyreimche/Advanced-Exposure",
@@ -2404,7 +2404,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 316
+      "downloads": 319
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -2445,13 +2445,13 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.0/Batch-Consistency-1.0.0.zip"
+          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.1/Batch-Consistency-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
       "downloads": 3
     },
@@ -2538,13 +2538,13 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.0/Burst-Detection-1.0.0.zip"
+          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.1/Burst-Detection-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.6"
+        "minAppVersion": "3.2.9"
       },
       "downloads": 12
     },
@@ -2771,7 +2771,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 315
+      "downloads": 318
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -3040,7 +3040,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Crop",
@@ -3085,7 +3085,53 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 338
+      "downloads": 341
+    },
+    {
+      "fullName": "anthonyreimche/Demosaic",
+      "description": "Safelight extension: open Bayer RAW files with AMaZE, RCD, LMMSE, VNG4 or a dual demosaic, ported from RawTherapee.",
+      "stars": 0,
+      "createdAt": "2026-11-29T22:43:57Z",
+      "updatedAt": "2026-11-29T22:44:57Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-extension",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Demosaic",
+      "categories": [
+        "detail"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "demosaic",
+        "debayer",
+        "amaze",
+        "rcd",
+        "lmmse",
+        "vng4",
+        "dual demosaic",
+        "bayer",
+        "decoder",
+        "raw"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Demosaic/releases/download/v1.0.0/Demosaic-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.8"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Detail",
@@ -3132,7 +3178,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 303
+      "downloads": 306
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -3181,7 +3227,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 324
+      "downloads": 327
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -3268,7 +3314,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 314
+      "downloads": 317
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -3310,7 +3356,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 316
+      "downloads": 319
     },
     {
       "fullName": "anthonyreimche/Export",
@@ -3359,7 +3405,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 296
+      "downloads": 299
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3685,7 +3731,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 325
+      "downloads": 328
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -3979,7 +4025,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 303
+      "downloads": 306
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -4024,6 +4070,50 @@
       "downloads": 15
     },
     {
+      "fullName": "anthonyreimche/Highlight-Inspection",
+      "description": "Redraws the Develop canvas from the RAW data, not the camera's preview, with shadows and midtones dimmed and the top stops stretched, so you can see what each highlight holds before it clips. View one colour channel at a time and mark clipped pixels in red. A view aid only: it never reaches your edits or exports.",
+      "stars": 0,
+      "createdAt": "2026-11-29T22:44:48Z",
+      "updatedAt": "2026-11-29T22:45:21Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-tone",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Highlight Inspection",
+      "categories": [
+        "workflow"
+      ],
+      "type": null,
+      "keywords": [
+        "highlights",
+        "clipping",
+        "overexposure",
+        "raw",
+        "inspection",
+        "culling",
+        "channels",
+        "overlay"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Highlight-Inspection/releases/download/v1.0.0/Highlight-Inspection-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.9"
+      },
+      "downloads": 0
+    },
+    {
       "fullName": "anthonyreimche/Histogram",
       "description": "Histogram for Safelight",
       "stars": 0,
@@ -4065,7 +4155,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 301
+      "downloads": 304
     },
     {
       "fullName": "anthonyreimche/History",
@@ -4153,7 +4243,7 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 313
+      "downloads": 317
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -4280,15 +4370,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Info/releases/download/v1.1.0/Info-1.1.0.zip"
+          "https://github.com/anthonyreimche/Info/releases/download/v1.1.1/Info-1.1.1.zip"
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 299
+      "downloads": 302
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4376,7 +4466,56 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 129
+      "downloads": 132
+    },
+    {
+      "fullName": "anthonyreimche/Keyframes",
+      "description": "Safelight extension: edit a few keyframes of a time-lapse and blend every frame between them, with holy-grail setting changes evened out.",
+      "stars": 0,
+      "createdAt": "2026-11-29T22:43:43Z",
+      "updatedAt": "2026-11-29T22:44:21Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Keyframes",
+      "categories": [
+        "library"
+      ],
+      "type": "panel",
+      "keywords": [
+        "time-lapse",
+        "timelapse",
+        "keyframe",
+        "keyframes",
+        "interpolate",
+        "blend",
+        "transition",
+        "holy grail",
+        "sequence",
+        "batch"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Batch-Consistency",
+        "anthonyreimche/Library"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Keyframes/releases/download/v1.0.0/Keyframes-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.9"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Keywords",
@@ -4420,7 +4559,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 283
+      "downloads": 286
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
@@ -4516,7 +4655,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 346
+      "downloads": 350
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -4565,7 +4704,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 311
+      "downloads": 315
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -4791,7 +4930,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 344
+      "downloads": 347
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -4972,7 +5111,7 @@
         ],
         "minAppVersion": "3.2.4"
       },
-      "downloads": 299
+      "downloads": 302
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -5287,6 +5426,54 @@
         "minAppVersion": "3.2.0"
       },
       "downloads": 18
+    },
+    {
+      "fullName": "anthonyreimche/Sessions",
+      "description": "Lay a project out as a session for a studio shoot or a trip: Capture, Selects, Output and Trash folders. Move picks to Selects and rejects to the session's Trash with a key, empty the Trash to the Recycle Bin when you're sure, and keep Trash and Output out of the grid until you open them.",
+      "stars": 0,
+      "createdAt": "2026-11-29T22:41:57Z",
+      "updatedAt": "2026-11-29T22:42:57Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Sessions",
+      "categories": [
+        "library"
+      ],
+      "type": "panel",
+      "keywords": [
+        "session",
+        "sessions",
+        "capture",
+        "selects",
+        "output",
+        "trash",
+        "shoot",
+        "studio",
+        "trip",
+        "project folders"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Library"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Sessions/releases/download/v1.0.0/Sessions-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.9"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Sharpen-Edges",
@@ -5745,7 +5932,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 317
+      "downloads": 320
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
@@ -5882,7 +6069,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 303
+      "downloads": 306
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
@@ -5969,7 +6156,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "fullName": "anthonyreimche/White-Balance",
@@ -6017,7 +6204,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 340
+      "downloads": 343
     },
     {
       "fullName": "anthonyreimche/Zones",
