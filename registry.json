@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T18:36:15.271Z",
+  "generatedAt": "2026-11-29T18:40:59.622Z",
   "topic": "safelight-extension",
-  "count": 135,
+  "count": 141,
   "categories": [
     {
       "slug": "library",
@@ -2215,6 +2215,59 @@
       "downloads": 296
     },
     {
+      "fullName": "anthonyreimche/Advanced-Exposure",
+      "description": "Advanced Exposure tools for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-14T05:31:18Z",
+      "updatedAt": "2026-11-29T18:40:07Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline",
+        "safelight-tone"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Advanced Exposure",
+      "categories": [
+        "tone"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "exposure",
+        "ev",
+        "contrast",
+        "highlights",
+        "shadows",
+        "whites",
+        "blacks",
+        "black level",
+        "midtones",
+        "highlight compression",
+        "spot metering",
+        "auto exposure",
+        "expose to the right",
+        "highlight priority",
+        "clipping",
+        "match exposure"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.0.1/Advanced-Exposure-1.0.1.zip"
+        ],
+        "minAppVersion": "3.2.8"
+      },
+      "downloads": 4
+    },
+    {
       "fullName": "anthonyreimche/Advanced-Layouts",
       "description": "Advanced Layouts for Safelight",
       "stars": 0,
@@ -2987,7 +3040,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 0
+      "downloads": 1
     },
     {
       "fullName": "anthonyreimche/Crop",
@@ -4103,6 +4156,52 @@
       "downloads": 313
     },
     {
+      "fullName": "anthonyreimche/Immich-Web-Folders",
+      "description": "Immich support for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-14T01:42:43Z",
+      "updatedAt": "2026-11-29T18:40:08Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Immich Web Folders",
+      "categories": [
+        "library"
+      ],
+      "type": "panel",
+      "keywords": [
+        "immich",
+        "web folders",
+        "albums",
+        "self-hosted",
+        "server",
+        "remote",
+        "library",
+        "cloud"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Folders"
+      ],
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.1.0/Immich-Web-Folders-1.1.0.zip"
+        ],
+        "minAppVersion": "3.2.5"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Impulse-Noise-Reduction",
       "description": "Impulse Noise Reduction for Safelight",
       "stars": 0,
@@ -5054,6 +5153,50 @@
       "downloads": 25
     },
     {
+      "fullName": "anthonyreimche/Retinex",
+      "description": "Retinex for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-15T01:03:53Z",
+      "updatedAt": "2026-11-29T18:40:09Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline",
+        "safelight-tone"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Retinex",
+      "categories": [
+        "tone"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "retinex",
+        "haze",
+        "dehaze",
+        "dynamic range",
+        "tone mapping",
+        "local contrast",
+        "transmission"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Retinex/releases/download/v1.0.2/Retinex-1.0.2.zip"
+        ],
+        "minAppVersion": "3.2.5"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Saturation-and-Density",
       "description": "Saturation and Density for Safelight",
       "stars": 0,
@@ -5144,6 +5287,93 @@
         "minAppVersion": "3.2.0"
       },
       "downloads": 18
+    },
+    {
+      "fullName": "anthonyreimche/Sharpen-Edges",
+      "description": "Sharpen Edges for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-11T04:34:53Z",
+      "updatedAt": "2026-11-29T18:40:10Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Sharpen Edges",
+      "categories": [
+        "detail"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "sharpen",
+        "sharpening",
+        "edges",
+        "clarity",
+        "detail",
+        "lab",
+        "display-referred"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Sharpen-Edges/releases/download/v1.0.2/Sharpen-Edges-1.0.2.zip"
+        ],
+        "minAppVersion": "3.2.2"
+      },
+      "downloads": 3
+    },
+    {
+      "fullName": "anthonyreimche/Sharpen-Microcontrast",
+      "description": "Sharpen Microcontrast for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-11T04:41:52Z",
+      "updatedAt": "2026-11-29T18:40:11Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Sharpen Microcontrast",
+      "categories": [
+        "detail"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "sharpen",
+        "microcontrast",
+        "clarity",
+        "detail",
+        "local contrast",
+        "texture"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.2",
+        "tag": "v1.0.2",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Sharpen-Microcontrast/releases/download/v1.0.2/Sharpen-Microcontrast-1.0.2.zip"
+        ],
+        "minAppVersion": "3.2.2"
+      },
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Skin-Tone-Brush",
@@ -5430,6 +5660,48 @@
         "minAppVersion": "3.2.6"
       },
       "downloads": 10
+    },
+    {
+      "fullName": "anthonyreimche/Texture-Brushes",
+      "description": "Texture Brushes for Safelight",
+      "stars": 0,
+      "createdAt": "2026-11-14T05:16:55Z",
+      "updatedAt": "2026-11-29T18:40:11Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-look",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Texture Brushes",
+      "categories": [
+        "look"
+      ],
+      "type": "panel",
+      "keywords": [
+        "safelight-extension",
+        "brush",
+        "texture",
+        "fog",
+        "clouds",
+        "abr"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Texture-Brushes/releases/download/v1.0.1/Texture-Brushes-1.0.1.zip"
+        ],
+        "minAppVersion": "3.2.5"
+      },
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Tone-Curve",
