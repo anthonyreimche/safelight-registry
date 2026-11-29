@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T22:46:50.848Z",
+  "generatedAt": "2026-11-29T23:04:28.274Z",
   "topic": "safelight-extension",
   "count": 145,
   "categories": [
@@ -2453,7 +2453,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 3
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Blur-Reduction",
@@ -2546,7 +2546,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 12
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
@@ -3131,7 +3131,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Detail",
@@ -4111,7 +4111,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 0
+      "downloads": 1
     },
     {
       "fullName": "anthonyreimche/Histogram",
@@ -4378,7 +4378,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 302
+      "downloads": 304
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4515,7 +4515,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Keywords",
@@ -4606,7 +4606,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 19
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Library",
@@ -5059,11 +5059,11 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Pixel-Shift-Merge/releases/download/v1.0.1/Pixel-Shift-Merge-1.0.1.zip"
+          "https://github.com/anthonyreimche/Pixel-Shift-Merge/releases/download/v1.0.2/Pixel-Shift-Merge-1.0.2.zip"
         ],
         "minAppVersion": "3.2.8"
       },
@@ -5473,7 +5473,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Sharpen-Edges",
@@ -5888,7 +5888,7 @@
         ],
         "minAppVersion": "3.2.5"
       },
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Tone-Curve",
