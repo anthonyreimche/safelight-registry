@@ -129,6 +129,7 @@
     { "repo": "anthonyreimche/Snapshots", "version": "1.0.1", "commit": "5cc39ec471b25ff8f2f5b5374d7d7c6b9c926c3a" },
     { "repo": "anthonyreimche/Social-Export", "version": "1.0.0", "commit": "9f8ae1a8106ca28d29beda4d196398087552b40e" },
     { "repo": "anthonyreimche/Soft-Proofing", "version": "1.0.2", "commit": "e31a11ed619ab9e8cc5cc7f393e3c0b5fc28a0f5" },
+    { "repo": "anthonyreimche/Stacking-Tools", "version": "2.7.4", "commit": "28ec074d2c97b7c9d67ff1e852a813ad81435e32" },
     { "repo": "anthonyreimche/Studio-Collab", "version": "1.0.1", "commit": "9fb089d2621828250b551c6c5237b0ea65738086" },
     { "repo": "anthonyreimche/Terminal", "version": "1.1.0", "commit": "4f0c95036c16d191e322149623fe16ea6f8e2a62" },
     { "repo": "anthonyreimche/Wavelet-Decompose", "version": "1.0.1", "commit": "2b75705bf5a4f10184bfa0ab1c221c478a58dada" },
