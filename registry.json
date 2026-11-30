@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T23:04:28.274Z",
+  "generatedAt": "2026-11-30T01:17:11.539Z",
   "topic": "safelight-extension",
-  "count": 145,
+  "count": 146,
   "categories": [
     {
       "slug": "library",
@@ -521,15 +521,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
+        "version": "1.0.4",
+        "tag": "v1.0.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Collections/releases/download/v1.0.3/Collections-1.0.3.zip"
+          "https://github.com/anthonyreimche/Collections/releases/download/v1.0.4/Collections-1.0.4.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 104
+      "downloads": 106
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -2847,23 +2847,26 @@
         "lut",
         "colour checker",
         "color checker",
+        "colour calibration",
+        "color calibration",
         "colour grading",
         "film look",
         "lab",
-        "profile"
+        "profile",
+        "scene-referred"
       ],
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "2.0.0",
+        "tag": "v2.0.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v1.0.1/Colour-Look-Up-Table-1.0.1.zip"
+          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.0/Colour-Look-Up-Table-2.0.0.zip"
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 6
+      "downloads": 7
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
@@ -5067,7 +5070,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 8
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Presets",
@@ -5607,6 +5610,51 @@
         "minAppVersion": "3.2.8"
       },
       "downloads": 17
+    },
+    {
+      "fullName": "anthonyreimche/Sky-Replacement",
+      "description": "Swap the sky for one from your own library. Sky Replacement finds the sky and any water in the photo, places the new sky on the horizon, carries it into reflections, and relights the rest of the scene toward the new sky's brightness and colour.",
+      "stars": 0,
+      "createdAt": "2026-11-29T23:39:37Z",
+      "updatedAt": "2026-11-29T23:40:28Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-look",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Sky Replacement",
+      "categories": [
+        "look"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "sky replacement",
+        "sky swap",
+        "sky",
+        "reflection",
+        "water",
+        "relight",
+        "landscape",
+        "segmentation"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.1",
+        "tag": "v1.0.1",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.0.1/Sky-Replacement-1.0.1.zip"
+        ],
+        "minAppVersion": "3.2.8"
+      },
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Snapshots",
