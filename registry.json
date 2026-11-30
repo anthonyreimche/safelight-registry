@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T04:56:04.431Z",
+  "generatedAt": "2026-11-30T09:59:40.469Z",
   "topic": "safelight-extension",
-  "count": 147,
+  "count": 145,
   "categories": [
     {
       "slug": "library",
@@ -142,15 +142,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "2.8.2",
-        "tag": "v2.8.2",
+        "version": "2.8.3",
+        "tag": "v2.8.3",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-border/releases/download/v2.8.2/safelight-border-2.8.2.zip"
+          "https://github.com/OPGERUIMD97/safelight-border/releases/download/v2.8.3/safelight-border-2.8.3.zip"
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 38
+      "downloads": 41
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -318,7 +318,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 115
+      "downloads": 116
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
@@ -482,7 +482,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 46
+      "downloads": 47
     },
     {
       "fullName": "anthonyreimche/Collections",
@@ -529,7 +529,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 107
+      "downloads": 108
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -1746,43 +1746,6 @@
       "downloads": 8
     },
     {
-      "fullName": "OPGERUIMD97/safelight-exif-plus",
-      "description": "Discontinued. Image Information (OPGERUIMD97/safelight-image-info) includes this panel.",
-      "stars": 1,
-      "createdAt": "2026-06-15T14:40:00Z",
-      "updatedAt": "2026-11-25T22:20:27Z",
-      "topics": [
-        "safelight-extension",
-        "safelight-panel"
-      ],
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193993686?v=4",
-      "thumbnail": {
-        "url": "https://avatars.githubusercontent.com/u/193993686?v=4",
-        "custom": false
-      },
-      "name": "EXIF Plus",
-      "categories": [
-        "metadata"
-      ],
-      "type": "panel",
-      "keywords": [],
-      "screenshots": [],
-      "deprecated": {
-        "replacedBy": "OPGERUIMD97/safelight-image-info",
-        "message": "Image Information now includes this panel."
-      },
-      "worksWith": [],
-      "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
-        "from": "release",
-        "zips": [
-          "https://github.com/OPGERUIMD97/safelight-exif-plus/releases/download/v1.0.1/safelight-exif-plus-1.0.1.zip"
-        ]
-      },
-      "downloads": 3
-    },
-    {
       "fullName": "OPGERUIMD97/safelight-graphite-separated",
       "description": "Cool graphite theme for Safelight. Blue-grey headers, a cyan accent, a teal slider and a cooler grey around the photo.",
       "stars": 1,
@@ -1845,11 +1808,11 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.3",
-        "tag": "v1.1.3",
+        "version": "1.1.4",
+        "tag": "v1.1.4",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.1.3/safelight-image-info-1.1.3.zip"
+          "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.1.4/safelight-image-info-1.1.4.zip"
         ]
       },
       "downloads": 4
@@ -1885,11 +1848,11 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-inspect/releases/download/v1.0.0/safelight-inspect-1.0.0.zip"
+          "https://github.com/OPGERUIMD97/safelight-inspect/releases/download/v1.0.1/safelight-inspect-1.0.1.zip"
         ],
         "minAppVersion": "3.2.6"
       },
@@ -1924,11 +1887,11 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-lights-out/releases/download/v1.0.1/safelight-lights-out-1.0.1.zip"
+          "https://github.com/OPGERUIMD97/safelight-lights-out/releases/download/v1.0.2/safelight-lights-out-1.0.2.zip"
         ],
         "minAppVersion": "3.2.0"
       },
@@ -1967,11 +1930,11 @@
         "OPGERUIMD97/safelight-print"
       ],
       "latest": {
-        "version": "3.0.1",
-        "tag": "v3.0.1",
+        "version": "3.0.2",
+        "tag": "v3.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-mat-frame/releases/download/v3.0.1/safelight-mat-frame-3.0.1.zip"
+          "https://github.com/OPGERUIMD97/safelight-mat-frame/releases/download/v3.0.2/safelight-mat-frame-3.0.2.zip"
         ],
         "minAppVersion": "2.6.0"
       },
@@ -2047,51 +2010,15 @@
         "OPGERUIMD97/safelight-mat-frame"
       ],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.1.1/safelight-print-1.1.1.zip"
+          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.1.2/safelight-print-1.1.2.zip"
         ],
         "minAppVersion": "2.6.0"
       },
       "downloads": 2
-    },
-    {
-      "fullName": "OPGERUIMD97/safelight-print-mat",
-      "description": "DISCONTINUED — use OPGERUIMD97/safelight-mat-frame (Framing / Border)",
-      "stars": 1,
-      "createdAt": "2026-06-24T10:00:38Z",
-      "updatedAt": "2026-11-25T22:20:22Z",
-      "topics": [
-        "safelight-extension"
-      ],
-      "avatarUrl": "https://avatars.githubusercontent.com/u/193993686?v=4",
-      "thumbnail": {
-        "url": "https://avatars.githubusercontent.com/u/193993686?v=4",
-        "custom": false
-      },
-      "name": "Print Mat",
-      "categories": [
-        "export"
-      ],
-      "type": null,
-      "keywords": [],
-      "screenshots": [],
-      "deprecated": {
-        "replacedBy": "OPGERUIMD97/safelight-mat-frame",
-        "message": "Mats and frames are now in Framing / Border. Use Import Print Mat for your templates."
-      },
-      "worksWith": [],
-      "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
-        "from": "release",
-        "zips": [
-          "https://github.com/OPGERUIMD97/safelight-print-mat/releases/download/v1.3.0/safelight-print-mat-1.3.0.zip"
-        ]
-      },
-      "downloads": 1
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2117,11 +2044,11 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-watermark/releases/download/v1.3.0/safelight-watermark-1.3.0.zip"
+          "https://github.com/OPGERUIMD97/safelight-watermark/releases/download/v1.3.1/safelight-watermark-1.3.1.zip"
         ],
         "minAppVersion": "3.2.6"
       },
@@ -3088,7 +3015,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 344
+      "downloads": 345
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -3274,7 +3201,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 40
+      "downloads": 41
     },
     {
       "fullName": "anthonyreimche/Edit-History",
@@ -3317,7 +3244,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 320
+      "downloads": 321
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -3408,7 +3335,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 302
+      "downloads": 303
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3457,7 +3384,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 13
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Exposure-Histogram",
@@ -3896,7 +3823,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 17
+      "downloads": 18
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
@@ -4028,7 +3955,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 309
+      "downloads": 310
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -4201,7 +4128,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 35
+      "downloads": 36
     },
     {
       "fullName": "anthonyreimche/HSL",
@@ -4381,7 +4308,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 307
+      "downloads": 308
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4885,7 +4812,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 23
+      "downloads": 24
     },
     {
       "fullName": "anthonyreimche/Masking",
@@ -4933,7 +4860,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 350
+      "downloads": 351
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -4979,7 +4906,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 24
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
@@ -5846,7 +5773,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Studio-Collab",
@@ -6168,7 +6095,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 309
+      "downloads": 310
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
