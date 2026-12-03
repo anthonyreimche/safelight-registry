@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:45:17.231Z",
+  "generatedAt": "2026-12-03T12:58:24.374Z",
   "topic": "safelight-extension",
-  "count": 145,
+  "count": 146,
   "categories": [
     {
       "slug": "library",
@@ -112,7 +112,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 233
+      "downloads": 240
     },
     {
       "fullName": "OPGERUIMD97/safelight-border",
@@ -150,7 +150,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 43
+      "downloads": 44
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -228,7 +228,7 @@
           "https://github.com/anthonyreimche/3rd-Party-Preset-Tools/releases/download/v1.1.3/3rd-Party-Preset-Tools-1.1.3.zip"
         ]
       },
-      "downloads": 72
+      "downloads": 77
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
@@ -269,7 +269,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 186
+      "downloads": 199
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
@@ -310,15 +310,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.4.0",
-        "tag": "v1.4.0",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Exif-Tools/releases/download/v1.4.0/Advanced-Exif-Tools-1.4.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Exif-Tools/releases/download/v1.4.1/Advanced-Exif-Tools-1.4.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 119
+      "downloads": 125
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
@@ -355,15 +355,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.3.0/Advanced-Library-Sort-1.3.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.3.1/Advanced-Library-Sort-1.3.1.zip"
         ],
-        "minAppVersion": "3.2.6"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 124
+      "downloads": 130
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -398,7 +398,7 @@
         ],
         "minAppVersion": "2.5.0"
       },
-      "downloads": 148
+      "downloads": 160
     },
     {
       "fullName": "anthonyreimche/Batch-Tools",
@@ -427,15 +427,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.4.1",
-        "tag": "v1.4.1",
+        "version": "1.4.2",
+        "tag": "v1.4.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.1/Batch-Tools-1.4.1.zip"
+          "https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.2/Batch-Tools-1.4.2.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 83
+      "downloads": 88
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
@@ -474,15 +474,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/BW-Tools/releases/download/v1.2.0/BW-Tools-1.2.0.zip"
+          "https://github.com/anthonyreimche/BW-Tools/releases/download/v1.2.1/BW-Tools-1.2.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 49
+      "downloads": 51
     },
     {
       "fullName": "anthonyreimche/Collections",
@@ -521,15 +521,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.4",
-        "tag": "v1.0.4",
+        "version": "1.0.5",
+        "tag": "v1.0.5",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Collections/releases/download/v1.0.4/Collections-1.0.4.zip"
+          "https://github.com/anthonyreimche/Collections/releases/download/v1.0.5/Collections-1.0.5.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 113
+      "downloads": 119
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -572,7 +572,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 154
+      "downloads": 168
     },
     {
       "fullName": "anthonyreimche/Colour-Equaliser",
@@ -591,14 +591,12 @@
         "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
         "custom": false
       },
-      "name": "Colour Equaliser",
+      "name": "Colour Equalizer",
       "categories": [
         "color"
       ],
       "type": "pipeline",
       "keywords": [
-        "ansel",
-        "darktable",
         "colour-equaliser",
         "color-equalizer",
         "color-zones",
@@ -612,15 +610,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.2.0/Colour-Equaliser-1.2.0.zip"
+          "https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.2.1/Colour-Equaliser-1.2.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 162
+      "downloads": 173
     },
     {
       "fullName": "anthonyreimche/Colour-Harmonizer",
@@ -666,7 +664,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 145
+      "downloads": 158
     },
     {
       "fullName": "anthonyreimche/Continuous-2D-Color-Editor",
@@ -711,7 +709,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 138
+      "downloads": 149
     },
     {
       "fullName": "anthonyreimche/Contrast-Equalizer",
@@ -732,7 +730,6 @@
       "categories": [],
       "type": "pipeline",
       "keywords": [
-        "darktable",
         "contrast-equalizer",
         "wavelet",
         "atrous",
@@ -745,15 +742,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "2.2.2",
-        "tag": "v2.2.2",
+        "version": "2.2.3",
+        "tag": "v2.2.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.2.2/Contrast-Equalizer-2.2.2.zip"
+          "https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.2.3/Contrast-Equalizer-2.2.3.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 176
+      "downloads": 186
     },
     {
       "fullName": "anthonyreimche/Custom-Cursors",
@@ -796,7 +793,7 @@
         ],
         "minAppVersion": "2.4.3"
       },
-      "downloads": 77
+      "downloads": 82
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
@@ -838,15 +835,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.0.1/Custom-Input-Styling-1.0.1.zip"
+          "https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.0.2/Custom-Input-Styling-1.0.2.zip"
         ],
-        "minAppVersion": "2.5.4"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 83
+      "downloads": 90
     },
     {
       "fullName": "anthonyreimche/Darkroom-Amber-Theme",
@@ -926,7 +923,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 104
+      "downloads": 112
     },
     {
       "fullName": "anthonyreimche/Filmstrip",
@@ -971,7 +968,7 @@
         ],
         "minAppVersion": "2.5.1"
       },
-      "downloads": 127
+      "downloads": 134
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -1051,7 +1048,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 30
+      "downloads": 32
     },
     {
       "fullName": "anthonyreimche/Hierarchical-Keywording",
@@ -1099,7 +1096,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 103
+      "downloads": 108
     },
     {
       "fullName": "anthonyreimche/Image-Comparison-Tools",
@@ -1134,15 +1131,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.1/Image-Comparison-Tools-1.1.1.zip"
+          "https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.2/Image-Comparison-Tools-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 123
+      "downloads": 128
     },
     {
       "fullName": "anthonyreimche/Image-Warp",
@@ -1187,7 +1184,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 155
+      "downloads": 166
     },
     {
       "fullName": "anthonyreimche/Ivory-Theme",
@@ -1265,7 +1262,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 149
+      "downloads": 158
     },
     {
       "fullName": "anthonyreimche/Panel-Toggle",
@@ -1303,15 +1300,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.0.1/Panel-Toggle-1.0.1.zip"
+          "https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.1.0/Panel-Toggle-1.1.0.zip"
         ],
-        "minAppVersion": "2.4.3"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 89
+      "downloads": 96
     },
     {
       "fullName": "anthonyreimche/Red-Eye-Correction",
@@ -1346,7 +1343,7 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 126
+      "downloads": 132
     },
     {
       "fullName": "anthonyreimche/Scopes",
@@ -1393,7 +1390,7 @@
         ],
         "minAppVersion": "2.5.4"
       },
-      "downloads": 143
+      "downloads": 154
     },
     {
       "fullName": "anthonyreimche/Slate-Theme",
@@ -1507,7 +1504,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 85
+      "downloads": 90
     },
     {
       "fullName": "anthonyreimche/Spektrafilm-Support",
@@ -1549,7 +1546,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 130
+      "downloads": 137
     },
     {
       "fullName": "anthonyreimche/Virtual-Copies",
@@ -1592,7 +1589,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 99
+      "downloads": 107
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
@@ -1633,7 +1630,7 @@
         ],
         "minAppVersion": "3.2.5"
       },
-      "downloads": 73
+      "downloads": 76
     },
     {
       "fullName": "anthonyreimche/XMP-Tools",
@@ -1674,7 +1671,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 26
+      "downloads": 30
     },
     {
       "fullName": "oatbiscuit/safelight-theme-catppuccin-mocha",
@@ -1813,7 +1810,7 @@
           "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.1.4/safelight-image-info-1.1.4.zip"
         ]
       },
-      "downloads": 6
+      "downloads": 7
     },
     {
       "fullName": "OPGERUIMD97/safelight-inspect",
@@ -1936,7 +1933,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "fullName": "OPGERUIMD97/safelight-orange-dashboard",
@@ -1975,7 +1972,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "OPGERUIMD97/safelight-print",
@@ -2016,7 +2013,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 4
+      "downloads": 5
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2088,15 +2085,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
+        "version": "1.0.4",
+        "tag": "v1.0.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/3D-Colorimetric-Film/releases/download/v1.0.3/3D-Colorimetric-Film-1.0.3.zip"
+          "https://github.com/anthonyreimche/3D-Colorimetric-Film/releases/download/v1.0.4/3D-Colorimetric-Film-1.0.4.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 24
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/Accessibility",
@@ -2137,7 +2134,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 330
+      "downloads": 349
     },
     {
       "fullName": "anthonyreimche/Advanced-Exposure",
@@ -2182,15 +2179,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.0.1/Advanced-Exposure-1.0.1.zip"
+          "https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.0.2/Advanced-Exposure-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 6
+      "downloads": 8
     },
     {
       "fullName": "anthonyreimche/Advanced-Layouts",
@@ -2226,15 +2223,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.0.1/Advanced-Layouts-1.0.1.zip"
+          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.0.2/Advanced-Layouts-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.6"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -2271,15 +2268,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Base-Curve/releases/download/v1.0.0/Base-Curve-1.0.0.zip"
+          "https://github.com/anthonyreimche/Base-Curve/releases/download/v1.0.1/Base-Curve-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 10
+      "downloads": 13
     },
     {
       "fullName": "anthonyreimche/Basic",
@@ -2329,7 +2326,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 351
+      "downloads": 372
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -2370,15 +2367,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.1/Batch-Consistency-1.0.1.zip"
+          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.2/Batch-Consistency-1.0.2.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 5
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Blur-Reduction",
@@ -2415,15 +2412,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Blur-Reduction/releases/download/v1.0.2/Blur-Reduction-1.0.2.zip"
+          "https://github.com/anthonyreimche/Blur-Reduction/releases/download/v1.0.3/Blur-Reduction-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/Burst-Detection",
@@ -2463,15 +2460,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.1/Burst-Detection-1.0.1.zip"
+          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.2/Burst-Detection-1.0.2.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
@@ -2514,7 +2511,7 @@
         ],
         "minAppVersion": "3.1.0"
       },
-      "downloads": 13
+      "downloads": 16
     },
     {
       "fullName": "anthonyreimche/Card-Ingest",
@@ -2554,15 +2551,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.0.0/Card-Ingest-1.0.0.zip"
+          "https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.1.0/Card-Ingest-1.1.0.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Channel-Mixer",
@@ -2606,7 +2603,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 24
+      "downloads": 26
     },
     {
       "fullName": "anthonyreimche/Clipping-Warning",
@@ -2643,15 +2640,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.0/Clipping-Warning-1.0.0.zip"
+          "https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.1/Clipping-Warning-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 3
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Color-Grading",
@@ -2687,15 +2684,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.1.1",
-        "tag": "v3.1.1",
+        "version": "3.1.2",
+        "tag": "v3.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Color-Grading/releases/download/v3.1.1/Color-Grading-3.1.1.zip"
+          "https://github.com/anthonyreimche/Color-Grading/releases/download/v3.1.2/Color-Grading-3.1.2.zip"
         ],
-        "minAppVersion": "3.2.1"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 347
+      "downloads": 364
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -2740,7 +2737,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 31
+      "downloads": 33
     },
     {
       "fullName": "anthonyreimche/Colour-Look-Up-Table",
@@ -2781,15 +2778,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "2.0.0",
-        "tag": "v2.0.0",
+        "version": "2.0.1",
+        "tag": "v2.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.0/Colour-Look-Up-Table-2.0.0.zip"
+          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.1/Colour-Look-Up-Table-2.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 8
+      "downloads": 9
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
@@ -2825,15 +2822,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.1.1/Colour-Mapping-1.1.1.zip"
+          "https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.1.2/Colour-Mapping-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "anthonyreimche/Colour-Zones",
@@ -2858,7 +2855,6 @@
       ],
       "type": "pipeline",
       "keywords": [
-        "darktable",
         "color zones",
         "colour zones",
         "hue",
@@ -2871,15 +2867,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.0.1/Colour-Zones-1.0.1.zip"
+          "https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.0.2/Colour-Zones-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 22
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/Contrast-and-Texture",
@@ -2910,21 +2906,20 @@
         "detail",
         "shadows",
         "highlights",
-        "scene-referred",
-        "darktable"
+        "scene-referred"
       ],
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.6",
-        "tag": "v1.0.6",
+        "version": "1.0.7",
+        "tag": "v1.0.7",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Contrast-and-Texture/releases/download/v1.0.6/Contrast-and-Texture-1.0.6.zip"
+          "https://github.com/anthonyreimche/Contrast-and-Texture/releases/download/v1.0.7/Contrast-and-Texture-1.0.7.zip"
         ],
-        "minAppVersion": "3.2.2"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 46
+      "downloads": 47
     },
     {
       "fullName": "anthonyreimche/Control-Points",
@@ -2958,15 +2953,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Control-Points/releases/download/v1.0.0/Control-Points-1.0.0.zip"
+          "https://github.com/anthonyreimche/Control-Points/releases/download/v1.0.1/Control-Points-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 5
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Crop",
@@ -3003,15 +2998,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.2.0",
-        "tag": "v3.2.0",
+        "version": "3.2.1",
+        "tag": "v3.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Crop/releases/download/v3.2.0/Crop-3.2.0.zip"
+          "https://github.com/anthonyreimche/Crop/releases/download/v3.2.1/Crop-3.2.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 373
+      "downloads": 390
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -3057,7 +3052,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 6
+      "downloads": 7
     },
     {
       "fullName": "anthonyreimche/Detail",
@@ -3104,7 +3099,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 340
+      "downloads": 362
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -3153,7 +3148,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 367
+      "downloads": 384
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -3189,15 +3184,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.3",
-        "tag": "v1.1.3",
+        "version": "1.1.4",
+        "tag": "v1.1.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Developer-Tools/releases/download/v1.1.3/Developer-Tools-1.1.3.zip"
+          "https://github.com/anthonyreimche/Developer-Tools/releases/download/v1.1.4/Developer-Tools-1.1.4.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 41
+      "downloads": 42
     },
     {
       "fullName": "anthonyreimche/Edit-History",
@@ -3240,7 +3235,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 348
+      "downloads": 368
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -3282,7 +3277,7 @@
         ],
         "minAppVersion": "3.2.1"
       },
-      "downloads": 350
+      "downloads": 370
     },
     {
       "fullName": "anthonyreimche/Export",
@@ -3323,15 +3318,15 @@
         "anthonyreimche/Export-Recipes"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.2.0",
+        "tag": "v1.2.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Export/releases/download/v1.1.0/Export-1.1.0.zip"
+          "https://github.com/anthonyreimche/Export/releases/download/v1.2.0/Export-1.2.0.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 330
+      "downloads": 346
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3372,15 +3367,15 @@
         "anthonyreimche/Export"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.1.0/Export-Recipes-1.1.0.zip"
+          "https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.1.1/Export-Recipes-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/Exposure-Histogram",
@@ -3416,15 +3411,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Exposure-Histogram/releases/download/v1.0.1/Exposure-Histogram-1.0.1.zip"
+          "https://github.com/anthonyreimche/Exposure-Histogram/releases/download/v1.0.2/Exposure-Histogram-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 21
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Film-Look",
@@ -3463,15 +3458,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Film-Look/releases/download/v1.0.1/Film-Look-1.0.1.zip"
+          "https://github.com/anthonyreimche/Film-Look/releases/download/v1.0.2/Film-Look-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.2"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "anthonyreimche/Film-Negative",
@@ -3511,15 +3506,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Film-Negative/releases/download/v1.0.1/Film-Negative-1.0.1.zip"
+          "https://github.com/anthonyreimche/Film-Negative/releases/download/v1.0.2/Film-Negative-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 5
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Flat-Field-and-Dark-Frame",
@@ -3559,15 +3554,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Flat-Field-and-Dark-Frame/releases/download/v1.0.2/Flat-Field-and-Dark-Frame-1.0.2.zip"
+          "https://github.com/anthonyreimche/Flat-Field-and-Dark-Frame/releases/download/v1.0.3/Flat-Field-and-Dark-Frame-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 19
+      "downloads": 21
     },
     {
       "fullName": "anthonyreimche/Focus-Mask",
@@ -3604,15 +3599,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Focus-Mask/releases/download/v1.0.1/Focus-Mask-1.0.1.zip"
+          "https://github.com/anthonyreimche/Focus-Mask/releases/download/v1.0.2/Focus-Mask-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 27
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Folders",
@@ -3640,7 +3635,7 @@
         "folders",
         "folder tree",
         "project",
-        "organise",
+        "organize",
         "move",
         "rename"
       ],
@@ -3649,15 +3644,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Folders/releases/download/v1.1.1/Folders-1.1.1.zip"
+          "https://github.com/anthonyreimche/Folders/releases/download/v1.1.2/Folders-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 357
+      "downloads": 373
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -3690,15 +3685,15 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Fuzzy-Select/releases/download/v1.0.0/Fuzzy-Select-1.0.0.zip"
+          "https://github.com/anthonyreimche/Fuzzy-Select/releases/download/v1.0.1/Fuzzy-Select-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 6
+      "downloads": 9
     },
     {
       "fullName": "anthonyreimche/Glass-Theme",
@@ -3769,15 +3764,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
+        "version": "1.0.4",
+        "tag": "v1.0.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Glow/releases/download/v1.0.3/Glow-1.0.3.zip"
+          "https://github.com/anthonyreimche/Glow/releases/download/v1.0.4/Glow-1.0.4.zip"
         ],
-        "minAppVersion": "3.1.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 21
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/GMIC",
@@ -3819,7 +3814,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 18
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
@@ -3854,15 +3849,15 @@
         "anthonyreimche/Map"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/GPS-Track/releases/download/v1.0.1/GPS-Track-1.0.1.zip"
+          "https://github.com/anthonyreimche/GPS-Track/releases/download/v1.0.2/GPS-Track-1.0.2.zip"
         ],
-        "minAppVersion": "3.0.1"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 13
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Graduated-Density",
@@ -3899,15 +3894,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Graduated-Density/releases/download/v1.1.1/Graduated-Density-1.1.1.zip"
+          "https://github.com/anthonyreimche/Graduated-Density/releases/download/v1.1.2/Graduated-Density-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 15
+      "downloads": 18
     },
     {
       "fullName": "anthonyreimche/Heal",
@@ -3951,7 +3946,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 337
+      "downloads": 353
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -3993,7 +3988,7 @@
         ],
         "minAppVersion": "3.2.3"
       },
-      "downloads": 17
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Highlight-Inspection",
@@ -4029,15 +4024,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Highlight-Inspection/releases/download/v1.0.0/Highlight-Inspection-1.0.0.zip"
+          "https://github.com/anthonyreimche/Highlight-Inspection/releases/download/v1.0.1/Highlight-Inspection-1.0.1.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 1
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Histogram",
@@ -4073,15 +4068,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Histogram/releases/download/v1.0.2/Histogram-1.0.2.zip"
+          "https://github.com/anthonyreimche/Histogram/releases/download/v1.0.3/Histogram-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 335
+      "downloads": 351
     },
     {
       "fullName": "anthonyreimche/History",
@@ -4116,15 +4111,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "1.2.1",
-        "tag": "v1.2.1",
+        "version": "1.2.2",
+        "tag": "v1.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/History/releases/download/v1.2.1/History-1.2.1.zip"
+          "https://github.com/anthonyreimche/History/releases/download/v1.2.2/History-1.2.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 38
+      "downloads": 40
     },
     {
       "fullName": "anthonyreimche/HSL",
@@ -4169,7 +4164,7 @@
         ],
         "minAppVersion": "3.2.7"
       },
-      "downloads": 347
+      "downloads": 368
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -4207,15 +4202,15 @@
         "anthonyreimche/Folders"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.1.0/Immich-Web-Folders-1.1.0.zip"
+          "https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.1.1/Immich-Web-Folders-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.5"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 2
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Impulse-Noise-Reduction",
@@ -4259,7 +4254,7 @@
         ],
         "minAppVersion": "3.2.2"
       },
-      "downloads": 19
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Info",
@@ -4296,15 +4291,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Info/releases/download/v1.1.1/Info-1.1.1.zip"
+          "https://github.com/anthonyreimche/Info/releases/download/v1.1.2/Info-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 338
+      "downloads": 356
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4342,15 +4337,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.1/Input-Colour-Profiles-1.0.1.zip"
+          "https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.2/Input-Colour-Profiles-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.4"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 18
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/JPG-Tone-Match",
@@ -4392,7 +4387,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 145
+      "downloads": 155
     },
     {
       "fullName": "anthonyreimche/Keyframes",
@@ -4433,15 +4428,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Keyframes/releases/download/v1.0.0/Keyframes-1.0.0.zip"
+          "https://github.com/anthonyreimche/Keyframes/releases/download/v1.0.1/Keyframes-1.0.1.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 2
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Keywords",
@@ -4477,15 +4472,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Keywords/releases/download/v1.0.1/Keywords-1.0.1.zip"
+          "https://github.com/anthonyreimche/Keywords/releases/download/v1.0.2/Keywords-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 310
+      "downloads": 323
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
@@ -4524,15 +4519,15 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.1.0/Lens-Blur-1.1.0.zip"
+          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.1.1/Lens-Blur-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 21
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/Library",
@@ -4581,7 +4576,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 386
+      "downloads": 409
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -4622,15 +4617,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.1.0/Library-Filters-1.1.0.zip"
+          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.1.1/Library-Filters-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.6"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 342
+      "downloads": 355
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -4674,7 +4669,7 @@
         ],
         "minAppVersion": "3.2.4"
       },
-      "downloads": 29
+      "downloads": 31
     },
     {
       "fullName": "anthonyreimche/LUT-Tools",
@@ -4712,15 +4707,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.3",
-        "tag": "v1.0.3",
+        "version": "1.0.4",
+        "tag": "v1.0.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/LUT-Tools/releases/download/v1.0.3/LUT-Tools-1.0.3.zip"
+          "https://github.com/anthonyreimche/LUT-Tools/releases/download/v1.0.4/LUT-Tools-1.0.4.zip"
         ],
-        "minAppVersion": "3.2.4"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 26
+      "downloads": 27
     },
     {
       "fullName": "anthonyreimche/Magnifier-Loupe",
@@ -4756,15 +4751,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.0.1/Magnifier-Loupe-1.0.1.zip"
+          "https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.0.2/Magnifier-Loupe-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 15
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Map",
@@ -4800,15 +4795,15 @@
         "anthonyreimche/GPS-Track"
       ],
       "latest": {
-        "version": "2.1.0",
-        "tag": "v2.1.0",
+        "version": "2.1.1",
+        "tag": "v2.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Map/releases/download/v2.1.0/Map-2.1.0.zip"
+          "https://github.com/anthonyreimche/Map/releases/download/v2.1.1/Map-2.1.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 25
+      "downloads": 26
     },
     {
       "fullName": "anthonyreimche/Masking",
@@ -4848,15 +4843,15 @@
         "anthonyreimche/Lens-Blur"
       ],
       "latest": {
-        "version": "3.1.1",
-        "tag": "v3.1.1",
+        "version": "3.1.3",
+        "tag": "v3.1.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.1/Masking-3.1.1.zip"
+          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.3/Masking-3.1.3.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 377
+      "downloads": 396
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -4894,15 +4889,60 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.2.0/Paint-Layers-1.2.0.zip"
+          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.2.1/Paint-Layers-1.2.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 25
+      "downloads": 26
+    },
+    {
+      "fullName": "anthonyreimche/Panel-Switches",
+      "description": "An on/off switch in the header of every Safelight Develop panel. Switching a panel off keeps its settings with the photo and puts it at its defaults, as one undoable step, so thumbnails and exports always match what you see.",
+      "stars": 0,
+      "createdAt": "2026-12-02T18:35:18Z",
+      "updatedAt": "2026-12-02T18:36:17Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Panel Switches",
+      "categories": [
+        "workflow"
+      ],
+      "type": "panel",
+      "keywords": [
+        "panel",
+        "switch",
+        "on",
+        "off",
+        "toggle",
+        "disable",
+        "enable",
+        "bypass",
+        "power"
+      ],
+      "screenshots": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Panel-Switches/releases/download/v1.0.0/Panel-Switches-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.9"
+      },
+      "downloads": 1
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
@@ -4938,15 +4978,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Parametric-Tone-Mappers/releases/download/v1.1.1/Parametric-Tone-Mappers-1.1.1.zip"
+          "https://github.com/anthonyreimche/Parametric-Tone-Mappers/releases/download/v1.1.2/Parametric-Tone-Mappers-1.1.2.zip"
         ],
-        "minAppVersion": "3.1.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 46
+      "downloads": 48
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
@@ -5029,15 +5069,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Presets/releases/download/v1.0.2/Presets-1.0.2.zip"
+          "https://github.com/anthonyreimche/Presets/releases/download/v1.0.3/Presets-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.4"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 332
+      "downloads": 348
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -5075,15 +5115,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.2",
-        "tag": "v1.1.2",
+        "version": "1.1.3",
+        "tag": "v1.1.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Pyramid-Local-Contrast/releases/download/v1.1.2/Pyramid-Local-Contrast-1.1.2.zip"
+          "https://github.com/anthonyreimche/Pyramid-Local-Contrast/releases/download/v1.1.3/Pyramid-Local-Contrast-1.1.3.zip"
         ],
-        "minAppVersion": "3.1.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 38
+      "downloads": 39
     },
     {
       "fullName": "anthonyreimche/RAW-Denoise",
@@ -5126,7 +5166,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 36
+      "downloads": 37
     },
     {
       "fullName": "anthonyreimche/Reference-View",
@@ -5161,15 +5201,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.0/Reference-View-1.0.0.zip"
+          "https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.1/Reference-View-1.0.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 5
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Relight",
@@ -5259,7 +5299,7 @@
         ],
         "minAppVersion": "3.2.5"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Saturation-and-Density",
@@ -5284,8 +5324,6 @@
       ],
       "type": "pipeline",
       "keywords": [
-        "darktable",
-        "color balance rgb",
         "saturation",
         "density",
         "chroma",
@@ -5297,15 +5335,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Saturation-and-Density/releases/download/v1.0.2/Saturation-and-Density-1.0.2.zip"
+          "https://github.com/anthonyreimche/Saturation-and-Density/releases/download/v1.0.3/Saturation-and-Density-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 23
+      "downloads": 24
     },
     {
       "fullName": "anthonyreimche/Saturation-Curve",
@@ -5391,15 +5429,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Sessions/releases/download/v1.0.0/Sessions-1.0.0.zip"
+          "https://github.com/anthonyreimche/Sessions/releases/download/v1.0.1/Sessions-1.0.1.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Sharpen-Edges",
@@ -5443,7 +5481,7 @@
         ],
         "minAppVersion": "3.2.3"
       },
-      "downloads": 4
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Sharpen-Microcontrast",
@@ -5486,7 +5524,7 @@
         ],
         "minAppVersion": "3.2.2"
       },
-      "downloads": 4
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Skin-Tone-Brush",
@@ -5524,15 +5562,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.0/Skin-Tone-Brush-1.1.0.zip"
+          "https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.1/Skin-Tone-Brush-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 17
+      "downloads": 18
     },
     {
       "fullName": "anthonyreimche/Sky-Replacement",
@@ -5569,15 +5607,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.0.1/Sky-Replacement-1.0.1.zip"
+          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.0.2/Sky-Replacement-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Snapshots",
@@ -5613,15 +5651,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Snapshots/releases/download/v1.0.1/Snapshots-1.0.1.zip"
+          "https://github.com/anthonyreimche/Snapshots/releases/download/v1.0.2/Snapshots-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 15
+      "downloads": 17
     },
     {
       "fullName": "anthonyreimche/Social-Export",
@@ -5710,15 +5748,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.0.2/Soft-Proofing-1.0.2.zip"
+          "https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.0.3/Soft-Proofing-1.0.3.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 11
+      "downloads": 13
     },
     {
       "fullName": "anthonyreimche/Stacking-Tools",
@@ -5902,15 +5940,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Texture-Brushes/releases/download/v1.0.1/Texture-Brushes-1.0.1.zip"
+          "https://github.com/anthonyreimche/Texture-Brushes/releases/download/v1.0.2/Texture-Brushes-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.5"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Tone-Curve",
@@ -5946,15 +5984,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.1.1",
-        "tag": "v3.1.1",
+        "version": "3.1.2",
+        "tag": "v3.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.1.1/Tone-Curve-3.1.1.zip"
+          "https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.1.2/Tone-Curve-3.1.2.zip"
         ],
-        "minAppVersion": "3.2.1"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 351
+      "downloads": 367
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
@@ -6046,7 +6084,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 31
+      "downloads": 33
     },
     {
       "fullName": "anthonyreimche/Transform",
@@ -6083,15 +6121,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.1.0",
-        "tag": "v3.1.0",
+        "version": "3.1.1",
+        "tag": "v3.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Transform/releases/download/v3.1.0/Transform-3.1.0.zip"
+          "https://github.com/anthonyreimche/Transform/releases/download/v3.1.1/Transform-3.1.1.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 336
+      "downloads": 354
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
@@ -6170,15 +6208,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.1.0/Wavelet-Decompose-1.1.0.zip"
+          "https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.1.1/Wavelet-Decompose-1.1.1.zip"
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 13
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/White-Balance",
@@ -6218,15 +6256,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.2.0",
-        "tag": "v3.2.0",
+        "version": "3.2.1",
+        "tag": "v3.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.0/White-Balance-3.2.0.zip"
+          "https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.1/White-Balance-3.2.1.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 375
+      "downloads": 392
     },
     {
       "fullName": "anthonyreimche/Zones",
@@ -6262,15 +6300,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Zones/releases/download/v1.0.1/Zones-1.0.1.zip"
+          "https://github.com/anthonyreimche/Zones/releases/download/v1.0.2/Zones-1.0.2.zip"
         ],
-        "minAppVersion": "3.2.1"
+        "minAppVersion": "3.2.9"
       },
-      "downloads": 17
+      "downloads": 18
     },
     {
       "fullName": "oatbiscuit/safelight-theme-adwaita",
