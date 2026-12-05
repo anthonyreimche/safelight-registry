@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:33:58.249Z",
+  "generatedAt": "2026-12-05T22:49:26.573Z",
   "topic": "safelight-extension",
   "count": 147,
   "categories": [
@@ -104,15 +104,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.3.1/Lens-Correction-1.3.1.zip"
+          "https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.3.2/Lens-Correction-1.3.2.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 258
+      "downloads": 259
     },
     {
       "fullName": "OPGERUIMD97/safelight-border",
@@ -189,7 +189,7 @@
         ],
         "minAppVersion": "3.0.0"
       },
-      "downloads": 24
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/3rd-Party-Preset-Tools",
@@ -1087,15 +1087,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.4",
-        "tag": "v1.0.4",
+        "version": "1.0.5",
+        "tag": "v1.0.5",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Hierarchical-Keywording/releases/download/v1.0.4/Hierarchical-Keywording-1.0.4.zip"
+          "https://github.com/anthonyreimche/Hierarchical-Keywording/releases/download/v1.0.5/Hierarchical-Keywording-1.0.5.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 119
+      "downloads": 120
     },
     {
       "fullName": "anthonyreimche/Image-Comparison-Tools",
@@ -1736,7 +1736,7 @@
           "https://github.com/OPGERUIMD97/safelight-classic-grey/releases/download/v1.0.3/safelight-classic-grey-1.0.3.zip"
         ]
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "fullName": "OPGERUIMD97/safelight-graphite-separated",
@@ -1775,7 +1775,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 19
+      "downloads": 20
     },
     {
       "fullName": "OPGERUIMD97/safelight-image-info",
@@ -1931,7 +1931,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 16
+      "downloads": 17
     },
     {
       "fullName": "OPGERUIMD97/safelight-orange-dashboard",
@@ -1970,7 +1970,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 13
+      "downloads": 14
     },
     {
       "fullName": "OPGERUIMD97/safelight-print",
@@ -2185,7 +2185,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 10
+      "downloads": 11
     },
     {
       "fullName": "anthonyreimche/Advanced-Layouts",
@@ -2501,15 +2501,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Capture-Sharpening/releases/download/v1.1.0/Capture-Sharpening-1.1.0.zip"
+          "https://github.com/anthonyreimche/Capture-Sharpening/releases/download/v1.1.1/Capture-Sharpening-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 19
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Card-Ingest",
@@ -2776,15 +2776,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "2.0.2",
-        "tag": "v2.0.2",
+        "version": "2.0.3",
+        "tag": "v2.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.2/Colour-Look-Up-Table-2.0.2.zip"
+          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.3/Colour-Look-Up-Table-2.0.3.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
@@ -3138,15 +3138,15 @@
         "anthonyreimche/Effects"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Develop/releases/download/v1.1.0/Develop-1.1.0.zip"
+          "https://github.com/anthonyreimche/Develop/releases/download/v1.1.1/Develop-1.1.1.zip"
         ],
-        "minAppVersion": "3.2.0"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 411
+      "downloads": 412
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -3316,15 +3316,15 @@
         "anthonyreimche/Export-Recipes"
       ],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Export/releases/download/v1.2.0/Export-1.2.0.zip"
+          "https://github.com/anthonyreimche/Export/releases/download/v1.2.1/Export-1.2.1.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 377
+      "downloads": 378
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3804,15 +3804,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "2.0.3",
-        "tag": "v2.0.3",
+        "version": "2.0.4",
+        "tag": "v2.0.4",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/GMIC/releases/download/v2.0.3/GMIC-2.0.3.zip"
+          "https://github.com/anthonyreimche/GMIC/releases/download/v2.0.4/GMIC-2.0.4.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 23
+      "downloads": 24
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
@@ -3936,15 +3936,15 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.1.1",
-        "tag": "v3.1.1",
+        "version": "3.1.2",
+        "tag": "v3.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Heal/releases/download/v3.1.1/Heal-3.1.1.zip"
+          "https://github.com/anthonyreimche/Heal/releases/download/v3.1.2/Heal-3.1.2.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 386
+      "downloads": 387
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -4566,15 +4566,15 @@
         "anthonyreimche/Info"
       ],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library/releases/download/v1.1.1/Library-1.1.1.zip"
+          "https://github.com/anthonyreimche/Library/releases/download/v1.1.2/Library-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.8"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 438
+      "downloads": 439
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -4615,15 +4615,15 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.2",
-        "tag": "v1.1.2",
+        "version": "1.1.3",
+        "tag": "v1.1.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.1.2/Library-Filters-1.1.2.zip"
+          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.1.3/Library-Filters-1.1.3.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 381
+      "downloads": 382
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -4841,15 +4841,15 @@
         "anthonyreimche/Lens-Blur"
       ],
       "latest": {
-        "version": "3.1.4",
-        "tag": "v3.1.4",
+        "version": "3.1.5",
+        "tag": "v3.1.5",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.4/Masking-3.1.4.zip"
+          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.5/Masking-3.1.5.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 432
+      "downloads": 433
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -5894,15 +5894,15 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Terminal/releases/download/v1.1.1/Terminal-1.1.1.zip"
+          "https://github.com/anthonyreimche/Terminal/releases/download/v1.1.2/Terminal-1.1.2.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 13
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Texture-Brushes",
