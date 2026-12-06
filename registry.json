@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T22:49:26.573Z",
+  "generatedAt": "2026-12-06T03:35:23.898Z",
   "topic": "safelight-extension",
-  "count": 147,
+  "count": 150,
   "categories": [
     {
       "slug": "library",
@@ -2221,15 +2221,59 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.0.2/Advanced-Layouts-1.0.2.zip"
+          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.1.0/Advanced-Layouts-1.1.0.zip"
         ],
-        "minAppVersion": "3.2.9"
+        "minAppVersion": "3.2.10"
       },
-      "downloads": 15
+      "downloads": 16
+    },
+    {
+      "fullName": "anthonyreimche/AI-Select",
+      "description": "One-click mask components for the subject, the sky, people, water, mountains, buildings and vegetation, found on your computer by small models.",
+      "stars": 0,
+      "createdAt": "2026-12-05T23:12:25Z",
+      "updatedAt": "2026-12-05T23:12:57Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-tone"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "AI Select",
+      "categories": [
+        "tone"
+      ],
+      "type": null,
+      "keywords": [
+        "mask",
+        "select subject",
+        "select sky",
+        "segmentation",
+        "landscape",
+        "people",
+        "selection"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Masking"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/AI-Select/releases/download/v1.0.0/AI-Select-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.10"
+      },
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -3694,6 +3738,54 @@
       "downloads": 11
     },
     {
+      "fullName": "anthonyreimche/Git-History",
+      "description": "A project's history as a real git repository: commit, try a look on a branch, see what changed since any commit, compare a photo with it, then keep it or throw it away.",
+      "stars": 0,
+      "createdAt": "2026-12-05T23:13:55Z",
+      "updatedAt": "2026-12-05T23:14:20Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Git History",
+      "categories": [
+        "workflow"
+      ],
+      "type": null,
+      "keywords": [
+        "git",
+        "history",
+        "commit",
+        "branch",
+        "merge",
+        "tag",
+        "remote",
+        "versions",
+        "backup",
+        "workflow"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Develop",
+        "anthonyreimche/Library"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Git-History/releases/download/v1.0.0/Git-History-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.10"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Glass-Theme",
       "description": "Glass Theme for Safelight",
       "stars": 0,
@@ -4841,15 +4933,15 @@
         "anthonyreimche/Lens-Blur"
       ],
       "latest": {
-        "version": "3.1.5",
-        "tag": "v3.1.5",
+        "version": "3.1.6",
+        "tag": "v3.1.6",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.5/Masking-3.1.5.zip"
+          "https://github.com/anthonyreimche/Masking/releases/download/v3.1.6/Masking-3.1.6.zip"
         ],
         "minAppVersion": "3.2.10"
       },
-      "downloads": 433
+      "downloads": 434
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -4985,6 +5077,53 @@
         "minAppVersion": "3.2.9"
       },
       "downloads": 50
+    },
+    {
+      "fullName": "anthonyreimche/People",
+      "description": "Find the faces in your photos, group the ones that look alike and name them. A name becomes a keyword on every photo the person is in. Everything is read on this computer.",
+      "stars": 0,
+      "createdAt": "2026-12-05T23:13:13Z",
+      "updatedAt": "2026-12-05T23:13:42Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-metadata"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "People",
+      "categories": [
+        "library",
+        "metadata"
+      ],
+      "type": null,
+      "keywords": [
+        "people",
+        "faces",
+        "face detection",
+        "face recognition",
+        "tagging",
+        "keywords",
+        "portrait"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Hierarchical-Keywording",
+        "anthonyreimche/Keywords"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/People/releases/download/v1.0.0/People-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.10"
+      },
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
