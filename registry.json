@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T20:55:38.782Z",
+  "generatedAt": "2026-12-07T02:28:17.128Z",
   "topic": "safelight-extension",
   "count": 152,
   "categories": [
@@ -150,7 +150,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 48
+      "downloads": 49
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -189,7 +189,7 @@
         ],
         "minAppVersion": "3.0.0"
       },
-      "downloads": 28
+      "downloads": 29
     },
     {
       "fullName": "anthonyreimche/3rd-Party-Preset-Tools",
@@ -968,7 +968,7 @@
         ],
         "minAppVersion": "2.5.1"
       },
-      "downloads": 156
+      "downloads": 157
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -2011,7 +2011,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2779,7 +2779,7 @@
         ],
         "minAppVersion": "3.2.8"
       },
-      "downloads": 33
+      "downloads": 34
     },
     {
       "fullName": "anthonyreimche/Colour-Look-Up-Table",
@@ -3048,7 +3048,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 437
+      "downloads": 438
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -5032,7 +5032,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
@@ -5436,7 +5436,7 @@
         ],
         "minAppVersion": "3.2.9"
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Saturation-and-Density",
@@ -5567,7 +5567,7 @@
         ],
         "minAppVersion": "3.2.10"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Select-Subject",
@@ -5610,7 +5610,7 @@
         ],
         "minAppVersion": "3.2.10"
       },
-      "downloads": 3
+      "downloads": 4
     },
     {
       "fullName": "anthonyreimche/Sessions",
