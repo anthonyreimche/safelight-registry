@@ -1,9 +1,21 @@
 {
   "schema": 1,
   "repos": {
-    "OPGERUIMD97/safelight-exif-plus": ["metadata"],
-    "OPGERUIMD97/safelight-image-info": ["metadata"],
-    "OPGERUIMD97/safelight-print-mat": ["export"],
-    "OPGERUIMD97/safelight-watermark": ["export"]
+    "OPGERUIMD97/gmic-studio-bundle": [
+      "look",
+      "detail"
+    ],
+    "OPGERUIMD97/safelight-exif-plus": [
+      "metadata"
+    ],
+    "OPGERUIMD97/safelight-image-info": [
+      "metadata"
+    ],
+    "OPGERUIMD97/safelight-print-mat": [
+      "export"
+    ],
+    "OPGERUIMD97/safelight-watermark": [
+      "export"
+    ]
   }
 }
