@@ -13,10 +13,14 @@ on:
     types: [opened, edited, reopened, labeled]
   workflow_dispatch: {}
 
-# Comments and labels go out as the Actions bot. The branch and pull request
-# use REGISTRY_PUSH_TOKEN when it is set, so the checks on the pull request
-# run (pull requests opened with the Actions token start no workflows).
+# Comments, labels, the branch and the pull request go out as the Actions bot,
+# so the maintainer can approve the pull request (GitHub refuses an author's
+# own approval). That needs Settings > Actions > General > "Allow GitHub
+# Actions to create and approve pull requests"; without it the pull request is
+# opened with REGISTRY_PUSH_TOKEN instead. The bot's pushes start no workflows,
+# so the script starts Check registry requests on the branch (actions: write).
 permissions:
+  actions: write
   contents: write
   issues: write
   pull-requests: write

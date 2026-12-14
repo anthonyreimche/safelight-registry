@@ -121,10 +121,11 @@ What happens to a submitted form (`requests.mjs`, run by
 2. A checked request opens a pull request that adds `changes/<issue>.json` and
    closes the issue. Requests to discontinue, replace or categorize a repo from
    someone who isn't its owner are labelled `owner-unconfirmed`. Editing the
-   issue updates the pull request. If the pull request can't be opened (most
-   often `REGISTRY_PUSH_TOKEN` lacking Pull requests: write), the issue gets a
-   comment that mentions the maintainer and shows what failed, and the run fails.
-3. A maintainer reviews and merges. [`apply-changes.yml`](.github/workflows/apply-changes.yml)
+   issue updates the pull request. The pull request is opened by the Actions
+   bot, so the maintainer can approve it, and Check registry requests is started
+   on its branch. If the pull request can't be opened, the issue gets a comment
+   that mentions the maintainer and shows what failed, and the run fails.
+3. A maintainer approves and merges. [`apply-changes.yml`](.github/workflows/apply-changes.yml)
    then folds the change file into its list and deletes it, and the registry
    build runs.
 
@@ -132,9 +133,15 @@ Each request is its own file, so two open requests never conflict, whichever is
 merged first. Two requests about the same repo apply in issue order.
 
 Setup, once: issues on; **Run workflow** on Registry requests to create the
-labels; the `REGISTRY_PUSH_TOKEN` secret (already used by the registry build)
-lets the request pull requests start their checks and lets the apply step push
-to main. The issue forms are rendered from `FORMS` in `requests.mjs`: edit them
+labels; Settings ▸ Actions ▸ General ▸ **Allow GitHub Actions to create and
+approve pull requests** on, so request pull requests are the bot's and yours to
+approve; the `REGISTRY_PUSH_TOKEN` secret (already used by the registry build)
+lets the apply step push to main.
+
+Main's ruleset requires a pull request with one approving review. It doesn't
+restrict updates, so an approved pull request merges without a bypass, by the
+maintainer or by a contributor with write access. The registry build and apply
+step push as the repository admin, which the ruleset lets through. The issue forms are rendered from `FORMS` in `requests.mjs`: edit them
 there and run `node requests.mjs --write-templates`.
 
 Editing the lists by hand in a pull request still works.

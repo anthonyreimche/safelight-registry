@@ -13,6 +13,7 @@ import {
   fieldsOf,
   kindOf,
   normalizeRepo,
+  openPullRequest,
   parseIssueBody,
   planRequest,
   pullRequestFor,
@@ -236,6 +237,67 @@ test("the pull request closes the issue and says what to check", async () => {
   assert.equal(pr.title, "Verify acme/warp 1.2.0");
   assert.match(pr.body, /Closes #42/);
   assert.match(pr.body, new RegExp(`compare/${"c".repeat(40)}\\.\\.\\.${"a".repeat(40)}`));
+});
+
+/** A fake GitHub API client that records its calls. `refuse(method, path)`
+ *  returns an error status for calls it should fail. */
+function fakeApi(name, log, { refuse = () => 0 } = {}) {
+  const prs = [];
+  return {
+    async call(method, path, body) {
+      log.push({ as: name, method, path, body });
+      const status = refuse(method, path);
+      if (status) throw Object.assign(new Error(`${method} ${path}: ${status}`), { status });
+      if (path.includes("/git/ref/heads/main")) return { object: { sha: "m".repeat(40) } };
+      if (method === "GET") return path.includes("/pulls?") ? prs : null;
+      if (method === "POST" && path.endsWith("/pulls")) return { number: 7, html_url: "https://github.com/acme/reg/pull/7" };
+      return {};
+    },
+  };
+}
+
+async function categoryPlan() {
+  return planRequest("category", { repo: "acme/warp", categories: "look", confirm: true }, context());
+}
+
+const ISSUE = { number: 42, user: { login: "acme" } };
+
+test("a request's branch, change file and pull request are written as the Actions bot, so the maintainer can approve it", async () => {
+  const log = [];
+  const bot = fakeApi("bot", log);
+  const pusher = fakeApi("pusher", log);
+  const pr = await openPullRequest({ bot, pusher }, "acme/reg", "main", await categoryPlan(), ISSUE);
+  assert.equal(pr.number, 7);
+  assert.deepEqual(log.filter((c) => c.as === "pusher"), []);
+  assert.ok(log.some((c) => c.method === "POST" && c.path === "/repos/acme/reg/pulls"));
+});
+
+test("where Actions may not open pull requests, the pull request is opened with the push token", async () => {
+  const log = [];
+  const bot = fakeApi("bot", log, { refuse: (m, p) => (m === "POST" && p.endsWith("/pulls") ? 403 : 0) });
+  const pusher = fakeApi("pusher", log);
+  const pr = await openPullRequest({ bot, pusher }, "acme/reg", "main", await categoryPlan(), ISSUE);
+  assert.equal(pr.number, 7);
+  assert.deepEqual(
+    log.filter((c) => c.as === "pusher").map((c) => `${c.method} ${c.path}`),
+    ["POST /repos/acme/reg/pulls"],
+  );
+});
+
+test("the request checks are started on the branch, since the bot's pushes start no workflows", async () => {
+  const log = [];
+  await openPullRequest({ bot: fakeApi("bot", log), pusher: fakeApi("pusher", log) }, "acme/reg", "main", await categoryPlan(), ISSUE);
+  const dispatch = log.find((c) => c.path.endsWith("/dispatches"));
+  assert.equal(dispatch?.as, "bot");
+  assert.equal(dispatch.path, "/repos/acme/reg/actions/workflows/check-requests.yml/dispatches");
+  assert.deepEqual(dispatch.body, { ref: "registry-request/42" });
+});
+
+test("a check that can't be started doesn't fail the request", async () => {
+  const log = [];
+  const bot = fakeApi("bot", log, { refuse: (m, p) => (p.endsWith("/dispatches") ? 403 : 0) });
+  const pr = await openPullRequest({ bot, pusher: fakeApi("pusher", log) }, "acme/reg", "main", await categoryPlan(), ISSUE);
+  assert.equal(pr.number, 7);
 });
 
 test("a request whose pull request can't be opened tells the requester and calls the maintainer", () => {

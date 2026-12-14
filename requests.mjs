@@ -507,8 +507,14 @@ async function setLabel(gh, repo, number, label, on) {
 }
 
 /** Write the change file on the request's branch and open or update its pull
- *  request. A branch left from a merged or closed one starts again from base. */
-async function openPullRequest(gh, repo, base, plan, issue) {
+ *  request. A branch left from a merged or closed one starts again from base.
+ *
+ *  Everything is written as the Actions bot, so the pull request's author is
+ *  the bot and the maintainer can approve it (GitHub refuses an author's own
+ *  approval). Where the repo doesn't let Actions open pull requests, `pusher`
+ *  (REGISTRY_PUSH_TOKEN) opens it instead. The bot's pushes and pull requests
+ *  start no workflows, so the request checks are started on the branch. */
+export async function openPullRequest({ bot: gh, pusher }, repo, base, plan, issue) {
   const branch = branchFor(issue.number);
   const path = changePathFor(issue.number);
   const pr = pullRequestFor(plan, { number: issue.number, requester: issue.user.login });
@@ -529,9 +535,22 @@ async function openPullRequest(gh, repo, base, plan, issue) {
     });
   const result = open
     ? await gh.call("PATCH", `/repos/${repo}/pulls/${open.number}`, { title: pr.title, body: pr.body })
-    : await gh.call("POST", `/repos/${repo}/pulls`, { title: pr.title, head: branch, base, body: pr.body });
+    : await createPullRequest(gh, pusher, repo, { title: pr.title, head: branch, base, body: pr.body });
   for (const label of pr.labels) await setLabel(gh, repo, result.number, label, true);
+  await gh
+    .call("POST", `/repos/${repo}/actions/workflows/check-requests.yml/dispatches`, { ref: branch })
+    .catch((e) => console.error(`checks: ${e.message}`));
   return result;
+}
+
+async function createPullRequest(bot, pusher, repo, pr) {
+  try {
+    return await bot.call("POST", `/repos/${repo}/pulls`, pr);
+  } catch (e) {
+    if (e.status !== 403 || !pusher || pusher === bot) throw e;
+    console.error(`Actions may not open pull requests here, so the push token opens it: ${e.message}`);
+    return pusher.call("POST", `/repos/${repo}/pulls`, pr);
+  }
 }
 
 async function readJson(path, fallback) {
@@ -551,7 +570,7 @@ async function handleIssue() {
   const repo = process.env.GITHUB_REPOSITORY;
   const base = event.repository?.default_branch ?? "main";
   const bot = gitHub(process.env.GITHUB_TOKEN);
-  const pusher = process.env.REGISTRY_PUSH_TOKEN ? gitHub(process.env.REGISTRY_PUSH_TOKEN) : bot;
+  const pusher = process.env.REGISTRY_PUSH_TOKEN ? gitHub(process.env.REGISTRY_PUSH_TOKEN) : null;
   const verified = await readJson("verified.json", { verified: [] });
   const banned = await readJson("banned.json", { repos: [], owners: [] });
   const { vocabulary } = parseCategories(await readJson("categories.json", null));
@@ -573,7 +592,7 @@ async function handleIssue() {
     await setLabel(bot, repo, issue.number, "needs-changes", false);
   let pr;
   try {
-    pr = await openPullRequest(pusher, repo, base, plan, issue);
+    pr = await openPullRequest({ bot, pusher }, repo, base, plan, issue);
   } catch (e) {
     await upsertComment(bot, repo, issue.number, stuckComment(e, repo.split("/")[0])).catch((c) =>
       console.error(`comment: ${c.message}`),
