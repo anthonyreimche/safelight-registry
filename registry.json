@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T01:35:41.854Z",
+  "generatedAt": "2026-12-17T07:45:21.007Z",
   "topic": "safelight-extension",
   "count": 157,
   "categories": [
@@ -229,7 +229,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 96
+      "downloads": 97
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
@@ -319,7 +319,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 160
+      "downloads": 161
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
@@ -364,7 +364,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 168
+      "downloads": 169
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -530,7 +530,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 154
+      "downloads": 155
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -924,7 +924,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 144
+      "downloads": 145
     },
     {
       "fullName": "anthonyreimche/Filmstrip",
@@ -1096,7 +1096,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 149
+      "downloads": 150
     },
     {
       "fullName": "anthonyreimche/Image-Comparison-Tools",
@@ -1588,7 +1588,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 140
+      "downloads": 141
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
