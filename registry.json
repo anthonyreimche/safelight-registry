@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T20:27:26.250Z",
+  "generatedAt": "2026-12-17T01:35:41.854Z",
   "topic": "safelight-extension",
   "count": 157,
   "categories": [
@@ -150,7 +150,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 58
+      "downloads": 59
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -189,7 +189,7 @@
         ],
         "minAppVersion": "3.0.0"
       },
-      "downloads": 34
+      "downloads": 35
     },
     {
       "fullName": "anthonyreimche/3rd-Party-Preset-Tools",
@@ -969,7 +969,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 188
+      "downloads": 189
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -1737,7 +1737,7 @@
           "https://github.com/OPGERUIMD97/safelight-classic-grey/releases/download/v1.0.3/safelight-classic-grey-1.0.3.zip"
         ]
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "fullName": "OPGERUIMD97/safelight-graphite-separated",
@@ -1776,7 +1776,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 21
+      "downloads": 22
     },
     {
       "fullName": "OPGERUIMD97/safelight-image-info",
@@ -1809,7 +1809,7 @@
           "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.1.4/safelight-image-info-1.1.4.zip"
         ]
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "OPGERUIMD97/safelight-inspect",
@@ -1850,7 +1850,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 10
+      "downloads": 11
     },
     {
       "fullName": "OPGERUIMD97/safelight-lights-out",
@@ -1889,7 +1889,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 11
+      "downloads": 12
     },
     {
       "fullName": "OPGERUIMD97/safelight-mat-frame",
@@ -1932,7 +1932,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 26
+      "downloads": 27
     },
     {
       "fullName": "OPGERUIMD97/safelight-orange-dashboard",
@@ -1971,7 +1971,7 @@
         ],
         "minAppVersion": "3.2.0"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "OPGERUIMD97/safelight-print",
@@ -2012,7 +2012,7 @@
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 12
+      "downloads": 13
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2046,7 +2046,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/3D-Colorimetric-Film",
@@ -2133,7 +2133,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 452
+      "downloads": 454
     },
     {
       "fullName": "anthonyreimche/Advanced-Exposure",
@@ -2369,7 +2369,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 479
+      "downloads": 481
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -2782,7 +2782,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 461
+      "downloads": 463
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -3140,7 +3140,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 516
+      "downloads": 518
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -3233,7 +3233,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 457
+      "downloads": 459
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -3282,7 +3282,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 485
+      "downloads": 487
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -3415,7 +3415,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 466
+      "downloads": 468
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -3457,7 +3457,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 464
+      "downloads": 466
     },
     {
       "fullName": "anthonyreimche/Enlarger",
@@ -3553,7 +3553,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 463
+      "downloads": 465
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3879,7 +3879,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 468
+      "downloads": 470
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -4221,7 +4221,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 468
+      "downloads": 470
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -4351,7 +4351,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 441
+      "downloads": 443
     },
     {
       "fullName": "anthonyreimche/History",
@@ -4439,7 +4439,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 472
+      "downloads": 474
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -4574,7 +4574,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 459
+      "downloads": 461
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4755,7 +4755,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 411
+      "downloads": 413
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
@@ -4851,7 +4851,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 515
+      "downloads": 517
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -4900,7 +4900,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 466
+      "downloads": 468
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -5126,7 +5126,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 516
+      "downloads": 518
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -5399,7 +5399,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 453
+      "downloads": 455
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -6402,7 +6402,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 461
+      "downloads": 463
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
@@ -6539,7 +6539,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 465
+      "downloads": 467
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
@@ -6674,7 +6674,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 493
+      "downloads": 495
     },
     {
       "fullName": "anthonyreimche/Zones",
@@ -6885,7 +6885,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 7
+      "downloads": 8
     },
     {
       "fullName": "OPGERUIMD97/safelight-near-black",
@@ -6923,7 +6923,7 @@
           "https://github.com/OPGERUIMD97/safelight-near-black/releases/download/v1.0.0/safelight-near-black-1.0.0.zip"
         ]
       },
-      "downloads": 2
+      "downloads": 3
     }
   ]
 }
