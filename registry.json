@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T05:21:22.471Z",
+  "generatedAt": "2026-12-20T10:59:05.020Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -154,7 +154,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 6
+      "downloads": 7
     },
     {
       "fullName": "digicrea/osp-rclip-search",
@@ -196,7 +196,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 3
+      "downloads": 5
     },
     {
       "fullName": "OPGERUIMD97/safelight-border",
@@ -234,7 +234,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 61
+      "downloads": 62
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -520,7 +520,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 122
+      "downloads": 123
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
@@ -3226,7 +3226,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 547
+      "downloads": 548
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -6973,7 +6973,7 @@
         ],
         "minAppVersion": "3.2.6"
       },
-      "downloads": 9
+      "downloads": 10
     },
     {
       "fullName": "OPGERUIMD97/safelight-near-black",
