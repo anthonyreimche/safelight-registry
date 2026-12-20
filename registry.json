@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:11:21.455Z",
+  "generatedAt": "2026-12-20T05:21:22.471Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -403,7 +403,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 171
+      "downloads": 172
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
@@ -448,7 +448,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 177
+      "downloads": 178
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -567,7 +567,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 82
+      "downloads": 83
     },
     {
       "fullName": "anthonyreimche/Collections",
@@ -5396,7 +5396,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 13
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
