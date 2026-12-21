@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T02:36:53.423Z",
+  "generatedAt": "2026-12-21T09:40:02.655Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -2064,7 +2064,7 @@
       "description": "A Print module for Safelight (v2.6+). It adds a Print tab beside Library and Develop: lay out a page, preview the selection, and print through the OS dialog. Requires the module registry (registerModule).",
       "stars": 1,
       "createdAt": "2026-10-22T04:08:25Z",
-      "updatedAt": "2026-11-25T22:21:00Z",
+      "updatedAt": "2026-12-21T09:28:11Z",
       "topics": [
         "safelight-extension",
         "safelight-module"
@@ -2090,15 +2090,15 @@
         "OPGERUIMD97/safelight-mat-frame"
       ],
       "latest": {
-        "version": "1.1.4",
-        "tag": "v1.1.4",
+        "version": "1.2.0",
+        "tag": "v1.2.0",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.1.4/safelight-print-1.1.4.zip"
+          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.2.0/safelight-print-1.2.0.zip"
         ],
         "minAppVersion": "2.6.0"
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -4175,7 +4175,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 35
+      "downloads": 36
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
