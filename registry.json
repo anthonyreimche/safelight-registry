@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T21:25:20.513Z",
+  "generatedAt": "2026-12-23T01:42:52.791Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -3368,7 +3368,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 553
+      "downloads": 554
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -4937,7 +4937,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 586
+      "downloads": 587
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
