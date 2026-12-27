@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:45:21.810Z",
+  "generatedAt": "2026-12-27T20:13:04.481Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -418,7 +418,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://repository-images.githubusercontent.com/1275061919/d1013887-2cdc-4b08-b578-ba29b4e5cfbd",
+        "url": "https://repository-images.githubusercontent.com/1275061919/24953801-3c4c-4372-b55e-a872e665900e",
         "custom": true
       },
       "name": "Advanced Library Sort",
@@ -5214,7 +5214,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 635
+      "downloads": 636
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
