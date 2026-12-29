@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:01:04.735Z",
+  "generatedAt": "2026-12-29T22:11:08.825Z",
   "topic": "safelight-extension",
   "count": 159,
   "categories": [
@@ -112,7 +112,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 400
+      "downloads": 402
     },
     {
       "fullName": "digicrea/osp-rclip-bridge",
@@ -313,7 +313,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 117
+      "downloads": 118
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
@@ -354,7 +354,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 339
+      "downloads": 340
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
@@ -403,7 +403,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 201
+      "downloads": 202
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
@@ -448,7 +448,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 207
+      "downloads": 208
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -483,7 +483,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 262
+      "downloads": 263
     },
     {
       "fullName": "anthonyreimche/Batch-Tools",
@@ -614,7 +614,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 198
+      "downloads": 200
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -881,7 +881,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 320
+      "downloads": 321
     },
     {
       "fullName": "anthonyreimche/Custom-Cursors",
@@ -1054,7 +1054,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 180
+      "downloads": 181
     },
     {
       "fullName": "anthonyreimche/Filmstrip",
@@ -1099,7 +1099,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 229
+      "downloads": 230
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -1226,7 +1226,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 186
+      "downloads": 187
     },
     {
       "fullName": "anthonyreimche/Image-Comparison-Tools",
@@ -1314,7 +1314,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 282
+      "downloads": 283
     },
     {
       "fullName": "anthonyreimche/Ivory-Theme",
@@ -1392,7 +1392,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 268
+      "downloads": 269
     },
     {
       "fullName": "anthonyreimche/Panel-Toggle",
@@ -1473,7 +1473,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 230
+      "downloads": 231
     },
     {
       "fullName": "anthonyreimche/Scopes",
@@ -1675,7 +1675,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 221
+      "downloads": 222
     },
     {
       "fullName": "anthonyreimche/Virtual-Copies",
@@ -1718,7 +1718,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 174
+      "downloads": 175
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
@@ -2263,7 +2263,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 572
+      "downloads": 577
     },
     {
       "fullName": "anthonyreimche/Advanced-Exposure",
@@ -2499,7 +2499,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 601
+      "downloads": 606
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -2912,7 +2912,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 583
+      "downloads": 588
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -3226,7 +3226,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 646
+      "downloads": 651
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -3319,7 +3319,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 579
+      "downloads": 584
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -3368,7 +3368,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 613
+      "downloads": 619
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -3501,7 +3501,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 589
+      "downloads": 594
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -3543,7 +3543,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 581
+      "downloads": 586
     },
     {
       "fullName": "anthonyreimche/Enlarger",
@@ -3639,7 +3639,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 586
+      "downloads": 591
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -3965,7 +3965,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 587
+      "downloads": 592
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -4307,7 +4307,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 595
+      "downloads": 600
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -4437,7 +4437,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 561
+      "downloads": 566
     },
     {
       "fullName": "anthonyreimche/History",
@@ -4525,7 +4525,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 595
+      "downloads": 600
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -4660,7 +4660,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 578
+      "downloads": 583
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -4748,7 +4748,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 244
+      "downloads": 245
     },
     {
       "fullName": "anthonyreimche/Keyframes",
@@ -4841,7 +4841,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 527
+      "downloads": 532
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
@@ -4937,7 +4937,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 646
+      "downloads": 652
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -4987,7 +4987,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 596
+      "downloads": 601
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -5214,7 +5214,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 659
+      "downloads": 664
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
@@ -5487,7 +5487,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 574
+      "downloads": 579
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -6490,7 +6490,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 591
+      "downloads": 596
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
@@ -6627,7 +6627,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 591
+      "downloads": 596
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
@@ -6762,7 +6762,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 615
+      "downloads": 620
     },
     {
       "fullName": "anthonyreimche/Zones",
