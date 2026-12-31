@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:39:24.057Z",
+  "generatedAt": "2026-12-31T06:48:33.971Z",
   "topic": "safelight-extension",
-  "count": 160,
+  "count": 162,
   "categories": [
     {
       "slug": "library",
@@ -72,7 +72,7 @@
   "extensions": [
     {
       "fullName": "anthonyreimche/Lens-Correction",
-      "description": "Advanced Lens Correction for Safelight",
+      "description": "Fixes distortion, dark corners and purple or green edges",
       "stars": 2,
       "createdAt": "2026-06-28T02:43:09Z",
       "updatedAt": "2026-11-12T05:20:20Z",
@@ -116,7 +116,7 @@
     },
     {
       "fullName": "digicrea/osp-rclip-bridge",
-      "description": "Safelight extension bridge for local RClip integration using a native Linux runner.",
+      "description": "A local native bridge between Safelight and RClip semantic photo…",
       "stars": 2,
       "createdAt": "2026-12-19T09:36:17Z",
       "updatedAt": "2026-12-19T18:06:18Z",
@@ -158,7 +158,7 @@
     },
     {
       "fullName": "digicrea/osp-rclip-search",
-      "description": "Safelight Library extension for semantic photo search using local RClip.",
+      "description": "Search the Safelight Library by meaning using the local RClip…",
       "stars": 2,
       "createdAt": "2026-12-19T10:41:52Z",
       "updatedAt": "2026-12-19T18:06:06Z",
@@ -200,7 +200,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-border",
-      "description": "Safelight Border — inside-fit border with frame line, templates and a default template, in Develop",
+      "description": "A border around the photo in Develop, drawn inside the frame so…",
       "stars": 2,
       "createdAt": "2026-10-20T14:34:19Z",
       "updatedAt": "2026-11-25T22:20:40Z",
@@ -238,7 +238,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
-      "description": "Warm dark theme for Safelight. Rust-orange accent, off-white text and warm stone-grey panels.",
+      "description": "Warm dark theme for Safelight. Rust-orange accent, off-white…",
       "stars": 2,
       "createdAt": "2026-06-14T00:20:00Z",
       "updatedAt": "2026-11-25T22:18:38Z",
@@ -277,7 +277,7 @@
     },
     {
       "fullName": "anthonyreimche/3rd-Party-Preset-Tools",
-      "description": ".xmp and .lrtemplate preset import",
+      "description": "Imports Lightroom presets and Capture One styles",
       "stars": 1,
       "createdAt": "2026-06-21T07:37:06Z",
       "updatedAt": "2026-11-05T04:59:45Z",
@@ -290,7 +290,7 @@
         "url": "https://repository-images.githubusercontent.com/1275835604/f6eba0d3-8af3-473a-bf4f-ddf3ce7b7c01",
         "custom": true
       },
-      "name": "Lightroom Preset Importer",
+      "name": "3rd-Party Preset Tools",
       "categories": [
         "preset"
       ],
@@ -300,24 +300,29 @@
         "import",
         "preset",
         "xmp",
-        "lrtemplate"
+        "lrtemplate",
+        "capture one",
+        "style",
+        "styles",
+        "costyle",
+        "copreset"
       ],
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/3rd-Party-Preset-Tools/releases/download/v1.2.0/3rd-Party-Preset-Tools-1.2.0.zip"
+          "https://github.com/anthonyreimche/3rd-Party-Preset-Tools/releases/download/v1.3.1/3rd-Party-Preset-Tools-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 122
+      "downloads": 126
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
-      "description": "Wavelet, bilateral and more",
+      "description": "Smooths noisy, grainy photos with a choice of methods",
       "stars": 1,
       "createdAt": "2026-06-21T03:40:19Z",
       "updatedAt": "2026-11-04T04:43:12Z",
@@ -358,7 +363,7 @@
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
-      "description": "Advanced Exif tools in Safelight",
+      "description": "Renames files in batches and edits captions and copyright",
       "stars": 1,
       "createdAt": "2026-07-01T07:27:02Z",
       "updatedAt": "2026-11-04T04:51:13Z",
@@ -407,7 +412,7 @@
     },
     {
       "fullName": "anthonyreimche/Advanced-Library-Sort",
-      "description": "Find any shot in seconds",
+      "description": "Sorts and searches by camera, lens, focal length or ISO",
       "stars": 1,
       "createdAt": "2026-06-20T07:46:18Z",
       "updatedAt": "2026-11-12T05:20:47Z",
@@ -452,7 +457,7 @@
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
-      "description": "Custom render pipeline options",
+      "description": "Switches to a ready-made rendering, like AgX or ACES",
       "stars": 1,
       "createdAt": "2026-06-13T04:50:40Z",
       "updatedAt": "2026-11-04T19:41:49Z",
@@ -487,7 +492,7 @@
     },
     {
       "fullName": "anthonyreimche/Batch-Tools",
-      "description": "Adds batch editing support",
+      "description": "Syncs edits, auto tone and white balance across photos",
       "stars": 1,
       "createdAt": "2026-06-12T22:34:09Z",
       "updatedAt": "2026-11-04T19:42:39Z",
@@ -524,7 +529,7 @@
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
-      "description": "Black and white editing tools",
+      "description": "Converts to monochrome, with film, filters and toning",
       "stars": 1,
       "createdAt": "2026-10-18T06:19:38Z",
       "updatedAt": "2026-11-05T05:07:33Z",
@@ -571,7 +576,7 @@
     },
     {
       "fullName": "anthonyreimche/Collections",
-      "description": "Collections and smart collections for Safelight",
+      "description": "Gathers photos into albums, by hand or by rules you set",
       "stars": 1,
       "createdAt": "2026-08-19T04:42:51Z",
       "updatedAt": "2026-11-12T05:21:34Z",
@@ -606,19 +611,19 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.2.0",
+        "tag": "v1.2.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Collections/releases/download/v1.1.0/Collections-1.1.0.zip"
+          "https://github.com/anthonyreimche/Collections/releases/download/v1.2.0/Collections-1.2.0.zip"
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 204
+      "downloads": 206
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
-      "description": "Darktable Colour Correction for Safelight",
+      "description": "Split-tones shadows and highlights on a colour board",
       "stars": 1,
       "createdAt": "2026-09-18T04:59:43Z",
       "updatedAt": "2026-12-07T04:54:52Z",
@@ -661,7 +666,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Equaliser",
-      "description": "Ansel-style colour equaliser for Safelight",
+      "description": "Tunes each hue in shadows, midtones and highlights",
       "stars": 1,
       "createdAt": "2026-09-20T05:25:39Z",
       "updatedAt": "2026-11-05T05:09:58Z",
@@ -707,7 +712,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Harmonizer",
-      "description": "Darktable-style Colour Harmonizer for Safelight",
+      "description": "Pulls hues into a palette, complementary or triad",
       "stars": 1,
       "createdAt": "2026-09-19T03:13:24Z",
       "updatedAt": "2026-11-05T05:10:17Z",
@@ -753,7 +758,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
-      "description": "Moves one photo's colour palette and spread of tones onto another. Set a photo as the colour source, then match any other photo to it in Develop, or a whole selection from the Library.",
+      "description": "Matches a photo's colours and tones to another photo",
       "stars": 1,
       "createdAt": "2026-11-25T04:33:54Z",
       "updatedAt": "2026-12-29T13:35:50Z",
@@ -797,7 +802,7 @@
     },
     {
       "fullName": "anthonyreimche/Continuous-2D-Color-Editor",
-      "description": "Continuous 2D color editor for Safelight",
+      "description": "Adjusts any colour you pick from the photo or a wheel",
       "stars": 1,
       "createdAt": "2026-06-29T01:56:29Z",
       "updatedAt": "2026-11-04T19:52:04Z",
@@ -844,7 +849,7 @@
     },
     {
       "fullName": "anthonyreimche/Contrast-Equalizer",
-      "description": "Contrast Equalizer panel for safelight",
+      "description": "Boosts, softens or denoises detail by size, on curves",
       "stars": 1,
       "createdAt": "2026-06-28T02:09:57Z",
       "updatedAt": "2026-12-12T20:34:20Z",
@@ -885,7 +890,7 @@
     },
     {
       "fullName": "anthonyreimche/Custom-Cursors",
-      "description": "Custom cursors for Safelight",
+      "description": "Restyles the eyedropper, zoom and crop pointers",
       "stars": 1,
       "createdAt": "2026-06-29T00:30:17Z",
       "updatedAt": "2026-11-04T19:56:41Z",
@@ -928,7 +933,7 @@
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
-      "description": "Custom input styling for Safelight",
+      "description": "Restyles sliders, buttons, checkboxes and number fields",
       "stars": 1,
       "createdAt": "2026-09-09T03:55:09Z",
       "updatedAt": "2026-11-05T05:11:31Z",
@@ -978,7 +983,7 @@
     },
     {
       "fullName": "anthonyreimche/Darkroom-Amber-Theme",
-      "description": "Warm near-black theme with an amber safelight accent",
+      "description": "Warm near-black with an orange accent, like a safelight",
       "stars": 1,
       "createdAt": "2026-06-12T22:38:06Z",
       "updatedAt": "2026-11-04T19:58:12Z",
@@ -1012,7 +1017,7 @@
     },
     {
       "fullName": "anthonyreimche/Duplicate-Photo-Detector",
-      "description": "Duplicate photo detection for Safelight",
+      "description": "Finds identical and similar shots so you keep the best",
       "stars": 1,
       "createdAt": "2026-06-28T02:03:27Z",
       "updatedAt": "2026-11-04T20:01:18Z",
@@ -1058,7 +1063,7 @@
     },
     {
       "fullName": "anthonyreimche/Filmstrip",
-      "description": "Vertical/horizontal filmstrip for Safelight",
+      "description": "Keeps thumbnails beside the photo you're editing",
       "stars": 1,
       "createdAt": "2026-08-12T04:09:41Z",
       "updatedAt": "2026-11-05T03:17:28Z",
@@ -1103,7 +1108,7 @@
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
-      "description": "Neutral mid/dark grey theme",
+      "description": "Neutral dark grey interface, softer than black",
       "stars": 1,
       "createdAt": "2026-06-21T20:28:07Z",
       "updatedAt": "2026-11-05T03:20:19Z",
@@ -1136,7 +1141,7 @@
     },
     {
       "fullName": "anthonyreimche/HDR-Editing",
-      "description": "HDR Editing tools for Safelight",
+      "description": "Edits and exports extra-bright highlights for HDR screens",
       "stars": 1,
       "createdAt": "2026-10-18T06:23:26Z",
       "updatedAt": "2026-11-07T05:06:59Z",
@@ -1183,7 +1188,7 @@
     },
     {
       "fullName": "anthonyreimche/Hierarchical-Keywording",
-      "description": "Hierarchical keywording for Safelight",
+      "description": "Organizes keywords into a tree, with synonyms",
       "stars": 1,
       "createdAt": "2026-08-19T02:19:09Z",
       "updatedAt": "2026-11-12T05:22:55Z",
@@ -1230,7 +1235,7 @@
     },
     {
       "fullName": "anthonyreimche/Image-Comparison-Tools",
-      "description": "See your edit against the untouched original",
+      "description": "Shows before and after, with a split you can drag",
       "stars": 1,
       "createdAt": "2026-06-20T07:59:59Z",
       "updatedAt": "2026-11-07T05:08:33Z",
@@ -1273,7 +1278,7 @@
     },
     {
       "fullName": "anthonyreimche/Image-Warp",
-      "description": "Push, bloat, twist, and more",
+      "description": "Pushes, twists, shrinks or swells parts of the photo",
       "stars": 1,
       "createdAt": "2026-06-22T09:02:11Z",
       "updatedAt": "2026-12-02T08:31:11Z",
@@ -1318,7 +1323,7 @@
     },
     {
       "fullName": "anthonyreimche/Ivory-Theme",
-      "description": "Warm paper-white light theme with a terracotta accent",
+      "description": "Light and warm, like paper, with a terracotta accent",
       "stars": 1,
       "createdAt": "2026-06-12T22:40:36Z",
       "updatedAt": "2026-11-05T03:30:18Z",
@@ -1351,7 +1356,7 @@
     },
     {
       "fullName": "anthonyreimche/Moire-Reduction",
-      "description": "Moire Reduction for Safelight",
+      "description": "Reduces rainbow patterns on fabric and screens",
       "stars": 1,
       "createdAt": "2026-09-18T03:42:27Z",
       "updatedAt": "2026-11-07T05:07:51Z",
@@ -1396,7 +1401,7 @@
     },
     {
       "fullName": "anthonyreimche/Panel-Toggle",
-      "description": "Panel click-to-toggle visibility buttons for Safelight",
+      "description": "Hides one panel's edits while you hold its eye button",
       "stars": 1,
       "createdAt": "2026-06-29T01:14:50Z",
       "updatedAt": "2026-11-05T04:17:08Z",
@@ -1442,7 +1447,7 @@
     },
     {
       "fullName": "anthonyreimche/Red-Eye-Correction",
-      "description": "Auto and Manual red eye correction",
+      "description": "Finds and removes red pupils left by flash",
       "stars": 1,
       "createdAt": "2026-06-12T20:01:18Z",
       "updatedAt": "2026-11-05T04:19:48Z",
@@ -1477,7 +1482,7 @@
     },
     {
       "fullName": "anthonyreimche/Scopes",
-      "description": "Vectorscope and more for Safelight",
+      "description": "Plots colour and brightness on scopes, with a skin-tone line",
       "stars": 1,
       "createdAt": "2026-09-20T21:42:15Z",
       "updatedAt": "2026-11-05T05:26:30Z",
@@ -1524,7 +1529,7 @@
     },
     {
       "fullName": "anthonyreimche/Slate-Theme",
-      "description": "Cool blue-gray dark theme",
+      "description": "Cool, dark blue-grey with a bright blue accent",
       "stars": 1,
       "createdAt": "2026-06-12T22:53:08Z",
       "updatedAt": "2026-11-05T04:21:26Z",
@@ -1558,7 +1563,7 @@
     },
     {
       "fullName": "anthonyreimche/Solarized-Theme",
-      "description": "A Solarized light/dark interface for Safelight.",
+      "description": "Low contrast, in light cream or dark teal",
       "stars": 1,
       "createdAt": "2026-06-11T22:05:22Z",
       "updatedAt": "2026-11-05T04:22:39Z",
@@ -1592,7 +1597,7 @@
     },
     {
       "fullName": "anthonyreimche/Speed-Edit",
-      "description": "Speed Edit Keymapping tools",
+      "description": "Moves sliders with the keyboard and mouse wheel",
       "stars": 1,
       "createdAt": "2026-06-30T07:50:28Z",
       "updatedAt": "2026-11-05T04:23:23Z",
@@ -1637,7 +1642,7 @@
     },
     {
       "fullName": "anthonyreimche/Spektrafilm-Support",
-      "description": "Spektrafilm support",
+      "description": "Simulates real film stocks, from exposure to scan",
       "stars": 1,
       "createdAt": "2026-06-21T05:18:35Z",
       "updatedAt": "2026-11-05T04:23:55Z",
@@ -1679,7 +1684,7 @@
     },
     {
       "fullName": "anthonyreimche/Virtual-Copies",
-      "description": "Create virtual copies in safelight",
+      "description": "Keeps several edits of a photo without copying the file",
       "stars": 1,
       "createdAt": "2026-06-30T07:15:29Z",
       "updatedAt": "2026-11-05T04:27:09Z",
@@ -1722,7 +1727,7 @@
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
-      "description": "Web gallery and publish services for safelight",
+      "description": "Publishes client galleries and brings their picks back",
       "stars": 1,
       "createdAt": "2026-06-28T01:31:15Z",
       "updatedAt": "2026-11-05T04:27:36Z",
@@ -1763,7 +1768,7 @@
     },
     {
       "fullName": "anthonyreimche/XMP-Tools",
-      "description": "XMP Read/Write Support",
+      "description": "Keeps ratings, keywords and edits in sidecar files",
       "stars": 1,
       "createdAt": "2026-06-20T07:11:36Z",
       "updatedAt": "2026-11-05T04:28:59Z",
@@ -1804,7 +1809,7 @@
     },
     {
       "fullName": "oatbiscuit/safelight-theme-catppuccin-mocha",
-      "description": "A Safelight Catppuccin Mocha Theme",
+      "description": "Catppuccin Mocha theme.",
       "stars": 1,
       "createdAt": "2026-06-21T22:55:32Z",
       "updatedAt": "2026-06-21T23:54:20Z",
@@ -1871,7 +1876,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-graphite-separated",
-      "description": "Cool graphite theme for Safelight. Blue-grey headers, a cyan accent, a teal slider and a cooler grey around the photo.",
+      "description": "Cool graphite theme for Safelight. Blue-grey headers, a cyan…",
       "stars": 1,
       "createdAt": "2026-11-23T16:41:40Z",
       "updatedAt": "2026-11-25T22:19:20Z",
@@ -1910,7 +1915,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-image-info",
-      "description": "Image information panel: orientation, camera, exposure, lens and file details.",
+      "description": "Image information panel: orientation, exposure, lens, autofocus…",
       "stars": 1,
       "createdAt": "2026-06-16T08:20:13Z",
       "updatedAt": "2026-11-25T22:20:34Z",
@@ -1943,7 +1948,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-inspect",
-      "description": "Safelight Inspect - one key for a full-screen magnified view (up to 800%) from Develop or the Library",
+      "description": "One key for a full-screen magnified view, from Develop or a…",
       "stars": 1,
       "createdAt": "2026-11-25T16:18:50Z",
       "updatedAt": "2026-11-25T22:21:13Z",
@@ -1984,7 +1989,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-lights-out",
-      "description": "Dim or black out everything in Safelight except the photo.",
+      "description": "Dim or black out everything except the photo.",
       "stars": 1,
       "createdAt": "2026-11-25T16:00:16Z",
       "updatedAt": "2026-11-25T22:21:07Z",
@@ -2023,7 +2028,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-mat-frame",
-      "description": "Safelight Framing — mats and frames for prints and export (replaces Print Mat)",
+      "description": "Framing module — passe-partout, frames, canvas, shadows…",
       "stars": 1,
       "createdAt": "2026-11-12T19:07:08Z",
       "updatedAt": "2026-11-25T22:21:47Z",
@@ -2066,7 +2071,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-orange-dashboard",
-      "description": "Near-black theme for Safelight. One orange accent. The grey around the photo stays neutral.",
+      "description": "Near-black theme for Safelight. One orange accent.",
       "stars": 1,
       "createdAt": "2026-11-25T16:53:30Z",
       "updatedAt": "2026-11-25T22:20:04Z",
@@ -2105,7 +2110,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-print",
-      "description": "A Print module for Safelight (v2.6+). It adds a Print tab beside Library and Develop: lay out a page, preview the selection, and print through the OS dialog. Requires the module registry (registerModule).",
+      "description": "Print module — page preview matched to the print or PDF output…",
       "stars": 1,
       "createdAt": "2026-10-22T04:08:25Z",
       "updatedAt": "2026-12-21T09:28:11Z",
@@ -2146,7 +2151,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
-      "description": "Text or PNG watermark on the photo. Develop edits the open photo. Library applies watermark 1 to the selection.",
+      "description": "Text or PNG watermark stored on the photo. Develop edits it on…",
       "stars": 1,
       "createdAt": "2026-06-24T17:51:06Z",
       "updatedAt": "2026-11-25T22:21:28Z",
@@ -2180,7 +2185,7 @@
     },
     {
       "fullName": "anthonyreimche/3D-Colorimetric-Film",
-      "description": "3DCF for Safelight",
+      "description": "Renders tones like film, with bright colours easing to white",
       "stars": 0,
       "createdAt": "2026-11-17T04:34:34Z",
       "updatedAt": "2026-11-17T04:35:44Z",
@@ -2226,7 +2231,7 @@
     },
     {
       "fullName": "anthonyreimche/Accessibility",
-      "description": "Accessibility tools for Safelight",
+      "description": "Adds high contrast, larger text and less motion",
       "stars": 0,
       "createdAt": "2026-10-31T17:12:54Z",
       "updatedAt": "2026-11-05T05:02:04Z",
@@ -2267,7 +2272,7 @@
     },
     {
       "fullName": "anthonyreimche/Advanced-Exposure",
-      "description": "Advanced Exposure tools for Safelight",
+      "description": "Sets exposure to 1/100 stop, with metered auto modes",
       "stars": 0,
       "createdAt": "2026-11-14T05:31:18Z",
       "updatedAt": "2026-11-29T18:40:07Z",
@@ -2320,7 +2325,7 @@
     },
     {
       "fullName": "anthonyreimche/Advanced-Layouts",
-      "description": "Advanced Layouts for Safelight",
+      "description": "Saves panel arrangements and switches between them",
       "stars": 0,
       "createdAt": "2026-11-20T04:31:54Z",
       "updatedAt": "2026-11-20T04:33:11Z",
@@ -2364,7 +2369,7 @@
     },
     {
       "fullName": "anthonyreimche/AI-Select",
-      "description": "One-click mask components for the subject, the sky, people, water, mountains, buildings and vegetation, found on your computer by small models.",
+      "description": "Masks the subject, sky, people, water, mountains or buildings",
       "stars": 0,
       "createdAt": "2026-12-05T23:12:25Z",
       "updatedAt": "2026-12-05T23:12:57Z",
@@ -2408,7 +2413,7 @@
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
-      "description": "Christian Bouhon's base curve as a display transform: a curve you draw, four tone-mapping methods, exposure fusion, colour looks and gamut compression.",
+      "description": "Builds the base rendering from a curve you draw",
       "stars": 0,
       "createdAt": "2026-11-28T06:47:57Z",
       "updatedAt": "2026-11-28T06:48:55Z",
@@ -2453,7 +2458,7 @@
     },
     {
       "fullName": "anthonyreimche/Basic",
-      "description": "Basic tools for Safelight",
+      "description": "Adjusts exposure, contrast, clarity, haze and saturation",
       "stars": 0,
       "createdAt": "2026-11-01T02:28:22Z",
       "updatedAt": "2026-11-08T17:46:15Z",
@@ -2503,7 +2508,7 @@
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
-      "description": "Even out exposure and white balance across a selection: match every photo to a reference, or smooth a time-lapse against itself so flicker goes and the change of light stays. Each photo gets one undoable step.",
+      "description": "Evens out exposure and colour across a set or time-lapse",
       "stars": 0,
       "createdAt": "2026-11-26T04:12:58Z",
       "updatedAt": "2026-11-26T04:13:51Z",
@@ -2552,7 +2557,7 @@
     },
     {
       "fullName": "anthonyreimche/Blur-Reduction",
-      "description": "Undoes motion blur, focus blur and soft Gaussian blur by deconvolution. Set the blur's shape with sliders, or trace a motion streak on the photo, and Richardson-Lucy deconvolution with noise suppression restores the detail. Works on luminance in linear light, so colours stay put, and inside masks for a moving subject.",
+      "description": "Undoes mild motion blur, shake and missed focus",
       "stars": 0,
       "createdAt": "2026-11-26T03:36:02Z",
       "updatedAt": "2026-11-26T03:36:34Z",
@@ -2597,7 +2602,7 @@
     },
     {
       "fullName": "anthonyreimche/Blurs",
-      "description": "An Orton glow and four everyday blurs. Orton lays a brightened, blurred copy over the sharp photo, in soft light or screen. Gaussian softens, Motion streaks along an angle, Zoom streaks out from a centre and Spin turns around one. Each works inside masks.",
+      "description": "Adds an Orton glow or a soft, motion, zoom or spin blur",
       "stars": 0,
       "createdAt": "2026-12-07T03:46:56Z",
       "updatedAt": "2026-12-07T03:49:52Z",
@@ -2644,7 +2649,7 @@
     },
     {
       "fullName": "anthonyreimche/Burst-Detection",
-      "description": "Find bursts in your Library, frames shot in quick succession, and suggest the sharpest, best exposed frame of each. Show only bursts, sort them together, stack a burst behind its best frame, or flag the rest as rejects.",
+      "description": "Finds rapid-fire shots and suggests the best to keep",
       "stars": 0,
       "createdAt": "2026-11-23T03:39:51Z",
       "updatedAt": "2026-11-23T03:41:44Z",
@@ -2692,7 +2697,7 @@
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
-      "description": "Capture sharpening for Safelight: Richardson-Lucy deconvolution that undoes the blur of the anti-aliasing filter, the lens and the demosaicer, applied to RAW photos as they are decoded.",
+      "description": "Restores RAW detail softened by the lens and sensor",
       "stars": 0,
       "createdAt": "2026-11-27T14:38:40Z",
       "updatedAt": "2026-11-27T14:40:21Z",
@@ -2735,7 +2740,7 @@
     },
     {
       "fullName": "anthonyreimche/Card-Ingest",
-      "description": "Copy photos off a memory card into the project: each one lands in the grid as soon as it is copied, so you can rate and tag while the rest copies. Files go into dated folders, are renamed from their metadata and backed up to a second folder at the same time, and putting a card in again copies only what is new.",
+      "description": "Copies photos off a memory card, renamed and backed up",
       "stars": 0,
       "createdAt": "2026-11-26T05:10:08Z",
       "updatedAt": "2026-11-26T05:10:51Z",
@@ -2782,8 +2787,67 @@
       "downloads": 7
     },
     {
+      "fullName": "anthonyreimche/Catalogue-Import",
+      "description": "Bring ratings, labels, keywords, collections and edits across…",
+      "stars": 0,
+      "createdAt": "2026-12-31T05:18:13Z",
+      "updatedAt": "2026-12-31T05:18:23Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Catalogue Import",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "import",
+        "catalogue",
+        "catalog",
+        "lrcat",
+        "lightroom",
+        "sidecar",
+        "xmp",
+        "cos",
+        "capture one",
+        "darktable",
+        "session",
+        "migrate",
+        "switch",
+        "ratings",
+        "flags",
+        "keywords",
+        "collections",
+        "develop settings"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/3rd-Party-Preset-Tools",
+        "anthonyreimche/Collections",
+        "anthonyreimche/Hierarchical-Keywording",
+        "anthonyreimche/XMP-Tools"
+      ],
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.0/Catalogue-Import-1.1.0.zip"
+        ],
+        "minAppVersion": "3.3.1"
+      },
+      "downloads": 4
+    },
+    {
       "fullName": "anthonyreimche/Channel-Mixer",
-      "description": "Channel Mixer for Safelight",
+      "description": "Rebuilds red, green and blue from a mix of all three",
       "stars": 0,
       "createdAt": "2026-11-07T04:15:54Z",
       "updatedAt": "2026-11-07T05:13:34Z",
@@ -2827,7 +2891,7 @@
     },
     {
       "fullName": "anthonyreimche/Clipping-Warning",
-      "description": "Shadows and Highlights toggles in the Develop status bar that mark clipped areas on the canvas: pure black and blown-out highlights, each on its own. A view aid only: it never reaches your edits or exports.",
+      "description": "Marks blown highlights and crushed blacks on the photo",
       "stars": 0,
       "createdAt": "2026-11-29T18:11:05Z",
       "updatedAt": "2026-11-29T18:11:42Z",
@@ -2872,7 +2936,7 @@
     },
     {
       "fullName": "anthonyreimche/Color-Grading",
-      "description": "Color Grading Wheels for Safelight",
+      "description": "Tints shadows, midtones and highlights with colour wheels",
       "stars": 0,
       "createdAt": "2026-10-31T17:14:33Z",
       "updatedAt": "2026-11-08T17:44:13Z",
@@ -2916,7 +2980,7 @@
     },
     {
       "fullName": "anthonyreimche/Colorise",
-      "description": "Colorise for Safelight",
+      "description": "Tints a colour or black and white photo in one hue",
       "stars": 0,
       "createdAt": "2026-10-24T22:19:10Z",
       "updatedAt": "2026-11-10T03:58:19Z",
@@ -2961,7 +3025,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Look-Up-Table",
-      "description": "Move colours in Lab with up to 49 patches, each taking a colour to a target, and every other colour carried smoothly between them; with chart presets and five film looks, a colour picker and a patch chart to edit on.",
+      "description": "Moves up to 49 colours to new ones, blending the rest",
       "stars": 0,
       "createdAt": "2026-11-25T04:06:45Z",
       "updatedAt": "2026-11-25T04:08:29Z",
@@ -3010,7 +3074,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Zones",
-      "description": "Colour Zones for Safelight",
+      "description": "Shifts hue, strength and lightness of colours on curves",
       "stars": 0,
       "createdAt": "2026-11-10T03:55:41Z",
       "updatedAt": "2026-11-10T03:56:48Z",
@@ -3055,7 +3119,7 @@
     },
     {
       "fullName": "anthonyreimche/Composite",
-      "description": "Lay another photo from your catalogue over the one you're editing, for a double exposure, a texture or a watermark. Place it with handles, blend it with any of sixteen blend modes at the opacity you choose, and paint it in or out with a mask. The other photo is drawn with its own edit, in exports too.",
+      "description": "Lays another photo over yours, as in a double exposure",
       "stars": 0,
       "createdAt": "2026-12-07T03:47:49Z",
       "updatedAt": "2026-12-07T03:50:39Z",
@@ -3099,7 +3163,7 @@
     },
     {
       "fullName": "anthonyreimche/Contrast-and-Texture",
-      "description": "Contrast and Texture panel for Safelight",
+      "description": "Lifts coarse, medium and fine detail without halos",
       "stars": 0,
       "createdAt": "2026-11-09T04:16:06Z",
       "updatedAt": "2026-11-09T05:27:48Z",
@@ -3143,7 +3207,7 @@
     },
     {
       "fullName": "anthonyreimche/Control-Points",
-      "description": "A Safelight extension: click the photo to drop a point with its own sliders. Its effect spreads to nearby pixels of similar colour and tone, with no mask to paint.",
+      "description": "Adjusts similar colours around a spot you click, no mask",
       "stars": 0,
       "createdAt": "2026-11-29T18:25:33Z",
       "updatedAt": "2026-11-29T18:26:30Z",
@@ -3185,7 +3249,7 @@
     },
     {
       "fullName": "anthonyreimche/Crop",
-      "description": "Crop for Safelight",
+      "description": "Trims and levels the photo to the aspect ratio you pick",
       "stars": 0,
       "createdAt": "2026-11-02T14:32:27Z",
       "updatedAt": "2026-11-08T17:48:31Z",
@@ -3230,7 +3294,7 @@
     },
     {
       "fullName": "anthonyreimche/Demosaic",
-      "description": "Safelight extension: open Bayer RAW files with AMaZE, RCD, LMMSE, VNG4 or a dual demosaic, ported from RawTherapee.",
+      "description": "Decodes Bayer RAW files with AMaZE, RCD, LMMSE or VNG4",
       "stars": 0,
       "createdAt": "2026-11-29T22:43:57Z",
       "updatedAt": "2026-11-29T22:44:57Z",
@@ -3276,7 +3340,7 @@
     },
     {
       "fullName": "anthonyreimche/Detail",
-      "description": "Basic detail tools for Safelight",
+      "description": "Sharpens photos and reduces luminance and colour noise",
       "stars": 0,
       "createdAt": "2026-11-01T03:13:50Z",
       "updatedAt": "2026-11-08T17:48:48Z",
@@ -3323,7 +3387,7 @@
     },
     {
       "fullName": "anthonyreimche/Develop",
-      "description": "Develop module for Safelight",
+      "description": "Opens one photo on a canvas to edit, zoom and proof",
       "stars": 0,
       "createdAt": "2026-10-31T17:16:21Z",
       "updatedAt": "2026-11-05T05:12:26Z",
@@ -3372,7 +3436,7 @@
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
-      "description": "Developer Tools for Safelight",
+      "description": "Shows logs, errors and render details for extension makers",
       "stars": 0,
       "createdAt": "2026-10-31T17:18:01Z",
       "updatedAt": "2026-11-14T18:00:15Z",
@@ -3416,7 +3480,7 @@
     },
     {
       "fullName": "anthonyreimche/Dodge-and-Burn",
-      "description": "Paint straight onto the photo to lighten (dodge) or darken (burn) its shadows, midtones or highlights. Each stroke keeps its own range and exposure, and paints with the round brush or any brush tip another extension offers.",
+      "description": "Lightens or darkens the tones you choose as you paint",
       "stars": 0,
       "createdAt": "2026-12-07T03:47:15Z",
       "updatedAt": "2026-12-07T03:50:11Z",
@@ -3462,7 +3526,7 @@
     },
     {
       "fullName": "anthonyreimche/Edit-History",
-      "description": "Edit history for Safelight",
+      "description": "Undoes, redoes or resets changes to the open photo",
       "stars": 0,
       "createdAt": "2026-10-31T17:19:41Z",
       "updatedAt": "2026-11-05T05:13:37Z",
@@ -3505,7 +3569,7 @@
     },
     {
       "fullName": "anthonyreimche/Effects",
-      "description": "Vignette and grain for Safelight",
+      "description": "Adds a dark or light vignette and film grain",
       "stars": 0,
       "createdAt": "2026-10-31T17:22:14Z",
       "updatedAt": "2026-11-08T17:45:02Z",
@@ -3547,7 +3611,7 @@
     },
     {
       "fullName": "anthonyreimche/Enlarger",
-      "description": "Prints the photo through an enlarger onto variable-contrast paper: a split-grade paper model with grades 00 to 5 and exposure time, in grey through a contrast filter or as three colour plates with red and blue lamps.",
+      "description": "Renders a darkroom print, by paper grade and exposure",
       "stars": 0,
       "createdAt": "2026-12-07T03:48:11Z",
       "updatedAt": "2026-12-07T03:50:25Z",
@@ -3594,7 +3658,7 @@
     },
     {
       "fullName": "anthonyreimche/Export",
-      "description": "Export tools for Safelight",
+      "description": "Saves JPEG, PNG, WebP or TIFF files at the size you pick",
       "stars": 0,
       "createdAt": "2026-10-31T17:25:08Z",
       "updatedAt": "2026-11-05T05:16:33Z",
@@ -3643,7 +3707,7 @@
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
-      "description": "Export Recipes for Safelight",
+      "description": "Saves the selection in several formats and sizes in one pass",
       "stars": 0,
       "createdAt": "2026-11-13T04:48:08Z",
       "updatedAt": "2026-11-13T04:49:07Z",
@@ -3692,7 +3756,7 @@
     },
     {
       "fullName": "anthonyreimche/Exposure-Histogram",
-      "description": "Exposure Histogram for Safelight",
+      "description": "Reads exposure in stops and the headroom before clipping",
       "stars": 0,
       "createdAt": "2026-11-09T04:46:58Z",
       "updatedAt": "2026-11-09T05:27:03Z",
@@ -3735,8 +3799,58 @@
       "downloads": 37
     },
     {
+      "fullName": "anthonyreimche/External-Editor",
+      "description": "Edit a photo in another app and get the result back.",
+      "stars": 0,
+      "createdAt": "2026-12-31T05:47:44Z",
+      "updatedAt": "2026-12-31T05:47:53Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "External Editor",
+      "categories": [
+        "library",
+        "export"
+      ],
+      "type": null,
+      "keywords": [
+        "external editor",
+        "edit in",
+        "round trip",
+        "tiff",
+        "16-bit",
+        "retouch",
+        "plug-in",
+        "send to",
+        "open with",
+        "stack"
+      ],
+      "screenshots": [],
+      "worksWith": [
+        "anthonyreimche/Input-Colour-Profiles",
+        "anthonyreimche/Library"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/External-Editor/releases/download/v1.0.0/External-Editor-1.0.0.zip"
+        ],
+        "minAppVersion": "3.3.1"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Film-Look",
-      "description": "A film look for stills in one panel: a base film look, colour settings with subtractive saturation, richness, split tone and skin bias, then halation, bloom, grain, vignette, a film gate and chromatic fringe. Blend masters for the look, the colour and the effects, and built-in looks to start from.",
+      "description": "Gives photos film-style colour, halation, bloom and grain",
       "stars": 0,
       "createdAt": "2026-11-28T06:52:34Z",
       "updatedAt": "2026-11-28T06:53:16Z",
@@ -3783,7 +3897,7 @@
     },
     {
       "fullName": "anthonyreimche/Film-Negative",
-      "description": "Film Negative for Safelight",
+      "description": "Turns scanned colour or B&W negatives into positives",
       "stars": 0,
       "createdAt": "2026-11-17T03:39:26Z",
       "updatedAt": "2026-11-17T03:40:30Z",
@@ -3831,7 +3945,7 @@
     },
     {
       "fullName": "anthonyreimche/Flat-Field-and-Dark-Frame",
-      "description": "Flat Field and Dark Frame compensation for Safelight",
+      "description": "Clears dust shadows and hot pixels using calibration shots",
       "stars": 0,
       "createdAt": "2026-11-13T04:54:50Z",
       "updatedAt": "2026-11-13T04:56:01Z",
@@ -3879,7 +3993,7 @@
     },
     {
       "fullName": "anthonyreimche/Focus-Mask",
-      "description": "Focus Mask for Safelight",
+      "description": "Highlights what is sharp, to check focus without zooming",
       "stars": 0,
       "createdAt": "2026-11-13T04:50:14Z",
       "updatedAt": "2026-11-14T02:25:31Z",
@@ -3924,7 +4038,7 @@
     },
     {
       "fullName": "anthonyreimche/Folders",
-      "description": "Folder management for Safelight",
+      "description": "Shows photos one folder at a time from the project's tree",
       "stars": 0,
       "createdAt": "2026-10-31T17:26:49Z",
       "updatedAt": "2026-11-12T05:22:09Z",
@@ -3969,7 +4083,7 @@
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
-      "description": "Select a connected area of similar colour with a click, as a mask component.",
+      "description": "Masks similar colour where you click, like a magic wand",
       "stars": 0,
       "createdAt": "2026-11-25T04:13:37Z",
       "updatedAt": "2026-11-25T04:14:16Z",
@@ -4010,7 +4124,7 @@
     },
     {
       "fullName": "anthonyreimche/Git-History",
-      "description": "A project's history as a real git repository: commit, try a look on a branch, see what changed since any commit, compare a photo with it, then keep it or throw it away.",
+      "description": "Saves versions of the whole project to go back to",
       "stars": 0,
       "createdAt": "2026-12-05T23:13:55Z",
       "updatedAt": "2026-12-05T23:14:20Z",
@@ -4058,7 +4172,7 @@
     },
     {
       "fullName": "anthonyreimche/Glass-Theme",
-      "description": "Glass Theme for Safelight",
+      "description": "See-through frosted grey, with the desktop behind it",
       "stars": 0,
       "createdAt": "2026-11-09T05:25:31Z",
       "updatedAt": "2026-11-10T03:59:39Z",
@@ -4092,7 +4206,7 @@
     },
     {
       "fullName": "anthonyreimche/Glow",
-      "description": "Glow for Safelight",
+      "description": "Lets bright lights bloom softly into their surroundings",
       "stars": 0,
       "createdAt": "2026-10-24T22:23:17Z",
       "updatedAt": "2026-11-05T05:18:25Z",
@@ -4137,7 +4251,7 @@
     },
     {
       "fullName": "anthonyreimche/GMIC",
-      "description": "GMIC support for Safelight",
+      "description": "Adds artistic filters, run by a separate program",
       "stars": 0,
       "createdAt": "2026-11-16T02:38:09Z",
       "updatedAt": "2026-11-16T02:39:18Z",
@@ -4179,7 +4293,7 @@
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
-      "description": "GPS-Track for Safelight",
+      "description": "Adds locations to photos from a phone or watch GPX file",
       "stars": 0,
       "createdAt": "2026-10-22T03:58:45Z",
       "updatedAt": "2026-11-05T05:18:41Z",
@@ -4222,7 +4336,7 @@
     },
     {
       "fullName": "anthonyreimche/Graduated-Density",
-      "description": "An optical graduated neutral density filter: darken (or brighten) one side of the photo with a soft or hard transition, neutral or tinted. Drag the line on the photo to move and turn it. Works before the tone mapping, the way a filter on the lens does, and inside masks.",
+      "description": "Darkens a bright sky or one side, like an ND filter",
       "stars": 0,
       "createdAt": "2026-11-23T03:39:24Z",
       "updatedAt": "2026-11-23T03:41:25Z",
@@ -4267,7 +4381,7 @@
     },
     {
       "fullName": "anthonyreimche/Heal",
-      "description": "Heal and clone tools for Safelight",
+      "description": "Removes dust, spots and blemishes where you paint",
       "stars": 0,
       "createdAt": "2026-11-01T16:41:40Z",
       "updatedAt": "2026-11-08T17:49:17Z",
@@ -4311,7 +4425,7 @@
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
-      "description": "High Pass Sharpening for Safelight",
+      "description": "Brings out the finest detail with a high-pass layer",
       "stars": 0,
       "createdAt": "2026-11-20T03:17:26Z",
       "updatedAt": "2026-11-20T03:19:32Z",
@@ -4353,7 +4467,7 @@
     },
     {
       "fullName": "anthonyreimche/Highlight-Inspection",
-      "description": "Redraws the Develop canvas from the RAW data, not the camera's preview, with shadows and midtones dimmed and the top stops stretched, so you can see what each highlight holds before it clips. View one colour channel at a time and mark clipped pixels in red. A view aid only: it never reaches your edits or exports.",
+      "description": "Shows what the RAW still holds in the brightest areas",
       "stars": 0,
       "createdAt": "2026-11-29T22:44:48Z",
       "updatedAt": "2026-11-29T22:45:21Z",
@@ -4397,7 +4511,7 @@
     },
     {
       "fullName": "anthonyreimche/Histogram",
-      "description": "Histogram for Safelight",
+      "description": "Graphs brightness and colour live and marks clipped tones",
       "stars": 0,
       "createdAt": "2026-10-31T17:31:33Z",
       "updatedAt": "2026-11-05T05:20:19Z",
@@ -4441,7 +4555,7 @@
     },
     {
       "fullName": "anthonyreimche/History",
-      "description": "History panel for Safelight",
+      "description": "Lists every step of an edit so you can go back to any",
       "stars": 0,
       "createdAt": "2026-11-14T18:16:14Z",
       "updatedAt": "2026-11-14T18:17:57Z",
@@ -4484,7 +4598,7 @@
     },
     {
       "fullName": "anthonyreimche/HSL",
-      "description": "HSL sliders for Safelight",
+      "description": "Changes hue, saturation and brightness of eight colours",
       "stars": 0,
       "createdAt": "2026-10-31T17:34:01Z",
       "updatedAt": "2026-11-08T17:45:36Z",
@@ -4529,7 +4643,7 @@
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
-      "description": "Immich support for Safelight",
+      "description": "Opens albums on your own Immich server for editing",
       "stars": 0,
       "createdAt": "2026-11-14T01:42:43Z",
       "updatedAt": "2026-11-29T18:40:08Z",
@@ -4575,7 +4689,7 @@
     },
     {
       "fullName": "anthonyreimche/Impulse-Noise-Reduction",
-      "description": "Impulse Noise Reduction for Safelight",
+      "description": "Removes hot pixels and stray bright or dark specks",
       "stars": 0,
       "createdAt": "2026-11-11T05:23:36Z",
       "updatedAt": "2026-11-11T05:26:01Z",
@@ -4619,7 +4733,7 @@
     },
     {
       "fullName": "anthonyreimche/Info",
-      "description": "Image info for Safelight",
+      "description": "Shows a photo's camera settings, date and keywords",
       "stars": 0,
       "createdAt": "2026-10-31T17:35:34Z",
       "updatedAt": "2026-11-05T05:21:21Z",
@@ -4664,7 +4778,7 @@
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
-      "description": "Input Colour Profiles for Safelight",
+      "description": "Keeps wide-gamut colour in JPEG, PNG and TIFF files",
       "stars": 0,
       "createdAt": "2026-11-11T05:11:59Z",
       "updatedAt": "2026-11-11T05:13:27Z",
@@ -4710,7 +4824,7 @@
     },
     {
       "fullName": "anthonyreimche/JPG-Tone-Match",
-      "description": "Match the decoded raw to your camera's JPG preview",
+      "description": "Makes the RAW look like the JPEG your camera made of it",
       "stars": 0,
       "createdAt": "2026-06-24T07:11:31Z",
       "updatedAt": "2026-11-05T03:30:55Z",
@@ -4752,7 +4866,7 @@
     },
     {
       "fullName": "anthonyreimche/Keyframes",
-      "description": "Safelight extension: edit a few keyframes of a time-lapse and blend every frame between them, with holy-grail setting changes evened out.",
+      "description": "Edits a time-lapse from a few frames, blending the rest",
       "stars": 0,
       "createdAt": "2026-11-29T22:43:43Z",
       "updatedAt": "2026-11-29T22:44:21Z",
@@ -4801,7 +4915,7 @@
     },
     {
       "fullName": "anthonyreimche/Keywords",
-      "description": "Keyword management for Safelight",
+      "description": "Filters the grid by keyword, with a count beside each one",
       "stars": 0,
       "createdAt": "2026-10-31T17:39:38Z",
       "updatedAt": "2026-11-05T05:22:08Z",
@@ -4845,7 +4959,7 @@
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
-      "description": "A shallow depth of field after the fact. Lens Blur estimates how far away each part of the photo is and blurs what lies outside the distance you pick, the way a lens would: the foreground spills softly over sharp edges, the background stays behind the subject, and bright points bloom into round, bubble, five-blade, ring or cat-eye bokeh.",
+      "description": "Blurs the background like a wide-open lens, with bokeh",
       "stars": 0,
       "createdAt": "2026-11-23T03:40:22Z",
       "updatedAt": "2026-11-23T03:42:07Z",
@@ -4892,7 +5006,7 @@
     },
     {
       "fullName": "anthonyreimche/Library",
-      "description": "Library module for Safelight",
+      "description": "Shows the project's photos in a grid to browse, sort and cull",
       "stars": 0,
       "createdAt": "2026-10-31T17:37:08Z",
       "updatedAt": "2026-11-05T05:22:52Z",
@@ -4941,7 +5055,7 @@
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
-      "description": "Library filters for Safelight",
+      "description": "Narrows the grid by rating, flag, label, keyword or edits",
       "stars": 0,
       "createdAt": "2026-10-31T17:41:40Z",
       "updatedAt": "2026-11-05T05:23:06Z",
@@ -4991,7 +5105,7 @@
     },
     {
       "fullName": "anthonyreimche/Library-Groups",
-      "description": "Group the Library's photos under headings by year, month or camera model. Each heading shows how many photos it holds, and a click closes or opens it. Photos without the information are gathered under Unknown.",
+      "description": "Puts photos under headings by year, month or camera",
       "stars": 0,
       "createdAt": "2026-12-31T03:13:41Z",
       "updatedAt": "2026-12-31T03:13:50Z",
@@ -5041,7 +5155,7 @@
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
-      "description": "Local Contrast for Safelight",
+      "description": "Adds clarity, or evens out light and dark for an HDR look",
       "stars": 0,
       "createdAt": "2026-11-14T03:51:47Z",
       "updatedAt": "2026-11-14T03:52:39Z",
@@ -5085,7 +5199,7 @@
     },
     {
       "fullName": "anthonyreimche/LUT-Tools",
-      "description": "LUT Tools for Safelight",
+      "description": "Applies LUTs and film looks, and saves a look as a LUT",
       "stars": 0,
       "createdAt": "2026-11-13T04:52:53Z",
       "updatedAt": "2026-11-13T04:53:43Z",
@@ -5131,7 +5245,7 @@
     },
     {
       "fullName": "anthonyreimche/Magnifier-Loupe",
-      "description": "A round magnifier that follows the pointer over the Develop photo or the Library grid, at 100, 200, 400 or 800 %. In Develop it shows your edit at the photo's own pixels whatever the zoom; it never takes a click, a pan or a zoom.",
+      "description": "Enlarges the area under the pointer to check focus",
       "stars": 0,
       "createdAt": "2026-11-23T03:40:10Z",
       "updatedAt": "2026-11-23T03:41:56Z",
@@ -5175,7 +5289,7 @@
     },
     {
       "fullName": "anthonyreimche/Map",
-      "description": "Map module for Safelight",
+      "description": "Shows where photos were taken and lets you place them",
       "stars": 0,
       "createdAt": "2026-09-30T20:39:16Z",
       "updatedAt": "2026-11-12T05:23:19Z",
@@ -5219,7 +5333,7 @@
     },
     {
       "fullName": "anthonyreimche/Masking",
-      "description": "Masking tools for Safelight",
+      "description": "Edits part of a photo by brush, gradient or colour range",
       "stars": 0,
       "createdAt": "2026-11-01T16:39:58Z",
       "updatedAt": "2026-11-08T17:49:35Z",
@@ -5268,7 +5382,7 @@
     },
     {
       "fullName": "anthonyreimche/Paint-Layers",
-      "description": "Paint Layers for Safelight",
+      "description": "Paints colour over the photo on up to four blended layers",
       "stars": 0,
       "createdAt": "2026-11-07T05:59:22Z",
       "updatedAt": "2026-11-07T06:00:26Z",
@@ -5314,7 +5428,7 @@
     },
     {
       "fullName": "anthonyreimche/Panel-Switches",
-      "description": "An on/off switch in the header of every Safelight Develop panel. Switching a panel off keeps its settings with the photo and puts it at its defaults, as one undoable step, so thumbnails and exports always match what you see.",
+      "description": "Turns a whole panel's edits off and on without losing them",
       "stars": 0,
       "createdAt": "2026-12-02T18:35:18Z",
       "updatedAt": "2026-12-02T18:36:17Z",
@@ -5359,7 +5473,7 @@
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
-      "description": "Parametric Tone Mappers for Safelight",
+      "description": "Offers AgX, Filmic and Sigmoid rendering with every slider",
       "stars": 0,
       "createdAt": "2026-10-26T02:24:38Z",
       "updatedAt": "2026-11-05T05:24:51Z",
@@ -5403,7 +5517,7 @@
     },
     {
       "fullName": "anthonyreimche/People",
-      "description": "Find the faces in your photos, group the ones that look alike and name them. A name becomes a keyword on every photo the person is in. Everything is read on this computer.",
+      "description": "Groups photos by face so you can name who is in them",
       "stars": 0,
       "createdAt": "2026-12-05T23:13:13Z",
       "updatedAt": "2026-12-05T23:13:42Z",
@@ -5450,7 +5564,7 @@
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
-      "description": "Opens pixel-shift RAW files as one full-colour image: the four frames a Pentax shoots into one PEF or DNG, or a Sony ARQ, merged so every pixel has its own red, green and blue, with no demosaicing. Anything that moved between the frames is found and filled from one frame, so it doesn't show as a coloured ghost.",
+      "description": "Merges multi-shot RAW files from Pentax and Sony cameras",
       "stars": 0,
       "createdAt": "2026-11-23T03:40:33Z",
       "updatedAt": "2026-11-23T03:42:16Z",
@@ -5497,7 +5611,7 @@
     },
     {
       "fullName": "anthonyreimche/Presets",
-      "description": "Presets for Safelight",
+      "description": "Saves a set of adjustments to reuse on other photos",
       "stars": 0,
       "createdAt": "2026-10-31T17:43:06Z",
       "updatedAt": "2026-11-05T05:25:17Z",
@@ -5541,7 +5655,7 @@
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
-      "description": "Pyramid Local Contrast for Safelight",
+      "description": "Boosts or smooths detail with a slider for each of eight sizes",
       "stars": 0,
       "createdAt": "2026-09-24T02:39:50Z",
       "updatedAt": "2026-11-05T05:25:38Z",
@@ -5587,7 +5701,7 @@
     },
     {
       "fullName": "anthonyreimche/RAW-Denoise",
-      "description": "RAW Denoise for Safelight",
+      "description": "Cleans noise from RAW files as they open",
       "stars": 0,
       "createdAt": "2026-11-06T20:25:38Z",
       "updatedAt": "2026-11-06T20:31:41Z",
@@ -5630,7 +5744,7 @@
     },
     {
       "fullName": "anthonyreimche/Reference-View",
-      "description": "Pins a reference photo beside the one you're editing in Develop, so you can match a set by eye. With Colour Mapping installed, match the photo's colours to the reference in one click.",
+      "description": "Pins another photo beside your edit to match by eye",
       "stars": 0,
       "createdAt": "2026-11-26T03:37:42Z",
       "updatedAt": "2026-11-26T03:38:26Z",
@@ -5673,7 +5787,7 @@
     },
     {
       "fullName": "anthonyreimche/Relight",
-      "description": "Relight for Safelight",
+      "description": "Adds lights you place that fall across faces and surfaces",
       "stars": 0,
       "createdAt": "2026-11-13T04:56:48Z",
       "updatedAt": "2026-11-13T04:58:39Z",
@@ -5719,7 +5833,7 @@
     },
     {
       "fullName": "anthonyreimche/Retinex",
-      "description": "Retinex for Safelight",
+      "description": "Clears haze and opens up shadows in flat, foggy photos",
       "stars": 0,
       "createdAt": "2026-11-15T01:03:53Z",
       "updatedAt": "2026-11-29T18:40:09Z",
@@ -5763,7 +5877,7 @@
     },
     {
       "fullName": "anthonyreimche/Saturation-and-Density",
-      "description": "Saturation and Density for Safelight",
+      "description": "Makes colours richer and deeper instead of brighter",
       "stars": 0,
       "createdAt": "2026-11-11T05:03:50Z",
       "updatedAt": "2026-11-11T05:09:11Z",
@@ -5807,7 +5921,7 @@
     },
     {
       "fullName": "anthonyreimche/Saturation-Curve",
-      "description": "Saturation Curve for Safelight",
+      "description": "Boosts or mutes colours by hue, lightness or vividness",
       "stars": 0,
       "createdAt": "2026-11-08T19:56:08Z",
       "updatedAt": "2026-11-09T05:28:07Z",
@@ -5851,7 +5965,7 @@
     },
     {
       "fullName": "anthonyreimche/Select-Background",
-      "description": "A one-click mask component for everything but the photo's main subject, found on your computer by a model that follows fine edges closely.",
+      "description": "Masks everything except the main subject in one click",
       "stars": 0,
       "createdAt": "2026-12-06T05:23:23Z",
       "updatedAt": "2026-12-06T05:23:45Z",
@@ -5894,7 +6008,7 @@
     },
     {
       "fullName": "anthonyreimche/Select-Subject",
-      "description": "A one-click mask component for the photo's main subject, found on your computer by a model that follows fine edges closely.",
+      "description": "Masks the main subject in one click, fine edges included",
       "stars": 0,
       "createdAt": "2026-12-06T05:22:50Z",
       "updatedAt": "2026-12-06T05:23:10Z",
@@ -5937,7 +6051,7 @@
     },
     {
       "fullName": "anthonyreimche/Sessions",
-      "description": "Lay a project out as a session for a studio shoot or a trip: Capture, Selects, Output and Trash folders. Move picks to Selects and rejects to the session's Trash with a key, empty the Trash to the Recycle Bin when you're sure, and keep Trash and Output out of the grid until you open them.",
+      "description": "Sorts a shoot into Capture, Selects, Output and Trash",
       "stars": 0,
       "createdAt": "2026-11-29T22:41:57Z",
       "updatedAt": "2026-11-29T22:42:57Z",
@@ -5985,7 +6099,7 @@
     },
     {
       "fullName": "anthonyreimche/Sharpen-Edges",
-      "description": "Sharpen Edges for Safelight",
+      "description": "Firms up soft outlines without adding halos",
       "stars": 0,
       "createdAt": "2026-11-11T04:34:53Z",
       "updatedAt": "2026-11-29T18:40:10Z",
@@ -6029,7 +6143,7 @@
     },
     {
       "fullName": "anthonyreimche/Sharpen-Microcontrast",
-      "description": "Sharpen Microcontrast for Safelight",
+      "description": "Lifts fine texture, easing off in flat, bright and dark areas",
       "stars": 0,
       "createdAt": "2026-11-11T04:41:52Z",
       "updatedAt": "2026-11-29T18:40:11Z",
@@ -6072,7 +6186,7 @@
     },
     {
       "fullName": "anthonyreimche/Skin-Tone-Brush",
-      "description": "Frequency separation for Safelight",
+      "description": "Smooths blotchy skin where you paint, keeping pores",
       "stars": 0,
       "createdAt": "2026-11-13T04:59:47Z",
       "updatedAt": "2026-11-14T02:25:05Z",
@@ -6118,7 +6232,7 @@
     },
     {
       "fullName": "anthonyreimche/Sky-Replacement",
-      "description": "Swap the sky for one from your own library. Sky Replacement finds the sky and any water in the photo, places the new sky on the horizon, carries it into reflections, and relights the rest of the scene toward the new sky's brightness and colour.",
+      "description": "Puts a sky of your own into the photo and relights it",
       "stars": 0,
       "createdAt": "2026-11-29T23:39:37Z",
       "updatedAt": "2026-11-29T23:40:28Z",
@@ -6163,7 +6277,7 @@
     },
     {
       "fullName": "anthonyreimche/Snapshots",
-      "description": "Snapshots for Safelight",
+      "description": "Keeps named versions of an edit to return to or compare",
       "stars": 0,
       "createdAt": "2026-11-17T03:41:42Z",
       "updatedAt": "2026-11-17T03:43:09Z",
@@ -6207,7 +6321,7 @@
     },
     {
       "fullName": "anthonyreimche/Social-Export",
-      "description": "Share photos sized and shaped for each social network. Post straight to Bluesky, Mastodon and Pixelfed with alt text, or save files ready for Instagram, Facebook, X and Threads and open the site. Copy one to paste anywhere.",
+      "description": "Posts to Bluesky or Mastodon and sizes for Instagram",
       "stars": 0,
       "createdAt": "2026-11-25T03:40:48Z",
       "updatedAt": "2026-11-25T03:41:47Z",
@@ -6254,7 +6368,7 @@
     },
     {
       "fullName": "anthonyreimche/Soft-Proofing",
-      "description": "Soft Proofing tools for Safelight",
+      "description": "Shows how a photo will print or look on another screen",
       "stars": 0,
       "createdAt": "2026-11-16T01:44:43Z",
       "updatedAt": "2026-11-16T01:52:58Z",
@@ -6304,7 +6418,7 @@
     },
     {
       "fullName": "anthonyreimche/Stacking-Tools",
-      "description": "Focus stacking, HDR exposure merge and panorama stitching for Safelight, written back to your library as a 16-bit TIFF. Runs entirely on your machine (bundled OpenCV).",
+      "description": "Merges shots into focus stacks, HDR photos or panoramas",
       "stars": 0,
       "createdAt": "2026-11-30T04:53:51Z",
       "updatedAt": "2026-11-30T04:54:12Z",
@@ -6355,7 +6469,7 @@
     },
     {
       "fullName": "anthonyreimche/Studio-Collab",
-      "description": "Studio collab tools for Safelight",
+      "description": "Keeps a team's ratings, edits and notes in step",
       "stars": 0,
       "createdAt": "2026-11-14T04:55:06Z",
       "updatedAt": "2026-11-14T04:57:40Z",
@@ -6408,7 +6522,7 @@
     },
     {
       "fullName": "anthonyreimche/Terminal",
-      "description": "Terminal for Safelight",
+      "description": "Runs typed commands, effects and imaging services",
       "stars": 0,
       "createdAt": "2026-11-14T07:00:53Z",
       "updatedAt": "2026-11-14T07:02:50Z",
@@ -6458,7 +6572,7 @@
     },
     {
       "fullName": "anthonyreimche/Texture-Brushes",
-      "description": "Texture Brushes for Safelight",
+      "description": "Adds fog, cloud, rain and snow brushes to Paint Layers",
       "stars": 0,
       "createdAt": "2026-11-14T05:16:55Z",
       "updatedAt": "2026-11-29T18:40:11Z",
@@ -6500,7 +6614,7 @@
     },
     {
       "fullName": "anthonyreimche/Tone-Curve",
-      "description": "Tone curve for Safelight",
+      "description": "Shapes contrast on a curve, overall or per channel",
       "stars": 0,
       "createdAt": "2026-11-01T03:54:00Z",
       "updatedAt": "2026-11-08T17:50:27Z",
@@ -6544,7 +6658,7 @@
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
-      "description": "Tone Equalizer for Safelight",
+      "description": "Brightens or darkens nine exposure ranges separately",
       "stars": 0,
       "createdAt": "2026-10-20T15:12:06Z",
       "updatedAt": "2026-11-05T05:27:52Z",
@@ -6589,7 +6703,7 @@
     },
     {
       "fullName": "anthonyreimche/Tone-Levels",
-      "description": "Tone levels for Safelight",
+      "description": "Sets black, grey and white points over the histogram",
       "stars": 0,
       "createdAt": "2026-10-20T03:41:30Z",
       "updatedAt": "2026-11-05T05:28:06Z",
@@ -6636,7 +6750,7 @@
     },
     {
       "fullName": "anthonyreimche/Transform",
-      "description": "Transform tools for Safelight",
+      "description": "Straightens leaning buildings and tilted horizons",
       "stars": 0,
       "createdAt": "2026-11-02T14:30:56Z",
       "updatedAt": "2026-11-05T05:28:21Z",
@@ -6681,7 +6795,7 @@
     },
     {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
-      "description": "USM and RL Sharpening for Safelight",
+      "description": "Sharpens with unsharp mask or deconvolution",
       "stars": 0,
       "createdAt": "2026-11-10T04:37:39Z",
       "updatedAt": "2026-11-11T05:08:18Z",
@@ -6724,7 +6838,7 @@
     },
     {
       "fullName": "anthonyreimche/Wavelet-Decompose",
-      "description": "The photo split into up to seven wavelet detail scales and a residual, each scale with its own opacity: lower a scale to soften skin or blemishes at that size, raise one to bring out texture. Show any scale on its own as a grey detail layer, and use it inside masks.",
+      "description": "Splits detail into layers by size, to soften skin or lift texture",
       "stars": 0,
       "createdAt": "2026-11-25T04:06:39Z",
       "updatedAt": "2026-11-25T04:07:19Z",
@@ -6768,7 +6882,7 @@
     },
     {
       "fullName": "anthonyreimche/White-Balance",
-      "description": "White Balance for Safelight",
+      "description": "Removes colour casts with temperature and tint",
       "stars": 0,
       "createdAt": "2026-11-01T03:51:08Z",
       "updatedAt": "2026-11-08T17:51:08Z",
@@ -6816,7 +6930,7 @@
     },
     {
       "fullName": "anthonyreimche/Zones",
-      "description": "Zones for Safelight",
+      "description": "Applies the zone system: drag borders to shift tones",
       "stars": 0,
       "createdAt": "2026-11-14T02:23:49Z",
       "updatedAt": "2026-11-14T02:24:31Z",
@@ -6848,19 +6962,19 @@
       "screenshots": [],
       "worksWith": [],
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Zones/releases/download/v1.3.0/Zones-1.3.0.zip"
+          "https://github.com/anthonyreimche/Zones/releases/download/v1.4.1/Zones-1.4.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 34
+      "downloads": 37
     },
     {
       "fullName": "oatbiscuit/safelight-theme-adwaita",
-      "description": "A Safelight Adwaita Theme",
+      "description": "Adwaita theme.",
       "stars": 0,
       "createdAt": "2026-06-22T11:39:50Z",
       "updatedAt": "2026-06-22T21:06:52Z",
@@ -6889,7 +7003,7 @@
     },
     {
       "fullName": "oatbiscuit/safelight-theme-catppuccin-frappe",
-      "description": "A Safelight Catppuccin Frappe Theme",
+      "description": "Catppuccin Frappe theme.",
       "stars": 0,
       "createdAt": "2026-06-21T22:52:57Z",
       "updatedAt": "2026-06-21T23:47:31Z",
@@ -6918,7 +7032,7 @@
     },
     {
       "fullName": "oatbiscuit/safelight-theme-catppuccin-latte",
-      "description": "A Safelight Catppuccin Latte Theme",
+      "description": "Catppuccin-latte theme.",
       "stars": 0,
       "createdAt": "2026-06-21T22:50:21Z",
       "updatedAt": "2026-06-21T23:45:56Z",
@@ -6947,7 +7061,7 @@
     },
     {
       "fullName": "oatbiscuit/safelight-theme-catppuccin-macchiato",
-      "description": "A Safelight Catppuccin Macchiato Theme",
+      "description": "Catppuccin Macchiato theme.",
       "stars": 0,
       "createdAt": "2026-06-21T22:46:22Z",
       "updatedAt": "2026-06-21T23:43:43Z",
@@ -6976,7 +7090,7 @@
     },
     {
       "fullName": "OPGERUIMD97/gmic-studio-bundle",
-      "description": "G'MIC Studio for Safelight — filter stack, templates, batch bake and per-photo bake recipes. Runs gmic via api.programs (Safelight ≥3.2.6).",
+      "description": "G'MIC Studio. Filter stack, per-photo bake recipes, templates…",
       "stars": 0,
       "createdAt": "2026-11-25T21:50:45Z",
       "updatedAt": "2026-12-11T07:54:32Z",
@@ -7027,7 +7141,7 @@
     },
     {
       "fullName": "OPGERUIMD97/safelight-near-black",
-      "description": "Near-black theme for Safelight. White accent, soft grey text and charcoal panels.",
+      "description": "Near-black theme for Safelight. White accent, soft grey text and…",
       "stars": 0,
       "createdAt": "2026-12-05T11:22:50Z",
       "updatedAt": "2026-12-05T11:23:01Z",
