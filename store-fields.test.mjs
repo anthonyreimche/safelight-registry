@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { LIMITS, cleanDeprecated, cleanDescription, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseDescriptions, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveDescription, resolveType } from "./store-fields.mjs";
+import { LIMITS, cleanDeprecated, cleanDescription, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseDescriptions, parseGroups, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveDescription, resolveGroups, resolveType } from "./store-fields.mjs";
 
 const committed = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 
@@ -394,4 +394,28 @@ test("a manifest not marked deprecated gives nothing", () => {
   for (const deprecated of [undefined, null, false, "yes", []])
     assert.equal(cleanDeprecated("acme/old", { deprecated }), null);
   assert.equal(cleanDeprecated("acme/old", null), null);
+});
+
+test("an extension's groups start with those under its first category", () => {
+  const vocabulary = { categories: [{ slug: "tone" }, { slug: "detail" }], types: [] };
+  const store = parseGroups(
+    {
+      schema: 1,
+      groups: [
+        { slug: "contrast", category: "tone", label: "Local contrast", extensions: ["Acme/Warp"] },
+        { slug: "reshape", category: "detail", label: "Retouch and reshape", extensions: ["acme/warp"] },
+      ],
+    },
+    vocabulary,
+  );
+  assert.deepEqual(store.errors, []);
+  assert.deepEqual(resolveGroups("ACME/warp", ["detail"], store), ["reshape", "contrast"]);
+  assert.deepEqual(resolveGroups("acme/warp", [], store), ["contrast", "reshape"]);
+  assert.deepEqual(resolveGroups("acme/other", ["detail"], store), []);
+});
+
+test("an extension may not be in more groups than the app keeps", () => {
+  const groups = Array.from({ length: LIMITS.groupsPerRepo + 1 }, (_, i) => ({ slug: `g${i}`, category: "tone", label: "G", extensions: ["acme/one"] }));
+  const { errors } = parseGroups({ schema: 1, groups }, { categories: [{ slug: "tone" }], types: [] });
+  assert.deepEqual(errors, [`"acme/one" is in more than ${LIMITS.groupsPerRepo} groups`]);
 });

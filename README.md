@@ -20,6 +20,7 @@ It is a community safety aid, **not a guarantee**. See [Scope & disclaimer](#sco
 | `registry.json` | The store's **browse catalogue** — auto-generated, do not hand-edit. See [Registry index](#registry-index-registryjson). |
 | [`categories.json`](categories.json) | The Extensions store's categories: slug, label, description, aliases, and the type badges. Hand-edited. See [Store categories](#store-categories-categoriesjson). |
 | [`category-overrides.json`](category-overrides.json) | Categories for repos whose authors haven't tagged one. Used only when the repo has no purpose topic and no matching manifest categories. |
+| [`groups.json`](groups.json) | The smaller groups inside each category (Grain and noise, Sharpness and focus) and the extensions in them. Hand-edited. See [Store groups](#store-groups-groupsjson). |
 | [`descriptions.json`](descriptions.json) | The line on an extension's store card, for the extensions the registry describes itself. Hand-edited. See [Card lines](#card-lines-descriptionsjson). |
 | [`deprecated.json`](deprecated.json) | Extensions the registry lists as discontinued, with the repo that replaces them and a message. Wins over a manifest's own `deprecated`. The store shows a Discontinued bar with Install replacement and Uninstall. |
 | [`changes/`](changes/) | Merged requests waiting to be applied, one file per request. See [Requests](#requests). |
@@ -44,7 +45,7 @@ and committed automatically by the
 schedule (every 15 minutes), on demand (the **Run workflow** button), on an
 `extension-updated` repository dispatch from an extension repo, and whenever
 `verified.json`, `banned.json`, `categories.json`, `category-overrides.json`,
-`descriptions.json`, `store-fields.mjs` or the generator change. Banned
+`groups.json`, `descriptions.json`, `store-fields.mjs` or the generator change. Banned
 repos/owners are excluded at build time as well as enforced live.
 
 **Setup (one time):** in the repo's **Settings ▸ Actions ▸ General ▸ Workflow
@@ -329,6 +330,30 @@ categories; type slugs differ from category slugs; at most 16 categories.
 Overrides name `owner/repo` once each, with 1–3 known slugs, none repeated.
 
 Run `node --test store-fields.test.mjs validate-categories.test.mjs build-registry.test.mjs && node validate-categories.mjs`
+before opening a pull request.
+
+## Store groups (`groups.json`)
+
+A category holds about twenty extensions; a group holds the few that do one
+job, small enough to read all of. The store lists every category's groups on its
+home page, filters a category by them, and shows an extension's page the others
+in its first group. Search matches their labels.
+
+Each group has a `slug` (never change one: it is what the app remembers), the
+`category` it sits under, a `label` of up to 32 characters that names the job
+in a photographer's words, and its `extensions`. An extension can be in up to
+four groups, also under other categories than its own; those under its first
+category come first. File order is display order.
+
+An extension in no group still shows in its category and in search. The build
+logs which ones those are, so a new extension gets its group once it is in the
+catalogue. App versions before 3.3.1 ignore groups.
+
+`validate-groups.mjs` (in CI) refuses an unknown category, a slug that a
+category, type badge or other group has, and a repo that isn't in
+`registry.json`.
+
+Run `node --test validate-groups.test.mjs store-fields.test.mjs build-registry.test.mjs && node validate-groups.mjs`
 before opening a pull request.
 
 ## Card lines (`descriptions.json`)

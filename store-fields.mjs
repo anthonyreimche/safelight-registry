@@ -1,20 +1,22 @@
 // Store grouping for registry.json: the category vocabulary (categories.json),
 // the categories the registry gives repos their authors left untagged
-// (category-overrides.json), the lines it writes for store cards
-// (descriptions.json), and the per-repo fields the Extensions store shows,
+// (category-overrides.json), the smaller groups inside the categories
+// (groups.json), the lines it writes for store cards (descriptions.json), and the per-repo fields the Extensions store shows,
 // groups and links by. Pure functions shared by build-registry.mjs,
-// validate-categories.mjs and validate-descriptions.mjs. The app reads the
-// results in registry.json, never these files.
+// validate-categories.mjs, validate-groups.mjs and validate-descriptions.mjs.
+// The app reads the results in registry.json, never these files.
 
 export const SLUG = /^[a-z][a-z0-9-]{0,23}$/;
-// The store's Browse keys: its home page and the uncategorised list.
-export const RESERVED = ["home", "other"];
+// The store's Browse keys: its home page, everything and the uncategorised list.
+export const RESERVED = ["home", "all", "other"];
 export const REPO = /^[\w.-]+\/[\w.-]+$/;
 export const LIMITS = {
   name: 60,
   categories: 16,
   perRepo: 3,
   label: 24,
+  groupLabel: 32,
+  groupsPerRepo: 4,
   description: 140,
   cardLine: 65, // what a store card shows in full on its two lines
   keywords: 20,
@@ -152,6 +154,64 @@ export function parseOverrides(doc, vocabulary) {
   return { overrides, errors };
 }
 
+/** groups.json → { groups, members, errors }: the groups in display order, and
+ *  lowercased repo → the slugs of its groups. With `listed`, the catalogue's
+ *  lowercased repos, any other repo is an error; the build leaves it out, so
+ *  a repo that leaves the catalogue can't stop it. */
+export function parseGroups(doc, vocabulary, listed) {
+  const groups = [];
+  const members = new Map();
+  if (!isObject(doc)) return { groups, members, errors: ["groups.json must be an object"] };
+  const errors = [];
+  if (doc.schema !== 1) errors.push("schema must be 1");
+  if (!Array.isArray(doc.groups)) return { groups, members, errors: [...errors, "groups must be an array"] };
+  const categories = vocabulary?.categories ?? [];
+  // The app keeps one slug space for categories, type badges and groups.
+  const taken = new Set([...categories, ...(vocabulary?.types ?? [])].map((c) => c.slug));
+  doc.groups.forEach((g, i) => {
+    const at = `groups[${i}]`;
+    if (!isObject(g)) {
+      errors.push(`${at} must be an object`);
+      return;
+    }
+    if (typeof g.slug !== "string" || !SLUG.test(g.slug)) errors.push(`${at}.slug must match ${SLUG}`);
+    else if (RESERVED.includes(g.slug)) errors.push(`${at}.slug "${g.slug}" is reserved by the store`);
+    else if (taken.has(g.slug)) errors.push(`${at}.slug "${g.slug}" is already taken`);
+    else taken.add(g.slug);
+    checkText(errors, `${at}.label`, g.label, LIMITS.groupLabel);
+    if (!categories.some((c) => c.slug === g.category)) errors.push(`${at} names unknown category "${g.category}"`);
+    groups.push({ slug: String(g.slug ?? ""), label: String(g.label ?? "").trim(), category: String(g.category ?? "") });
+    if (!Array.isArray(g.extensions) || g.extensions.length === 0) {
+      errors.push(`${at}.extensions must be a non-empty array`);
+      return;
+    }
+    for (const repo of g.extensions) {
+      const key = lc(repo);
+      if (!REPO.test(key)) {
+        errors.push(`${at} has "${repo}", which must be "owner/repo"`);
+        continue;
+      }
+      const slugs = members.get(key) ?? [];
+      if (slugs.includes(g.slug)) {
+        errors.push(`${at} repeats "${repo}"`);
+        continue;
+      }
+      if (listed && !listed.has(key)) errors.push(`${at} has "${repo}", which is not in registry.json`);
+      if (slugs.length === LIMITS.groupsPerRepo) errors.push(`"${repo}" is in more than ${LIMITS.groupsPerRepo} groups`);
+      members.set(key, [...slugs, g.slug]);
+    }
+  });
+  return { groups, members, errors };
+}
+
+/** One repo's groups, those under its first category first: the store compares
+ *  an extension with the others in its first group. */
+export function resolveGroups(fullName, categories, { groups, members }) {
+  const own = new Set(groups.filter((g) => g.category === categories[0]).map((g) => g.slug));
+  const slugs = members.get(lc(fullName)) ?? [];
+  return [...slugs.filter((s) => own.has(s)), ...slugs.filter((s) => !own.has(s))];
+}
+
 /** descriptions.json → { descriptions, errors }: lowercased repo → card line.
  *  With `listed`, the catalogue's lowercased repos, any other repo is an
  *  error; the build leaves it out, so a repo that leaves the catalogue can't
@@ -186,9 +246,10 @@ export function parseDescriptions(doc, listed) {
 }
 
 /** The vocabulary as registry.json publishes it: aliases only matter here. */
-export const publicVocabulary = ({ categories, types }) => ({
+export const publicVocabulary = ({ categories, types, groups = [] }) => ({
   categories: categories.map(({ slug, label, description }) => ({ slug, label, description })),
   types: types.map(({ slug, label }) => ({ slug, label })),
+  ...(groups.length > 0 ? { groups } : {}),
 });
 
 // ── Per-repo fields ──

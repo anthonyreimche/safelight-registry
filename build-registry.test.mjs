@@ -231,6 +231,13 @@ const FIXTURE_CATEGORIES = {
   ],
 };
 const FIXTURE_OVERRIDES = { schema: 1, repos: { "acme/watermark": ["export"] } };
+const FIXTURE_GROUPS = {
+  schema: 1,
+  groups: [
+    { slug: "contrast", category: "tone", label: "Local contrast", extensions: ["acme/warp"] },
+    { slug: "reshape", category: "detail", label: "Retouch and reshape", extensions: ["Acme/Warp"] },
+  ],
+};
 const FIXTURE_DESCRIPTIONS = { schema: 1, repos: { "Acme/Warp": "Pushes and twists parts of the photo" } };
 
 const store = await (async () => {
@@ -240,16 +247,18 @@ const store = await (async () => {
       tmp.put("categories.json", FIXTURE_CATEGORIES),
       tmp.put("overrides.json", FIXTURE_OVERRIDES),
       tmp.put("descriptions.json", FIXTURE_DESCRIPTIONS),
+      tmp.put("groups.json", FIXTURE_GROUPS),
     );
   } finally {
     tmp.cleanup();
   }
 })();
 
-test("the committed categories.json, category-overrides.json and descriptions.json load", async () => {
-  const committed = await loadStoreConfig(file("categories.json"), file("category-overrides.json"), file("descriptions.json"));
+test("the committed categories.json, category-overrides.json, descriptions.json and groups.json load", async () => {
+  const committed = await loadStoreConfig(file("categories.json"), file("category-overrides.json"), file("descriptions.json"), file("groups.json"));
   assert.ok(committed.vocabulary.categories.length > 0);
   assert.ok(committed.descriptions.size > 0);
+  assert.ok(committed.groups.length > 0 && committed.members.size > 0);
 });
 
 test("a card line comes from descriptions.json, then the manifest, then GitHub", () => {
@@ -397,10 +406,11 @@ test("the payload carries the public vocabulary and two-way links", () => {
   assert.deepEqual(payload.types.map((t) => t.slug), ["module", "pipeline", "panel"]);
   assert.deepEqual(payload.extensions[0].worksWith, ["anthonyreimche/GPS-Track"]);
   assert.deepEqual(payload.extensions[1].worksWith, ["anthonyreimche/Map"]);
-  assert.deepEqual(Object.keys(payload).slice(-3), ["categories", "types", "extensions"]);
+  assert.deepEqual(payload.groups[1], { slug: "reshape", label: "Retouch and reshape", category: "detail" });
+  assert.deepEqual(Object.keys(payload).slice(-4), ["categories", "types", "groups", "extensions"]);
 });
 
-test("loadStoreConfig refuses broken files, and allows no overrides or descriptions file", async () => {
+test("loadStoreConfig refuses broken files, and allows no overrides, descriptions or groups file", async () => {
   const tmp = tempFiles();
   try {
     const categories = tmp.put("categories.json", FIXTURE_CATEGORIES);
@@ -410,13 +420,16 @@ test("loadStoreConfig refuses broken files, and allows no overrides or descripti
     const badCategories = tmp.put("bad-categories.json", { schema: 1, categories: [] });
     await assert.rejects(loadStoreConfig(badCategories, overrides, descriptions), /categories must be a non-empty array/);
     const badOverrides = tmp.put("bad-overrides.json", { schema: 1, repos: { "acme/one": ["nope"] } });
-    await assert.rejects(loadStoreConfig(categories, badOverrides, descriptions), /unknown category "nope"/);
+    await assert.rejects(loadStoreConfig(categories, badOverrides, descriptions, absent), /unknown category "nope"/);
     const badDescriptions = tmp.put("bad-descriptions.json", { schema: 1, repos: { "acme/one": "" } });
-    await assert.rejects(loadStoreConfig(categories, overrides, badDescriptions), /repos\["acme\/one"\] must not be empty/);
-    const none = await loadStoreConfig(categories, absent, absent);
+    await assert.rejects(loadStoreConfig(categories, overrides, badDescriptions, absent), /repos\["acme\/one"\] must not be empty/);
+    const badGroups = tmp.put("bad-groups.json", { schema: 1, groups: [{ slug: "noise", category: "nope", label: "Noise", extensions: ["acme/one"] }] });
+    await assert.rejects(loadStoreConfig(categories, overrides, descriptions, badGroups), /unknown category "nope"/);
+    const none = await loadStoreConfig(categories, absent, absent, absent);
     assert.equal(none.overrides.size, 0);
     assert.equal(none.descriptions.size, 0);
-    await assert.rejects(loadStoreConfig(absent, overrides, descriptions));
+    assert.equal(none.members.size, 0);
+    await assert.rejects(loadStoreConfig(absent, overrides, descriptions, absent));
   } finally {
     tmp.cleanup();
   }

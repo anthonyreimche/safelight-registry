@@ -31,8 +31,8 @@
 //
 // `description` is the line a store card shows: descriptions.json's, else the
 // manifest's description, else GitHub's. It and the store fields come from
-// categories.json, category-overrides.json, descriptions.json and each repo's
-// HEAD safelight.json; see store-fields.mjs.
+// categories.json, category-overrides.json, groups.json, descriptions.json and
+// each repo's HEAD safelight.json; see store-fields.mjs.
 
 import { writeFile, readFile } from "node:fs/promises";
 import { parseDeprecated } from "./apply-changes.mjs";
@@ -46,11 +46,13 @@ import {
   linkWorksWith,
   parseCategories,
   parseDescriptions,
+  parseGroups,
   parseOverrides,
   publicVocabulary,
   resolveAssetUrl,
   resolveCategories,
   resolveDescription,
+  resolveGroups,
   resolveType,
 } from "./store-fields.mjs";
 
@@ -61,6 +63,7 @@ const BANNED_FILE = process.env.BANNED_FILE || "banned.json";
 const VERIFIED_FILE = process.env.VERIFIED_FILE || "verified.json";
 const CATEGORIES_FILE = process.env.CATEGORIES_FILE || "categories.json";
 const OVERRIDES_FILE = process.env.OVERRIDES_FILE || "category-overrides.json";
+const GROUPS_FILE = process.env.GROUPS_FILE || "groups.json";
 const DESCRIPTIONS_FILE = process.env.DESCRIPTIONS_FILE || "descriptions.json";
 const DEPRECATED_FILE = process.env.DEPRECATED_FILE || "deprecated.json";
 const MAX_PAGES = 10; // 10 × 100 = up to 1000 extensions; raise if ever needed
@@ -107,24 +110,27 @@ function isBanned(fullName, banned) {
 
 // ── Store grouping ────────────────────────────────────────────────────────────
 const NO_REPOS = { schema: 1, repos: {} };
+const NO_GROUPS = { schema: 1, groups: [] };
 
-// A file keyed by repo; a missing one names none.
-async function readRepoFile(file) {
+// A file of the maintainer's choices; a missing one makes none.
+async function readRepoFile(file, none = NO_REPOS) {
   try {
     return JSON.parse(await readFile(file, "utf8"));
   } catch (e) {
-    if (e?.code === "ENOENT") return NO_REPOS;
+    if (e?.code === "ENOENT") return none;
     throw e;
   }
 }
 
 // The vocabulary must parse: a build that can't read it stops here rather
 // than publish an index without categories. No overrides file is no
-// overrides, and no descriptions file is no lines of the registry's own.
+// overrides, no groups file no groups, and no descriptions file no lines of
+// the registry's own.
 export async function loadStoreConfig(
   categoriesFile = CATEGORIES_FILE,
   overridesFile = OVERRIDES_FILE,
   descriptionsFile = DESCRIPTIONS_FILE,
+  groupsFile = GROUPS_FILE,
 ) {
   const { vocabulary, errors } = parseCategories(JSON.parse(await readFile(categoriesFile, "utf8")));
   if (!vocabulary) throw new Error(`${categoriesFile}: ${errors.join("; ")}`);
@@ -132,7 +138,9 @@ export async function loadStoreConfig(
   if (overrideErrors.length) throw new Error(`${overridesFile}: ${overrideErrors.join("; ")}`);
   const { descriptions, errors: lineErrors } = parseDescriptions(await readRepoFile(descriptionsFile));
   if (lineErrors.length) throw new Error(`${descriptionsFile}: ${lineErrors.join("; ")}`);
-  return { vocabulary, overrides, descriptions };
+  const { groups, members, errors: groupErrors } = parseGroups(await readRepoFile(groupsFile, NO_GROUPS), vocabulary);
+  if (groupErrors.length) throw new Error(`${groupsFile}: ${groupErrors.join("; ")}`);
+  return { vocabulary: { ...vocabulary, groups }, overrides, descriptions, groups, members };
 }
 
 // Reverse Works with links need the verified list; missing means none verified.
@@ -600,6 +608,7 @@ async function main() {
       avatarUrl,
       thumbnail,
       ...withCuratedDeprecation(own.fields, deprecated, r.full_name),
+      groups: resolveGroups(r.full_name, own.fields.categories, storeConfig),
       worksWith: [],
       ...(await versionFields(r.full_name, manifest, previous)),
     };
@@ -613,6 +622,9 @@ async function main() {
   for (const [from, targets] of declared)
     for (const t of targets)
       if (!listed.has(t.toLowerCase())) console.error(`${from}: worksWith ${t} is not in the catalogue`);
+
+  const ungrouped = extensions.filter((e) => e.groups.length === 0 && !e.deprecated).map((e) => e.fullName);
+  if (ungrouped.length) console.error(`In no group of groups.json: ${ungrouped.join(", ")}`);
 
   const payload = catalogPayload({
     extensions,

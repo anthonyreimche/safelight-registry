@@ -1,6 +1,6 @@
 # Validates categories.json (the Extensions store's category vocabulary),
-# category-overrides.json and descriptions.json (the lines on store cards)
-# with the parsers build-registry.mjs uses, so a bad edit fails on its pull
+# category-overrides.json, groups.json (the groups inside them) and
+# descriptions.json (the lines on store cards) with the parsers build-registry.mjs uses, so a bad edit fails on its pull
 # request instead of in the hourly registry build.
 
 name: Validate store categories
@@ -12,12 +12,15 @@ on:
       - categories.json
       - category-overrides.json
       - descriptions.json
+      - groups.json
       - store-fields.mjs
       - store-fields.test.mjs
       - validate-categories.mjs
       - validate-categories.test.mjs
       - validate-descriptions.mjs
       - validate-descriptions.test.mjs
+      - validate-groups.mjs
+      - validate-groups.test.mjs
       - build-registry.mjs
       - build-registry.test.mjs
       - .github/workflows/validate-categories.yml
@@ -27,12 +30,15 @@ on:
       - categories.json
       - category-overrides.json
       - descriptions.json
+      - groups.json
       - store-fields.mjs
       - store-fields.test.mjs
       - validate-categories.mjs
       - validate-categories.test.mjs
       - validate-descriptions.mjs
       - validate-descriptions.test.mjs
+      - validate-groups.mjs
+      - validate-groups.test.mjs
       - build-registry.mjs
       - build-registry.test.mjs
       - .github/workflows/validate-categories.yml
@@ -49,6 +55,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --test store-fields.test.mjs validate-categories.test.mjs validate-descriptions.test.mjs build-registry.test.mjs
+      - run: node --test store-fields.test.mjs validate-categories.test.mjs validate-descriptions.test.mjs validate-groups.test.mjs build-registry.test.mjs
       - run: node validate-categories.mjs
       - run: node validate-descriptions.mjs
+      - run: node validate-groups.mjs

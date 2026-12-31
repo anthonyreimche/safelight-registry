@@ -1,0 +1,464 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "slug": "find",
+      "category": "library",
+      "label": "Find and sort",
+      "extensions": [
+        "anthonyreimche/Library",
+        "anthonyreimche/Advanced-Library-Sort",
+        "anthonyreimche/Library-Groups",
+        "anthonyreimche/Library-Filters",
+        "anthonyreimche/Folders",
+        "anthonyreimche/Collections",
+        "digicrea/osp-rclip-search"
+      ]
+    },
+    {
+      "slug": "cull",
+      "category": "library",
+      "label": "Pick the best shots",
+      "extensions": [
+        "anthonyreimche/Burst-Detection",
+        "anthonyreimche/Duplicate-Photo-Detector",
+        "OPGERUIMD97/safelight-inspect",
+        "anthonyreimche/Magnifier-Loupe",
+        "anthonyreimche/Focus-Mask",
+        "anthonyreimche/Filmstrip",
+        "anthonyreimche/Studio-Collab"
+      ]
+    },
+    {
+      "slug": "import",
+      "category": "library",
+      "label": "Bring photos in",
+      "extensions": [
+        "anthonyreimche/Card-Ingest",
+        "anthonyreimche/Immich-Web-Folders",
+        "anthonyreimche/Sessions",
+        "anthonyreimche/Duplicate-Photo-Detector",
+        "anthonyreimche/Catalogue-Import"
+      ]
+    },
+    {
+      "slug": "match",
+      "category": "library",
+      "label": "Make a set match",
+      "extensions": [
+        "anthonyreimche/Batch-Consistency",
+        "anthonyreimche/Batch-Tools",
+        "anthonyreimche/Reference-View",
+        "anthonyreimche/Colour-Mapping",
+        "anthonyreimche/Keyframes"
+      ]
+    },
+    {
+      "slug": "merge",
+      "category": "library",
+      "label": "Merge photos",
+      "extensions": [
+        "anthonyreimche/Stacking-Tools",
+        "anthonyreimche/Pixel-Shift-Merge",
+        "anthonyreimche/Composite"
+      ]
+    },
+    {
+      "slug": "keywords",
+      "category": "metadata",
+      "label": "Keywords and faces",
+      "extensions": [
+        "anthonyreimche/Keywords",
+        "anthonyreimche/Hierarchical-Keywording",
+        "anthonyreimche/People"
+      ]
+    },
+    {
+      "slug": "places",
+      "category": "metadata",
+      "label": "Places",
+      "extensions": [
+        "anthonyreimche/Map",
+        "anthonyreimche/GPS-Track"
+      ]
+    },
+    {
+      "slug": "details",
+      "category": "metadata",
+      "label": "File details and names",
+      "extensions": [
+        "anthonyreimche/Info",
+        "OPGERUIMD97/safelight-image-info",
+        "anthonyreimche/Advanced-Exif-Tools",
+        "anthonyreimche/XMP-Tools"
+      ]
+    },
+    {
+      "slug": "exposure",
+      "category": "tone",
+      "label": "Brightness and curves",
+      "extensions": [
+        "anthonyreimche/Basic",
+        "anthonyreimche/Tone-Curve",
+        "anthonyreimche/Advanced-Exposure",
+        "anthonyreimche/Tone-Equalizer",
+        "anthonyreimche/Tone-Levels",
+        "anthonyreimche/Zones",
+        "anthonyreimche/HDR-Editing"
+      ]
+    },
+    {
+      "slug": "contrast",
+      "category": "tone",
+      "label": "Local contrast and haze",
+      "extensions": [
+        "anthonyreimche/Local-Contrast",
+        "anthonyreimche/Pyramid-Local-Contrast",
+        "anthonyreimche/Contrast-and-Texture",
+        "anthonyreimche/Contrast-Equalizer",
+        "anthonyreimche/Retinex"
+      ]
+    },
+    {
+      "slug": "light",
+      "category": "tone",
+      "label": "Light and shade",
+      "extensions": [
+        "anthonyreimche/Relight",
+        "anthonyreimche/Dodge-and-Burn",
+        "anthonyreimche/Graduated-Density"
+      ]
+    },
+    {
+      "slug": "select",
+      "category": "tone",
+      "label": "Select a part",
+      "extensions": [
+        "anthonyreimche/Masking",
+        "anthonyreimche/AI-Select",
+        "anthonyreimche/Select-Subject",
+        "anthonyreimche/Select-Background",
+        "anthonyreimche/Fuzzy-Select",
+        "anthonyreimche/Control-Points"
+      ]
+    },
+    {
+      "slug": "rendering",
+      "category": "tone",
+      "label": "Overall rendering",
+      "extensions": [
+        "anthonyreimche/Advanced-Rendering",
+        "anthonyreimche/Parametric-Tone-Mappers",
+        "anthonyreimche/Base-Curve",
+        "anthonyreimche/3D-Colorimetric-Film",
+        "anthonyreimche/JPG-Tone-Match"
+      ]
+    },
+    {
+      "slug": "one-colour",
+      "category": "color",
+      "label": "Change one colour",
+      "extensions": [
+        "anthonyreimche/HSL",
+        "anthonyreimche/Colour-Equaliser",
+        "anthonyreimche/Colour-Zones",
+        "anthonyreimche/Continuous-2D-Color-Editor",
+        "anthonyreimche/Colour-Look-Up-Table",
+        "anthonyreimche/Saturation-Curve"
+      ]
+    },
+    {
+      "slug": "grade",
+      "category": "color",
+      "label": "Grade and tint",
+      "extensions": [
+        "anthonyreimche/Color-Grading",
+        "anthonyreimche/Colour-Correction",
+        "anthonyreimche/Colour-Harmonizer",
+        "anthonyreimche/Channel-Mixer",
+        "anthonyreimche/Colorise",
+        "anthonyreimche/Saturation-and-Density",
+        "anthonyreimche/LUT-Tools",
+        "anthonyreimche/Paint-Layers"
+      ]
+    },
+    {
+      "slug": "accurate",
+      "category": "color",
+      "label": "Get colour right",
+      "extensions": [
+        "anthonyreimche/White-Balance",
+        "anthonyreimche/Input-Colour-Profiles",
+        "anthonyreimche/Colour-Mapping",
+        "anthonyreimche/Scopes",
+        "anthonyreimche/Soft-Proofing",
+        "anthonyreimche/JPG-Tone-Match"
+      ]
+    },
+    {
+      "slug": "mono",
+      "category": "color",
+      "label": "Black and white",
+      "extensions": [
+        "anthonyreimche/BW-Tools",
+        "anthonyreimche/Channel-Mixer",
+        "anthonyreimche/Enlarger",
+        "anthonyreimche/Colorise"
+      ]
+    },
+    {
+      "slug": "film",
+      "category": "look",
+      "label": "Film and negatives",
+      "extensions": [
+        "anthonyreimche/Film-Look",
+        "anthonyreimche/Spektrafilm-Support",
+        "anthonyreimche/3D-Colorimetric-Film",
+        "anthonyreimche/Enlarger",
+        "anthonyreimche/Film-Negative",
+        "anthonyreimche/Effects"
+      ]
+    },
+    {
+      "slug": "blur",
+      "category": "look",
+      "label": "Blur and glow",
+      "extensions": [
+        "anthonyreimche/Glow",
+        "anthonyreimche/Blurs",
+        "anthonyreimche/Lens-Blur"
+      ]
+    },
+    {
+      "slug": "overlay",
+      "category": "look",
+      "label": "Skies, overlays and paint",
+      "extensions": [
+        "anthonyreimche/Sky-Replacement",
+        "anthonyreimche/Composite",
+        "anthonyreimche/Paint-Layers",
+        "anthonyreimche/Texture-Brushes"
+      ]
+    },
+    {
+      "slug": "filters",
+      "category": "look",
+      "label": "Filter collections",
+      "extensions": [
+        "anthonyreimche/GMIC",
+        "OPGERUIMD97/gmic-studio-bundle",
+        "anthonyreimche/LUT-Tools"
+      ]
+    },
+    {
+      "slug": "noise",
+      "category": "detail",
+      "label": "Grain and noise",
+      "extensions": [
+        "anthonyreimche/Detail",
+        "anthonyreimche/Advanced-Denoise-Tools",
+        "anthonyreimche/RAW-Denoise",
+        "anthonyreimche/Impulse-Noise-Reduction",
+        "anthonyreimche/Wavelet-Decompose"
+      ]
+    },
+    {
+      "slug": "sharpness",
+      "category": "detail",
+      "label": "Sharpness and focus",
+      "extensions": [
+        "anthonyreimche/Detail",
+        "anthonyreimche/Capture-Sharpening",
+        "anthonyreimche/USM-and-RL-Sharpening",
+        "anthonyreimche/High-Pass-Sharpen",
+        "anthonyreimche/Sharpen-Edges",
+        "anthonyreimche/Sharpen-Microcontrast",
+        "anthonyreimche/Blur-Reduction"
+      ]
+    },
+    {
+      "slug": "lens",
+      "category": "detail",
+      "label": "Lens and sensor faults",
+      "extensions": [
+        "anthonyreimche/Lens-Correction",
+        "anthonyreimche/Flat-Field-and-Dark-Frame",
+        "anthonyreimche/Moire-Reduction",
+        "anthonyreimche/Demosaic",
+        "anthonyreimche/Pixel-Shift-Merge"
+      ]
+    },
+    {
+      "slug": "retouch",
+      "category": "detail",
+      "label": "Retouch and reshape",
+      "extensions": [
+        "anthonyreimche/Heal",
+        "anthonyreimche/Skin-Tone-Brush",
+        "anthonyreimche/Red-Eye-Correction",
+        "anthonyreimche/Image-Warp",
+        "anthonyreimche/Transform",
+        "anthonyreimche/Crop"
+      ]
+    },
+    {
+      "slug": "speed",
+      "category": "workflow",
+      "label": "Edit faster",
+      "extensions": [
+        "anthonyreimche/Speed-Edit",
+        "anthonyreimche/Batch-Tools",
+        "anthonyreimche/Filmstrip"
+      ]
+    },
+    {
+      "slug": "compare",
+      "category": "workflow",
+      "label": "Compare and go back",
+      "extensions": [
+        "anthonyreimche/Image-Comparison-Tools",
+        "anthonyreimche/Snapshots",
+        "anthonyreimche/History",
+        "anthonyreimche/Edit-History",
+        "anthonyreimche/Git-History",
+        "anthonyreimche/Virtual-Copies",
+        "anthonyreimche/Reference-View"
+      ]
+    },
+    {
+      "slug": "check",
+      "category": "workflow",
+      "label": "Check focus and clipping",
+      "extensions": [
+        "anthonyreimche/Focus-Mask",
+        "anthonyreimche/Highlight-Inspection",
+        "anthonyreimche/Exposure-Histogram",
+        "anthonyreimche/Clipping-Warning",
+        "anthonyreimche/Histogram",
+        "anthonyreimche/Scopes"
+      ]
+    },
+    {
+      "slug": "workspace",
+      "category": "workflow",
+      "label": "Tidy the workspace",
+      "extensions": [
+        "anthonyreimche/Panel-Toggle",
+        "anthonyreimche/Panel-Switches",
+        "OPGERUIMD97/safelight-lights-out",
+        "anthonyreimche/Advanced-Layouts"
+      ]
+    },
+    {
+      "slug": "scripts",
+      "category": "workflow",
+      "label": "Scripts and developer tools",
+      "extensions": [
+        "anthonyreimche/Terminal",
+        "anthonyreimche/Developer-Tools",
+        "digicrea/osp-rclip-bridge"
+      ]
+    },
+    {
+      "slug": "files",
+      "category": "export",
+      "label": "Save and open elsewhere",
+      "extensions": [
+        "anthonyreimche/Export",
+        "anthonyreimche/Export-Recipes",
+        "anthonyreimche/External-Editor"
+      ]
+    },
+    {
+      "slug": "share",
+      "category": "export",
+      "label": "Share and show clients",
+      "extensions": [
+        "anthonyreimche/Web-Tools",
+        "anthonyreimche/Social-Export",
+        "anthonyreimche/Studio-Collab"
+      ]
+    },
+    {
+      "slug": "print",
+      "category": "export",
+      "label": "Print",
+      "extensions": [
+        "OPGERUIMD97/safelight-print",
+        "anthonyreimche/Soft-Proofing",
+        "OPGERUIMD97/safelight-mat-frame"
+      ]
+    },
+    {
+      "slug": "frames",
+      "category": "export",
+      "label": "Frames and watermarks",
+      "extensions": [
+        "OPGERUIMD97/safelight-border",
+        "OPGERUIMD97/safelight-mat-frame",
+        "OPGERUIMD97/safelight-watermark"
+      ]
+    },
+    {
+      "slug": "reuse",
+      "category": "preset",
+      "label": "Reuse your edits",
+      "extensions": [
+        "anthonyreimche/Presets",
+        "anthonyreimche/LUT-Tools",
+        "anthonyreimche/Batch-Tools"
+      ]
+    },
+    {
+      "slug": "switching",
+      "category": "preset",
+      "label": "Come from another editor",
+      "extensions": [
+        "anthonyreimche/Catalogue-Import",
+        "anthonyreimche/3rd-Party-Preset-Tools",
+        "anthonyreimche/XMP-Tools"
+      ]
+    },
+    {
+      "slug": "dark-themes",
+      "category": "theme",
+      "label": "Dark themes",
+      "extensions": [
+        "OPGERUIMD97/safelight-claude-theme",
+        "anthonyreimche/Graphite-Theme",
+        "anthonyreimche/Darkroom-Amber-Theme",
+        "anthonyreimche/Slate-Theme",
+        "OPGERUIMD97/safelight-graphite-separated",
+        "anthonyreimche/Solarized-Theme",
+        "anthonyreimche/Glass-Theme",
+        "OPGERUIMD97/safelight-orange-dashboard",
+        "OPGERUIMD97/safelight-near-black",
+        "oatbiscuit/safelight-theme-catppuccin-mocha",
+        "oatbiscuit/safelight-theme-catppuccin-frappe",
+        "oatbiscuit/safelight-theme-catppuccin-macchiato",
+        "oatbiscuit/safelight-theme-adwaita"
+      ]
+    },
+    {
+      "slug": "light-themes",
+      "category": "theme",
+      "label": "Light and grey themes",
+      "extensions": [
+        "anthonyreimche/Ivory-Theme",
+        "OPGERUIMD97/safelight-classic-grey",
+        "anthonyreimche/Solarized-Theme",
+        "oatbiscuit/safelight-theme-catppuccin-latte"
+      ]
+    },
+    {
+      "slug": "controls",
+      "category": "theme",
+      "label": "Sliders, cursors, larger text",
+      "extensions": [
+        "anthonyreimche/Custom-Input-Styling",
+        "anthonyreimche/Custom-Cursors",
+        "anthonyreimche/Accessibility"
+      ]
+    }
+  ]
+}
