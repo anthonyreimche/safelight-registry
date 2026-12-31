@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:50:45.694Z",
+  "generatedAt": "2026-12-31T23:59:41.111Z",
   "topic": "safelight-extension",
-  "count": 170,
+  "count": 171,
   "categories": [
     {
       "slug": "library",
@@ -525,11 +525,11 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/3rd-Party-Preset-Tools/releases/download/v1.3.1/3rd-Party-Preset-Tools-1.3.1.zip"
+          "https://github.com/anthonyreimche/3rd-Party-Preset-Tools/releases/download/v1.3.2/3rd-Party-Preset-Tools-1.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3193,7 +3193,7 @@
         ],
         "minAppVersion": "3.4.0"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
@@ -3350,13 +3350,13 @@
         "anthonyreimche/XMP-Tools"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.0/Catalogue-Import-1.1.0.zip"
+          "https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.1/Catalogue-Import-1.1.1.zip"
         ],
-        "minAppVersion": "3.3.1"
+        "minAppVersion": "3.4.0"
       },
       "downloads": 4
     },
@@ -6213,11 +6213,11 @@
         "anthonyreimche/Lens-Blur"
       ],
       "latest": {
-        "version": "3.6.0",
-        "tag": "v3.6.0",
+        "version": "3.6.1",
+        "tag": "v3.6.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Masking/releases/download/v3.6.0/Masking-3.6.0.zip"
+          "https://github.com/anthonyreimche/Masking/releases/download/v3.6.1/Masking-3.6.1.zip"
         ],
         "minAppVersion": "3.2.12"
       },
@@ -6522,6 +6522,60 @@
         "minAppVersion": "3.2.11"
       },
       "downloads": 18
+    },
+    {
+      "fullName": "anthonyreimche/Portrait-Tools",
+      "description": "Brighten eyes, whiten teeth and reshape a face by its own eyes…",
+      "stars": 0,
+      "createdAt": "2026-12-31T23:58:07Z",
+      "updatedAt": "2026-12-31T23:58:19Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-extension",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Portrait Tools",
+      "categories": [
+        "detail"
+      ],
+      "type": "panel",
+      "keywords": [
+        "portrait",
+        "face",
+        "retouch",
+        "eyes",
+        "brighten eyes",
+        "teeth",
+        "whiten teeth",
+        "smile",
+        "reshape",
+        "warp",
+        "liquify",
+        "face landmarks"
+      ],
+      "screenshots": [],
+      "ai": "local",
+      "groups": [],
+      "worksWith": [
+        "anthonyreimche/Image-Warp",
+        "anthonyreimche/Heal",
+        "anthonyreimche/Skin-Tone-Brush"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Portrait-Tools/releases/download/v1.0.0/Portrait-Tools-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.11"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Presets",
@@ -7294,7 +7348,7 @@
         ],
         "minAppVersion": "3.4.0"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Snapshots",
@@ -7989,7 +8043,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 0
+      "downloads": 1
     },
     {
       "fullName": "anthonyreimche/White-Balance",
