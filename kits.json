@@ -102,7 +102,7 @@
       "description": "Bring your presets and keep the habits you already have.",
       "icon": "import",
       "extensions": [
-        { "repo": "anthonyreimche/3rd-Party-Preset-Tools", "name": "Lightroom Preset Importer", "summary": "Import .xmp and .lrtemplate presets." },
+        { "repo": "anthonyreimche/3rd-Party-Preset-Tools", "name": "3rd-Party Preset Tools", "summary": "Import .xmp and .lrtemplate presets." },
         { "repo": "anthonyreimche/Collections", "name": "Collections", "summary": "Collections and smart collections." },
         { "repo": "anthonyreimche/Filmstrip", "name": "Filmstrip", "summary": "A vertical or horizontal filmstrip." }
       ]
