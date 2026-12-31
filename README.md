@@ -20,6 +20,7 @@ It is a community safety aid, **not a guarantee**. See [Scope & disclaimer](#sco
 | `registry.json` | The store's **browse catalogue** — auto-generated, do not hand-edit. See [Registry index](#registry-index-registryjson). |
 | [`categories.json`](categories.json) | The Extensions store's categories: slug, label, description, aliases, and the type badges. Hand-edited. See [Store categories](#store-categories-categoriesjson). |
 | [`category-overrides.json`](category-overrides.json) | Categories for repos whose authors haven't tagged one. Used only when the repo has no purpose topic and no matching manifest categories. |
+| [`descriptions.json`](descriptions.json) | The line on an extension's store card, for the extensions the registry describes itself. Hand-edited. See [Card lines](#card-lines-descriptionsjson). |
 | [`deprecated.json`](deprecated.json) | Extensions the registry lists as discontinued, with the repo that replaces them and a message. Wins over a manifest's own `deprecated`. The store shows a Discontinued bar with Install replacement and Uninstall. |
 | [`changes/`](changes/) | Merged requests waiting to be applied, one file per request. See [Requests](#requests). |
 
@@ -43,8 +44,8 @@ and committed automatically by the
 schedule (every 15 minutes), on demand (the **Run workflow** button), on an
 `extension-updated` repository dispatch from an extension repo, and whenever
 `verified.json`, `banned.json`, `categories.json`, `category-overrides.json`,
-`store-fields.mjs` or the generator change. Banned repos/owners are
-excluded at build time as well as enforced live.
+`descriptions.json`, `store-fields.mjs` or the generator change. Banned
+repos/owners are excluded at build time as well as enforced live.
 
 **Setup (one time):** in the repo's **Settings ▸ Actions ▸ General ▸ Workflow
 permissions**, choose **Read and write permissions** so the job can commit the
@@ -328,4 +329,29 @@ categories; type slugs differ from category slugs; at most 16 categories.
 Overrides name `owner/repo` once each, with 1–3 known slugs, none repeated.
 
 Run `node --test store-fields.test.mjs validate-categories.test.mjs build-registry.test.mjs && node validate-categories.mjs`
+before opening a pull request.
+
+## Card lines (`descriptions.json`)
+
+The line under an extension's name on its store card, which the store's search
+reads too, is the first of these that isn't empty:
+
+1. **Its line in `descriptions.json`**, which holds the maintainer's own
+   extensions: `"owner/repo": "What it does for a photographer"`.
+2. **`description` in its `safelight.json`.** When the manifest can't be read,
+   the line from the previous build is kept.
+3. **The GitHub repo's description.**
+
+A card shows 65 characters on two lines. A longer manifest or GitHub
+description is cut at the end of a sentence or a word, so an author who wants
+the whole line shown keeps it to 65.
+
+A line in `descriptions.json` starts with a verb and says what the photographer
+gets, without the extension's name, "for Safelight" or a full stop.
+`validate-descriptions.mjs` (in CI) refuses a repo that isn't in
+`registry.json`, a repo listed twice, and a line that is empty, longer than 65
+characters or the same as another repo's. A new extension gets its line once it
+is in the catalogue; until then its manifest's description shows.
+
+Run `node --test validate-descriptions.test.mjs store-fields.test.mjs build-registry.test.mjs && node validate-descriptions.mjs`
 before opening a pull request.

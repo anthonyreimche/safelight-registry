@@ -14,6 +14,7 @@ import {
   compareSemver,
   downloadCount,
   eligibleReleases,
+  entryDescription,
   entryStoreFields,
   fetchHeadManifest,
   iconFromManifest,
@@ -230,19 +231,40 @@ const FIXTURE_CATEGORIES = {
   ],
 };
 const FIXTURE_OVERRIDES = { schema: 1, repos: { "acme/watermark": ["export"] } };
+const FIXTURE_DESCRIPTIONS = { schema: 1, repos: { "Acme/Warp": "Pushes and twists parts of the photo" } };
 
 const store = await (async () => {
   const tmp = tempFiles();
   try {
-    return await loadStoreConfig(tmp.put("categories.json", FIXTURE_CATEGORIES), tmp.put("overrides.json", FIXTURE_OVERRIDES));
+    return await loadStoreConfig(
+      tmp.put("categories.json", FIXTURE_CATEGORIES),
+      tmp.put("overrides.json", FIXTURE_OVERRIDES),
+      tmp.put("descriptions.json", FIXTURE_DESCRIPTIONS),
+    );
   } finally {
     tmp.cleanup();
   }
 })();
 
-test("the committed categories.json and category-overrides.json load", async () => {
-  const committed = await loadStoreConfig(file("categories.json"), file("category-overrides.json"));
+test("the committed categories.json, category-overrides.json and descriptions.json load", async () => {
+  const committed = await loadStoreConfig(file("categories.json"), file("category-overrides.json"), file("descriptions.json"));
   assert.ok(committed.vocabulary.categories.length > 0);
+  assert.ok(committed.descriptions.size > 0);
+});
+
+test("a card line comes from descriptions.json, then the manifest, then GitHub", () => {
+  const manifest = { description: "Warps the photo" };
+  assert.equal(entryDescription("acme/warp", "Warp for Safelight", manifest, undefined, store), "Pushes and twists parts of the photo");
+  assert.equal(entryDescription("acme/other", "Other for Safelight", manifest, undefined, store), "Warps the photo");
+  assert.equal(entryDescription("acme/other", "Other for Safelight", null, undefined, store), "Other for Safelight");
+  assert.equal(entryDescription("acme/other", undefined, null, undefined, store), null);
+});
+
+test("an unreadable manifest keeps the previous build's card line, unless the registry has one", () => {
+  const previous = { fullName: "acme/other", description: "Warps the photo" };
+  assert.equal(entryDescription("acme/other", "Other for Safelight", UNREADABLE, previous, store), "Warps the photo");
+  assert.equal(entryDescription("acme/other", "Other for Safelight", UNREADABLE, undefined, store), "Other for Safelight");
+  assert.equal(entryDescription("acme/warp", null, UNREADABLE, previous, store), "Pushes and twists parts of the photo");
 });
 
 test("a readable manifest gives every store field", () => {
@@ -378,18 +400,23 @@ test("the payload carries the public vocabulary and two-way links", () => {
   assert.deepEqual(Object.keys(payload).slice(-3), ["categories", "types", "extensions"]);
 });
 
-test("loadStoreConfig refuses a broken vocabulary or overrides, and allows no overrides file", async () => {
+test("loadStoreConfig refuses broken files, and allows no overrides or descriptions file", async () => {
   const tmp = tempFiles();
   try {
     const categories = tmp.put("categories.json", FIXTURE_CATEGORIES);
     const overrides = tmp.put("overrides.json", FIXTURE_OVERRIDES);
+    const descriptions = tmp.put("descriptions.json", FIXTURE_DESCRIPTIONS);
+    const absent = path.join(tmp.dir, "absent.json");
     const badCategories = tmp.put("bad-categories.json", { schema: 1, categories: [] });
-    await assert.rejects(loadStoreConfig(badCategories, overrides), /categories must be a non-empty array/);
+    await assert.rejects(loadStoreConfig(badCategories, overrides, descriptions), /categories must be a non-empty array/);
     const badOverrides = tmp.put("bad-overrides.json", { schema: 1, repos: { "acme/one": ["nope"] } });
-    await assert.rejects(loadStoreConfig(categories, badOverrides), /unknown category "nope"/);
-    const none = await loadStoreConfig(categories, path.join(tmp.dir, "absent.json"));
+    await assert.rejects(loadStoreConfig(categories, badOverrides, descriptions), /unknown category "nope"/);
+    const badDescriptions = tmp.put("bad-descriptions.json", { schema: 1, repos: { "acme/one": "" } });
+    await assert.rejects(loadStoreConfig(categories, overrides, badDescriptions), /repos\["acme\/one"\] must not be empty/);
+    const none = await loadStoreConfig(categories, absent, absent);
     assert.equal(none.overrides.size, 0);
-    await assert.rejects(loadStoreConfig(path.join(tmp.dir, "absent.json"), overrides));
+    assert.equal(none.descriptions.size, 0);
+    await assert.rejects(loadStoreConfig(absent, overrides, descriptions));
   } finally {
     tmp.cleanup();
   }

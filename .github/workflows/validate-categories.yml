@@ -1,6 +1,7 @@
-# Validates categories.json (the Extensions store's category vocabulary) and
-# category-overrides.json with the parser build-registry.mjs uses, so a bad
-# edit fails on its pull request instead of in the hourly registry build.
+# Validates categories.json (the Extensions store's category vocabulary),
+# category-overrides.json and descriptions.json (the lines on store cards)
+# with the parsers build-registry.mjs uses, so a bad edit fails on its pull
+# request instead of in the hourly registry build.
 
 name: Validate store categories
 
@@ -10,10 +11,13 @@ on:
     paths:
       - categories.json
       - category-overrides.json
+      - descriptions.json
       - store-fields.mjs
       - store-fields.test.mjs
       - validate-categories.mjs
       - validate-categories.test.mjs
+      - validate-descriptions.mjs
+      - validate-descriptions.test.mjs
       - build-registry.mjs
       - build-registry.test.mjs
       - .github/workflows/validate-categories.yml
@@ -22,10 +26,13 @@ on:
     paths:
       - categories.json
       - category-overrides.json
+      - descriptions.json
       - store-fields.mjs
       - store-fields.test.mjs
       - validate-categories.mjs
       - validate-categories.test.mjs
+      - validate-descriptions.mjs
+      - validate-descriptions.test.mjs
       - build-registry.mjs
       - build-registry.test.mjs
       - .github/workflows/validate-categories.yml
@@ -42,5 +49,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --test store-fields.test.mjs validate-categories.test.mjs build-registry.test.mjs
+      - run: node --test store-fields.test.mjs validate-categories.test.mjs validate-descriptions.test.mjs build-registry.test.mjs
       - run: node validate-categories.mjs
+      - run: node validate-descriptions.mjs

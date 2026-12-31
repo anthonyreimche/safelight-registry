@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { LIMITS, cleanDeprecated, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveType } from "./store-fields.mjs";
+import { LIMITS, cleanDeprecated, cleanDescription, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseDescriptions, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveDescription, resolveType } from "./store-fields.mjs";
 
 const committed = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 
@@ -133,6 +133,75 @@ test("an override that repeats a category is an error, and the stored list has i
   const doc = { schema: 1, repos: { "acme/one": ["look", "look", "color"] } };
   assert.match(overrideErrors(doc), /repos\["acme\/one"\] repeats category "look"/);
   assert.deepEqual(parseOverrides(doc, VOCAB).overrides.get("acme/one"), ["look", "color"]);
+});
+
+// ── Card lines ──
+
+const lines = (repos) => ({ schema: 1, repos });
+const lineErrors = (doc, listed) => parseDescriptions(doc, listed).errors.join("\n");
+
+test("descriptions map lowercased repos to trimmed lines", () => {
+  const { descriptions, errors } = parseDescriptions(lines({ "Acme/Warp": " Pushes and twists parts of the photo " }));
+  assert.deepEqual(errors, []);
+  assert.deepEqual([...descriptions], [["acme/warp", "Pushes and twists parts of the photo"]]);
+});
+
+test("rejects malformed descriptions", () => {
+  assert.match(lineErrors([]), /descriptions\.json must be an object/);
+  assert.match(lineErrors({ schema: 2, repos: {} }), /schema must be 1/);
+  assert.match(lineErrors({ schema: 1, repos: [] }), /repos must be an object/);
+  assert.match(lineErrors(lines({ acme: "Adds grain" })), /repos\["acme"\] must be "owner\/repo"/);
+  assert.match(lineErrors(lines({ "acme/one": "Adds grain", "Acme/One": "Adds glow" })), /repos\["Acme\/One"\] repeats another repo/);
+  assert.match(lineErrors(lines({ "acme/one": "  " })), /repos\["acme\/one"\] must not be empty/);
+  assert.match(lineErrors(lines({ "acme/one": 7 })), /repos\["acme\/one"\] must not be empty/);
+  assert.equal(lineErrors(lines({ "acme/one": "x".repeat(LIMITS.cardLine) })), "");
+  assert.match(lineErrors(lines({ "acme/one": "x".repeat(LIMITS.cardLine + 1) })), /repos\["acme\/one"\] is 66 characters; the limit is 65/);
+});
+
+test("two repos can't share a line, whatever its case", () => {
+  assert.match(
+    lineErrors(lines({ "acme/one": "Adds film grain", "acme/two": "adds film grain" })),
+    /repos\["acme\/two"\] has the same line as acme\/one/,
+  );
+});
+
+test("a repo outside the catalogue is an error only when the catalogue is given", () => {
+  const doc = lines({ "Acme/One": "Adds film grain", "acme/gone": "Adds a glow" });
+  assert.equal(lineErrors(doc), "");
+  assert.equal(lineErrors(doc, new Set(["acme/one"])), 'repos["acme/gone"] is not in registry.json');
+});
+
+test("a description that fits a card is kept, on one line", () => {
+  assert.equal(cleanDescription("  Adds film\n grain. "), "Adds film grain.");
+  assert.equal(cleanDescription("x".repeat(LIMITS.cardLine)), "x".repeat(LIMITS.cardLine));
+  for (const none of [undefined, null, 7, "", "   "]) assert.equal(cleanDescription(none), null);
+});
+
+test("a longer description ends at a sentence that nearly fills the card", () => {
+  assert.equal(
+    cleanDescription("Near-black interface. One orange accent throughout. The grey around the photo stays neutral."),
+    "Near-black interface. One orange accent throughout.",
+  );
+});
+
+test("a longer description with no such sentence ends at a word", () => {
+  assert.equal(
+    cleanDescription("Cool graphite. Blue-grey headers, a cyan accent, a teal slider, and a cooler grey around the photo."),
+    "Cool graphite. Blue-grey headers, a cyan accent, a teal slider…",
+  );
+  assert.equal(
+    cleanDescription("Opens files from version 2.6 onward with every setting the photographer saved."),
+    "Opens files from version 2.6 onward with every setting the…",
+  );
+  assert.equal(cleanDescription("x".repeat(80)), `${"x".repeat(LIMITS.cardLine - 1)}…`);
+});
+
+test("the card line is the registry's, then the manifest's, then GitHub's", () => {
+  const manifest = { description: "Adds a frame around the photo" };
+  assert.equal(resolveDescription({ line: "Frames the photo", manifest, github: "A border" }), "Frames the photo");
+  assert.equal(resolveDescription({ manifest, github: "A border" }), "Adds a frame around the photo");
+  assert.equal(resolveDescription({ manifest: { description: " " }, github: "A border" }), "A border");
+  assert.equal(resolveDescription({ manifest: null, github: null }), null);
 });
 
 test("the public vocabulary has no aliases", () => {

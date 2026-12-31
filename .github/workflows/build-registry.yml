@@ -25,6 +25,7 @@ on:
       - banned.json
       - categories.json
       - category-overrides.json
+      - descriptions.json
       - deprecated.json
       - build-registry.mjs
       - apply-changes.mjs

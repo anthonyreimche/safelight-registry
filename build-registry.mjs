@@ -29,8 +29,10 @@
 //         prerelease?: { version, from: "release", tag, zips, minAppVersion? },
 //         releaseError?: string }, … ] }
 //
-// The store fields come from categories.json, category-overrides.json and
-// each repo's HEAD safelight.json; see store-fields.mjs.
+// `description` is the line a store card shows: descriptions.json's, else the
+// manifest's description, else GitHub's. It and the store fields come from
+// categories.json, category-overrides.json, descriptions.json and each repo's
+// HEAD safelight.json; see store-fields.mjs.
 
 import { writeFile, readFile } from "node:fs/promises";
 import { parseDeprecated } from "./apply-changes.mjs";
@@ -43,10 +45,12 @@ import {
   declaredWorksWith,
   linkWorksWith,
   parseCategories,
+  parseDescriptions,
   parseOverrides,
   publicVocabulary,
   resolveAssetUrl,
   resolveCategories,
+  resolveDescription,
   resolveType,
 } from "./store-fields.mjs";
 
@@ -57,6 +61,7 @@ const BANNED_FILE = process.env.BANNED_FILE || "banned.json";
 const VERIFIED_FILE = process.env.VERIFIED_FILE || "verified.json";
 const CATEGORIES_FILE = process.env.CATEGORIES_FILE || "categories.json";
 const OVERRIDES_FILE = process.env.OVERRIDES_FILE || "category-overrides.json";
+const DESCRIPTIONS_FILE = process.env.DESCRIPTIONS_FILE || "descriptions.json";
 const DEPRECATED_FILE = process.env.DEPRECATED_FILE || "deprecated.json";
 const MAX_PAGES = 10; // 10 × 100 = up to 1000 extensions; raise if ever needed
 const CONCURRENCY = 8; // parallel thumbnail resolutions
@@ -101,21 +106,33 @@ function isBanned(fullName, banned) {
 }
 
 // ── Store grouping ────────────────────────────────────────────────────────────
-// The vocabulary must parse: a build that can't read it stops here rather
-// than publish an index without categories. No overrides file is no overrides.
-export async function loadStoreConfig(categoriesFile = CATEGORIES_FILE, overridesFile = OVERRIDES_FILE) {
-  const { vocabulary, errors } = parseCategories(JSON.parse(await readFile(categoriesFile, "utf8")));
-  if (!vocabulary) throw new Error(`${categoriesFile}: ${errors.join("; ")}`);
-  let overridesDoc;
+const NO_REPOS = { schema: 1, repos: {} };
+
+// A file keyed by repo; a missing one names none.
+async function readRepoFile(file) {
   try {
-    overridesDoc = JSON.parse(await readFile(overridesFile, "utf8"));
+    return JSON.parse(await readFile(file, "utf8"));
   } catch (e) {
-    if (e?.code === "ENOENT") return { vocabulary, overrides: new Map() };
+    if (e?.code === "ENOENT") return NO_REPOS;
     throw e;
   }
-  const { overrides, errors: overrideErrors } = parseOverrides(overridesDoc, vocabulary);
+}
+
+// The vocabulary must parse: a build that can't read it stops here rather
+// than publish an index without categories. No overrides file is no
+// overrides, and no descriptions file is no lines of the registry's own.
+export async function loadStoreConfig(
+  categoriesFile = CATEGORIES_FILE,
+  overridesFile = OVERRIDES_FILE,
+  descriptionsFile = DESCRIPTIONS_FILE,
+) {
+  const { vocabulary, errors } = parseCategories(JSON.parse(await readFile(categoriesFile, "utf8")));
+  if (!vocabulary) throw new Error(`${categoriesFile}: ${errors.join("; ")}`);
+  const { overrides, errors: overrideErrors } = parseOverrides(await readRepoFile(overridesFile), vocabulary);
   if (overrideErrors.length) throw new Error(`${overridesFile}: ${overrideErrors.join("; ")}`);
-  return { vocabulary, overrides };
+  const { descriptions, errors: lineErrors } = parseDescriptions(await readRepoFile(descriptionsFile));
+  if (lineErrors.length) throw new Error(`${descriptionsFile}: ${lineErrors.join("; ")}`);
+  return { vocabulary, overrides, descriptions };
 }
 
 // Reverse Works with links need the verified list; missing means none verified.
@@ -177,6 +194,14 @@ export function entryStoreFields(fullName, topics, manifest, previous, { vocabul
     declared: declaredWorksWith(fullName, readable),
     ignored,
   };
+}
+
+/** One repo's card line. When GitHub couldn't give us the manifest, the line
+ *  the previous build published stands in for the author's. */
+export function entryDescription(fullName, github, manifest, previous, { descriptions }) {
+  const line = descriptions.get(fullName.toLowerCase());
+  if (manifest === UNREADABLE) return line ?? previous?.description ?? resolveDescription({ github });
+  return resolveDescription({ line, manifest, github });
 }
 
 /** The registry's own discontinued marks (deprecated.json, written from
@@ -567,7 +592,7 @@ async function main() {
     declared.set(r.full_name.toLowerCase(), own.declared);
     return {
       fullName: r.full_name,
-      description: r.description ?? null,
+      description: entryDescription(r.full_name, r.description, manifest, previous, storeConfig),
       stars: r.stargazers_count ?? 0,
       createdAt: r.created_at ?? null,
       updatedAt: r.updated_at ?? null,

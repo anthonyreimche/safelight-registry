@@ -1,9 +1,10 @@
 // Store grouping for registry.json: the category vocabulary (categories.json),
 // the categories the registry gives repos their authors left untagged
-// (category-overrides.json), and the per-repo fields the Extensions store
-// groups and links by. Pure functions shared by build-registry.mjs and
-// validate-categories.mjs. The app reads the results in registry.json, never
-// these files.
+// (category-overrides.json), the lines it writes for store cards
+// (descriptions.json), and the per-repo fields the Extensions store shows,
+// groups and links by. Pure functions shared by build-registry.mjs,
+// validate-categories.mjs and validate-descriptions.mjs. The app reads the
+// results in registry.json, never these files.
 
 export const SLUG = /^[a-z][a-z0-9-]{0,23}$/;
 // The store's Browse keys: its home page and the uncategorised list.
@@ -15,6 +16,7 @@ export const LIMITS = {
   perRepo: 3,
   label: 24,
   description: 140,
+  cardLine: 65, // what a store card shows in full on its two lines
   keywords: 20,
   keywordLength: 40,
   screenshots: 6,
@@ -150,6 +152,39 @@ export function parseOverrides(doc, vocabulary) {
   return { overrides, errors };
 }
 
+/** descriptions.json → { descriptions, errors }: lowercased repo → card line.
+ *  With `listed`, the catalogue's lowercased repos, any other repo is an
+ *  error; the build leaves it out, so a repo that leaves the catalogue can't
+ *  stop it. */
+export function parseDescriptions(doc, listed) {
+  const descriptions = new Map();
+  if (!isObject(doc)) return { descriptions, errors: ["descriptions.json must be an object"] };
+  const errors = [];
+  if (doc.schema !== 1) errors.push("schema must be 1");
+  if (!isObject(doc.repos)) return { descriptions, errors: [...errors, "repos must be an object"] };
+  const usedBy = new Map();
+  for (const [repo, line] of Object.entries(doc.repos)) {
+    const at = `repos["${repo}"]`;
+    const key = lc(repo);
+    if (!REPO.test(key)) {
+      errors.push(`${at} must be "owner/repo"`);
+      continue;
+    }
+    if (descriptions.has(key)) {
+      errors.push(`${at} repeats another repo`);
+      continue;
+    }
+    if (listed && !listed.has(key)) errors.push(`${at} is not in registry.json`);
+    checkText(errors, at, line, LIMITS.cardLine);
+    const text = typeof line === "string" ? line.trim() : "";
+    if (!text) continue;
+    if (usedBy.has(lc(text))) errors.push(`${at} has the same line as ${usedBy.get(lc(text))}`);
+    else usedBy.set(lc(text), repo);
+    descriptions.set(key, text);
+  }
+  return { descriptions, errors };
+}
+
 /** The vocabulary as registry.json publishes it: aliases only matter here. */
 export const publicVocabulary = ({ categories, types }) => ({
   categories: categories.map(({ slug, label, description }) => ({ slug, label, description })),
@@ -199,6 +234,24 @@ export function cleanName(manifest) {
   const name = isObject(manifest) && typeof manifest.name === "string" ? manifest.name.trim() : "";
   return name && name.length <= LIMITS.name ? name : null;
 }
+
+/** An author's description as a card line, or null when there is none. One too
+ *  long for a card ends at a sentence when that fills two thirds of the line,
+ *  else at a word, so the card never cuts it mid-word. */
+export function cleanDescription(value) {
+  const text = typeof value === "string" ? value.replace(/\s+/g, " ").trim() : "";
+  const max = LIMITS.cardLine;
+  if (text.length <= max) return text || null;
+  const sentences = text.slice(0, max + 1).match(/^.*[.!?](?= )/)?.[0] ?? "";
+  if (sentences.length >= (max * 2) / 3) return sentences;
+  const words = text.slice(0, max).lastIndexOf(" ");
+  return `${text.slice(0, words > 0 ? words : max - 1).replace(/[\s,;:–—-]+$/, "")}…`;
+}
+
+/** What a store card says an extension does: the registry's own line, then
+ *  the manifest's description, then GitHub's. */
+export const resolveDescription = ({ line, manifest, github }) =>
+  line ?? cleanDescription(isObject(manifest) ? manifest.description : undefined) ?? cleanDescription(github);
 
 export function cleanKeywords(manifest) {
   const out = [];
