@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:48:33.971Z",
+  "generatedAt": "2026-12-31T06:50:30.919Z",
   "topic": "safelight-extension",
   "count": 162,
   "categories": [
@@ -69,6 +69,203 @@
       "label": "Panel"
     }
   ],
+  "groups": [
+    {
+      "slug": "find",
+      "label": "Find and sort",
+      "category": "library"
+    },
+    {
+      "slug": "cull",
+      "label": "Pick the best shots",
+      "category": "library"
+    },
+    {
+      "slug": "import",
+      "label": "Bring photos in",
+      "category": "library"
+    },
+    {
+      "slug": "match",
+      "label": "Make a set match",
+      "category": "library"
+    },
+    {
+      "slug": "merge",
+      "label": "Merge photos",
+      "category": "library"
+    },
+    {
+      "slug": "keywords",
+      "label": "Keywords and faces",
+      "category": "metadata"
+    },
+    {
+      "slug": "places",
+      "label": "Places",
+      "category": "metadata"
+    },
+    {
+      "slug": "details",
+      "label": "File details and names",
+      "category": "metadata"
+    },
+    {
+      "slug": "exposure",
+      "label": "Brightness and curves",
+      "category": "tone"
+    },
+    {
+      "slug": "contrast",
+      "label": "Local contrast and haze",
+      "category": "tone"
+    },
+    {
+      "slug": "light",
+      "label": "Light and shade",
+      "category": "tone"
+    },
+    {
+      "slug": "select",
+      "label": "Select a part",
+      "category": "tone"
+    },
+    {
+      "slug": "rendering",
+      "label": "Overall rendering",
+      "category": "tone"
+    },
+    {
+      "slug": "one-colour",
+      "label": "Change one colour",
+      "category": "color"
+    },
+    {
+      "slug": "grade",
+      "label": "Grade and tint",
+      "category": "color"
+    },
+    {
+      "slug": "accurate",
+      "label": "Get colour right",
+      "category": "color"
+    },
+    {
+      "slug": "mono",
+      "label": "Black and white",
+      "category": "color"
+    },
+    {
+      "slug": "film",
+      "label": "Film and negatives",
+      "category": "look"
+    },
+    {
+      "slug": "blur",
+      "label": "Blur and glow",
+      "category": "look"
+    },
+    {
+      "slug": "overlay",
+      "label": "Skies, overlays and paint",
+      "category": "look"
+    },
+    {
+      "slug": "filters",
+      "label": "Filter collections",
+      "category": "look"
+    },
+    {
+      "slug": "noise",
+      "label": "Grain and noise",
+      "category": "detail"
+    },
+    {
+      "slug": "sharpness",
+      "label": "Sharpness and focus",
+      "category": "detail"
+    },
+    {
+      "slug": "lens",
+      "label": "Lens and sensor faults",
+      "category": "detail"
+    },
+    {
+      "slug": "retouch",
+      "label": "Retouch and reshape",
+      "category": "detail"
+    },
+    {
+      "slug": "speed",
+      "label": "Edit faster",
+      "category": "workflow"
+    },
+    {
+      "slug": "compare",
+      "label": "Compare and go back",
+      "category": "workflow"
+    },
+    {
+      "slug": "check",
+      "label": "Check focus and clipping",
+      "category": "workflow"
+    },
+    {
+      "slug": "workspace",
+      "label": "Tidy the workspace",
+      "category": "workflow"
+    },
+    {
+      "slug": "scripts",
+      "label": "Scripts and developer tools",
+      "category": "workflow"
+    },
+    {
+      "slug": "files",
+      "label": "Save and open elsewhere",
+      "category": "export"
+    },
+    {
+      "slug": "share",
+      "label": "Share and show clients",
+      "category": "export"
+    },
+    {
+      "slug": "print",
+      "label": "Print",
+      "category": "export"
+    },
+    {
+      "slug": "frames",
+      "label": "Frames and watermarks",
+      "category": "export"
+    },
+    {
+      "slug": "reuse",
+      "label": "Reuse your edits",
+      "category": "preset"
+    },
+    {
+      "slug": "switching",
+      "label": "Come from another editor",
+      "category": "preset"
+    },
+    {
+      "slug": "dark-themes",
+      "label": "Dark themes",
+      "category": "theme"
+    },
+    {
+      "slug": "light-themes",
+      "label": "Light and grey themes",
+      "category": "theme"
+    },
+    {
+      "slug": "controls",
+      "label": "Sliders, cursors, larger text",
+      "category": "theme"
+    }
+  ],
   "extensions": [
     {
       "fullName": "anthonyreimche/Lens-Correction",
@@ -102,6 +299,9 @@
         "optical correction"
       ],
       "screenshots": [],
+      "groups": [
+        "lens"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.5.1",
@@ -142,6 +342,9 @@
         "bridge"
       ],
       "screenshots": [],
+      "groups": [
+        "scripts"
+      ],
       "worksWith": [
         "digicrea/osp-rclip-search"
       ],
@@ -184,6 +387,9 @@
         "local"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [
         "digicrea/osp-rclip-bridge"
       ],
@@ -224,6 +430,9 @@
         "develop"
       ],
       "screenshots": [],
+      "groups": [
+        "frames"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.8.6",
@@ -263,6 +472,9 @@
         "orange"
       ],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.4",
@@ -308,6 +520,9 @@
         "copreset"
       ],
       "screenshots": [],
+      "groups": [
+        "switching"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.1",
@@ -349,6 +564,9 @@
         "nlm"
       ],
       "screenshots": [],
+      "groups": [
+        "noise"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -398,6 +616,9 @@
         "keywords"
       ],
       "screenshots": [],
+      "groups": [
+        "details"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.5.0",
@@ -443,6 +664,9 @@
         "edited"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.1",
@@ -478,6 +702,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "rendering"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -515,6 +742,11 @@
       "type": "panel",
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "match",
+        "speed",
+        "reuse"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.5.0",
@@ -562,6 +794,9 @@
         "film"
       ],
       "screenshots": [],
+      "groups": [
+        "mono"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -609,6 +844,9 @@
         "dam"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -652,6 +890,9 @@
         "lab"
       ],
       "screenshots": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -698,6 +939,9 @@
         "ucs"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -744,6 +988,9 @@
         "ucs"
       ],
       "screenshots": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -788,6 +1035,10 @@
         "reinhard"
       ],
       "screenshots": [],
+      "groups": [
+        "accurate",
+        "match"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -835,6 +1086,9 @@
         "colour wheel"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -876,6 +1130,9 @@
         "equalizer"
       ],
       "screenshots": [],
+      "groups": [
+        "contrast"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.4.0",
@@ -919,6 +1176,9 @@
         "accessibility"
       ],
       "screenshots": [],
+      "groups": [
+        "controls"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -969,6 +1229,9 @@
         "accessibility"
       ],
       "screenshots": [],
+      "groups": [
+        "controls"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -1003,6 +1266,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.2",
@@ -1049,6 +1315,10 @@
         "library"
       ],
       "screenshots": [],
+      "groups": [
+        "cull",
+        "import"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -1094,6 +1364,10 @@
         "list view"
       ],
       "screenshots": [],
+      "groups": [
+        "speed",
+        "cull"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -1128,6 +1402,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.1",
@@ -1174,6 +1451,9 @@
         "webgpu"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -1221,6 +1501,9 @@
         "metadata"
       ],
       "screenshots": [],
+      "groups": [
+        "keywords"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.1",
@@ -1264,6 +1547,9 @@
         "preview"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -1309,6 +1595,9 @@
         "freeze"
       ],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -1343,6 +1632,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "light-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.1",
@@ -1387,6 +1679,9 @@
         "mask"
       ],
       "screenshots": [],
+      "groups": [
+        "lens"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -1433,6 +1728,9 @@
         "off"
       ],
       "screenshots": [],
+      "groups": [
+        "workspace"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -1468,6 +1766,9 @@
       "type": "panel",
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.3.1",
@@ -1515,6 +1816,10 @@
         "color-grading"
       ],
       "screenshots": [],
+      "groups": [
+        "accurate",
+        "check"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -1549,6 +1854,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.2",
@@ -1583,6 +1891,10 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes",
+        "light-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.2",
@@ -1628,6 +1940,9 @@
         "tactile"
       ],
       "screenshots": [],
+      "groups": [
+        "speed"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -1670,6 +1985,9 @@
         "grain"
       ],
       "screenshots": [],
+      "groups": [
+        "film"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.5.0",
@@ -1713,6 +2031,9 @@
         "non-destructive"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -1754,6 +2075,9 @@
         "web"
       ],
       "screenshots": [],
+      "groups": [
+        "share"
+      ],
       "worksWith": [],
       "latest": {
         "version": "0.3.0",
@@ -1795,6 +2119,10 @@
         "metadata"
       ],
       "screenshots": [],
+      "groups": [
+        "details",
+        "switching"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -1829,6 +2157,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -1863,6 +2194,9 @@
         "neutral"
       ],
       "screenshots": [],
+      "groups": [
+        "light-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.3",
@@ -1901,6 +2235,9 @@
         "cyan"
       ],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.5",
@@ -1935,6 +2272,9 @@
       "type": "panel",
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "details"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.4",
@@ -1975,6 +2315,9 @@
         "develop"
       ],
       "screenshots": [],
+      "groups": [
+        "cull"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.1",
@@ -2014,6 +2357,9 @@
         "shortcut"
       ],
       "screenshots": [],
+      "groups": [
+        "workspace"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.2",
@@ -2055,6 +2401,10 @@
         "framing"
       ],
       "screenshots": [],
+      "groups": [
+        "print",
+        "frames"
+      ],
       "worksWith": [
         "OPGERUIMD97/safelight-print"
       ],
@@ -2096,6 +2446,9 @@
         "dashboard"
       ],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.3",
@@ -2135,6 +2488,9 @@
         "module"
       ],
       "screenshots": [],
+      "groups": [
+        "print"
+      ],
       "worksWith": [
         "OPGERUIMD97/safelight-mat-frame"
       ],
@@ -2171,6 +2527,9 @@
       "type": "panel",
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "frames"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.4",
@@ -2217,6 +2576,10 @@
         "monochrome"
       ],
       "screenshots": [],
+      "groups": [
+        "film",
+        "rendering"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -2258,6 +2621,9 @@
         "keyboard"
       ],
       "screenshots": [],
+      "groups": [
+        "controls"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -2311,6 +2677,9 @@
         "match exposure"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -2355,6 +2724,9 @@
         "arrangement"
       ],
       "screenshots": [],
+      "groups": [
+        "workspace"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -2397,6 +2769,9 @@
         "selection"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
@@ -2444,6 +2819,9 @@
         "oklab"
       ],
       "screenshots": [],
+      "groups": [
+        "rendering"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -2492,6 +2870,9 @@
         "auto tone"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -2541,6 +2922,9 @@
         "sync"
       ],
       "screenshots": [],
+      "groups": [
+        "match"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -2588,6 +2972,9 @@
         "detail"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -2635,6 +3022,9 @@
         "glow"
       ],
       "screenshots": [],
+      "groups": [
+        "blur"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -2681,6 +3071,9 @@
         "library"
       ],
       "screenshots": [],
+      "groups": [
+        "cull"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -2726,6 +3119,9 @@
         "sharpen"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.1",
@@ -2772,6 +3168,9 @@
         "offload"
       ],
       "screenshots": [],
+      "groups": [
+        "import"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -2788,7 +3187,7 @@
     },
     {
       "fullName": "anthonyreimche/Catalogue-Import",
-      "description": "Bring ratings, labels, keywords, collections and edits across…",
+      "description": "Brings ratings, keywords and edits over from other editors",
       "stars": 0,
       "createdAt": "2026-12-31T05:18:13Z",
       "updatedAt": "2026-12-31T05:18:23Z",
@@ -2828,6 +3227,10 @@
         "develop settings"
       ],
       "screenshots": [],
+      "groups": [
+        "import",
+        "switching"
+      ],
       "worksWith": [
         "anthonyreimche/3rd-Party-Preset-Tools",
         "anthonyreimche/Collections",
@@ -2877,6 +3280,10 @@
         "monochrome"
       ],
       "screenshots": [],
+      "groups": [
+        "grade",
+        "mono"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -2922,6 +3329,9 @@
         "crushed blacks"
       ],
       "screenshots": [],
+      "groups": [
+        "check"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -2964,6 +3374,9 @@
         "toning"
       ],
       "screenshots": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -3011,6 +3424,10 @@
         "creative"
       ],
       "screenshots": [],
+      "groups": [
+        "grade",
+        "mono"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -3060,6 +3477,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.2.1",
@@ -3105,6 +3525,9 @@
         "lab"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3149,6 +3572,10 @@
         "layer"
       ],
       "screenshots": [],
+      "groups": [
+        "overlay",
+        "merge"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -3193,6 +3620,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "contrast"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3235,6 +3665,9 @@
         "tone"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3278,6 +3711,9 @@
         "composition"
       ],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -3326,6 +3762,9 @@
         "raw"
       ],
       "screenshots": [],
+      "groups": [
+        "lens"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3371,6 +3810,10 @@
         "clarity"
       ],
       "screenshots": [],
+      "groups": [
+        "noise",
+        "sharpness"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -3415,6 +3858,7 @@
         "proof"
       ],
       "screenshots": [],
+      "groups": [],
       "worksWith": [
         "anthonyreimche/Basic",
         "anthonyreimche/Color-Grading",
@@ -3466,6 +3910,9 @@
         "graph"
       ],
       "screenshots": [],
+      "groups": [
+        "scripts"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -3512,6 +3959,9 @@
         "retouch"
       ],
       "screenshots": [],
+      "groups": [
+        "light"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3553,6 +4003,9 @@
         "edit"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -3595,6 +4048,9 @@
         "effects"
       ],
       "screenshots": [],
+      "groups": [
+        "film"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -3644,6 +4100,10 @@
         "f-stop printing"
       ],
       "screenshots": [],
+      "groups": [
+        "film",
+        "mono"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3690,6 +4150,9 @@
         "preset"
       ],
       "screenshots": [],
+      "groups": [
+        "files"
+      ],
       "worksWith": [
         "anthonyreimche/Library",
         "anthonyreimche/Export-Recipes"
@@ -3740,6 +4203,9 @@
         "filename"
       ],
       "screenshots": [],
+      "groups": [
+        "files"
+      ],
       "worksWith": [
         "anthonyreimche/Export"
       ],
@@ -3786,6 +4252,9 @@
         "headroom"
       ],
       "screenshots": [],
+      "groups": [
+        "check"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.1",
@@ -3800,7 +4269,7 @@
     },
     {
       "fullName": "anthonyreimche/External-Editor",
-      "description": "Edit a photo in another app and get the result back.",
+      "description": "Sends a photo to another editor and brings the result back",
       "stars": 0,
       "createdAt": "2026-12-31T05:47:44Z",
       "updatedAt": "2026-12-31T05:47:53Z",
@@ -3833,6 +4302,9 @@
         "stack"
       ],
       "screenshots": [],
+      "groups": [
+        "files"
+      ],
       "worksWith": [
         "anthonyreimche/Input-Colour-Profiles",
         "anthonyreimche/Library"
@@ -3883,6 +4355,9 @@
         "bleach bypass"
       ],
       "screenshots": [],
+      "groups": [
+        "film"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -3931,6 +4406,9 @@
         "darkroom print"
       ],
       "screenshots": [],
+      "groups": [
+        "film"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -3979,6 +4457,9 @@
         "astrophotography"
       ],
       "screenshots": [],
+      "groups": [
+        "lens"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -4024,6 +4505,10 @@
         "overlay"
       ],
       "screenshots": [],
+      "groups": [
+        "check",
+        "cull"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -4067,6 +4552,9 @@
         "rename"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -4108,6 +4596,9 @@
         "selection"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
@@ -4155,6 +4646,9 @@
         "workflow"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [
         "anthonyreimche/Develop",
         "anthonyreimche/Library"
@@ -4192,6 +4686,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.9.1",
@@ -4237,6 +4734,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "blur"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -4279,6 +4779,9 @@
         "artistic"
       ],
       "screenshots": [],
+      "groups": [
+        "filters"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.2.1",
@@ -4320,6 +4823,9 @@
         "location"
       ],
       "screenshots": [],
+      "groups": [
+        "places"
+      ],
       "worksWith": [
         "anthonyreimche/Map"
       ],
@@ -4367,6 +4873,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "light"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -4409,6 +4918,9 @@
         "retouch"
       ],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -4453,6 +4965,9 @@
         "display-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -4497,6 +5012,9 @@
         "overlay"
       ],
       "screenshots": [],
+      "groups": [
+        "check"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -4539,6 +5057,9 @@
         "tonal"
       ],
       "screenshots": [],
+      "groups": [
+        "check"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -4582,6 +5103,9 @@
         "edit"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -4627,6 +5151,9 @@
         "target tool"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -4673,6 +5200,9 @@
         "cloud"
       ],
       "screenshots": [],
+      "groups": [
+        "import"
+      ],
       "worksWith": [
         "anthonyreimche/Folders"
       ],
@@ -4719,6 +5249,9 @@
         "cleanup"
       ],
       "screenshots": [],
+      "groups": [
+        "noise"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -4762,6 +5295,9 @@
         "rating"
       ],
       "screenshots": [],
+      "groups": [
+        "details"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -4810,6 +5346,9 @@
         "wide gamut"
       ],
       "screenshots": [],
+      "groups": [
+        "accurate"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -4852,6 +5391,10 @@
         "jpeg"
       ],
       "screenshots": [],
+      "groups": [
+        "rendering",
+        "accurate"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -4898,6 +5441,9 @@
         "batch"
       ],
       "screenshots": [],
+      "groups": [
+        "match"
+      ],
       "worksWith": [
         "anthonyreimche/Batch-Consistency",
         "anthonyreimche/Library"
@@ -4943,6 +5489,9 @@
         "metadata"
       ],
       "screenshots": [],
+      "groups": [
+        "keywords"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -4990,6 +5539,9 @@
         "mask"
       ],
       "screenshots": [],
+      "groups": [
+        "blur"
+      ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
@@ -5034,6 +5586,9 @@
         "sort"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [
         "anthonyreimche/Batch-Consistency",
         "anthonyreimche/Burst-Detection",
@@ -5089,6 +5644,9 @@
         "recent"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -5137,6 +5695,9 @@
         "organize"
       ],
       "screenshots": [],
+      "groups": [
+        "find"
+      ],
       "worksWith": [
         "anthonyreimche/Advanced-Library-Sort",
         "anthonyreimche/Collections",
@@ -5185,6 +5746,9 @@
         "hdr"
       ],
       "screenshots": [],
+      "groups": [
+        "contrast"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5231,6 +5795,11 @@
         "export lut"
       ],
       "screenshots": [],
+      "groups": [
+        "grade",
+        "filters",
+        "reuse"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.1",
@@ -5275,6 +5844,9 @@
         "100%"
       ],
       "screenshots": [],
+      "groups": [
+        "cull"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5317,6 +5889,9 @@
         "module"
       ],
       "screenshots": [],
+      "groups": [
+        "places"
+      ],
       "worksWith": [
         "anthonyreimche/GPS-Track"
       ],
@@ -5364,6 +5939,9 @@
         "colour range"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [
         "anthonyreimche/Develop",
         "anthonyreimche/Fuzzy-Select",
@@ -5414,6 +5992,10 @@
         "colour"
       ],
       "screenshots": [],
+      "groups": [
+        "grade",
+        "overlay"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -5459,6 +6041,9 @@
         "power"
       ],
       "screenshots": [],
+      "groups": [
+        "workspace"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.0",
@@ -5503,6 +6088,9 @@
         "highlights"
       ],
       "screenshots": [],
+      "groups": [
+        "rendering"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5547,6 +6135,9 @@
         "portrait"
       ],
       "screenshots": [],
+      "groups": [
+        "keywords"
+      ],
       "worksWith": [
         "anthonyreimche/Hierarchical-Keywording",
         "anthonyreimche/Keywords"
@@ -5597,6 +6188,10 @@
         "raw"
       ],
       "screenshots": [],
+      "groups": [
+        "lens",
+        "merge"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -5639,6 +6234,9 @@
         "develop"
       ],
       "screenshots": [],
+      "groups": [
+        "reuse"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -5687,6 +6285,9 @@
         "halo"
       ],
       "screenshots": [],
+      "groups": [
+        "contrast"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5730,6 +6331,9 @@
         "denoise"
       ],
       "screenshots": [],
+      "groups": [
+        "noise"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -5773,6 +6377,10 @@
         "develop"
       ],
       "screenshots": [],
+      "groups": [
+        "match",
+        "compare"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -5819,6 +6427,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "light"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -5863,6 +6474,9 @@
         "transmission"
       ],
       "screenshots": [],
+      "groups": [
+        "contrast"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5907,6 +6521,9 @@
         "colour slices"
       ],
       "screenshots": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5951,6 +6568,9 @@
         "lab"
       ],
       "screenshots": [],
+      "groups": [
+        "one-colour"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -5992,6 +6612,9 @@
         "selection"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
@@ -6035,6 +6658,9 @@
         "selection"
       ],
       "screenshots": [],
+      "groups": [
+        "select"
+      ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
@@ -6083,6 +6709,9 @@
         "project folders"
       ],
       "screenshots": [],
+      "groups": [
+        "import"
+      ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
@@ -6129,6 +6758,9 @@
         "display-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -6172,6 +6804,9 @@
         "texture"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -6218,6 +6853,9 @@
         "mask"
       ],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -6263,6 +6901,9 @@
         "segmentation"
       ],
       "screenshots": [],
+      "groups": [
+        "overlay"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -6305,6 +6946,9 @@
         "edit"
       ],
       "screenshots": [],
+      "groups": [
+        "compare"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -6354,6 +6998,9 @@
         "alt text"
       ],
       "screenshots": [],
+      "groups": [
+        "share"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -6404,6 +7051,10 @@
         "rendering intent"
       ],
       "screenshots": [],
+      "groups": [
+        "accurate",
+        "print"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -6455,6 +7106,9 @@
         "opencv"
       ],
       "screenshots": [],
+      "groups": [
+        "merge"
+      ],
       "worksWith": [],
       "latest": {
         "version": "2.8.0",
@@ -6508,6 +7162,10 @@
         "branches"
       ],
       "screenshots": [],
+      "groups": [
+        "cull",
+        "share"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.1",
@@ -6558,6 +7216,9 @@
         "g'mic"
       ],
       "screenshots": [],
+      "groups": [
+        "scripts"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -6600,6 +7261,9 @@
         "abr"
       ],
       "screenshots": [],
+      "groups": [
+        "overlay"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
@@ -6642,6 +7306,9 @@
         "channel curve"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -6689,6 +7356,9 @@
         "scene-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -6736,6 +7406,9 @@
         "auto-levels"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.0",
@@ -6779,6 +7452,9 @@
         "level"
       ],
       "screenshots": [],
+      "groups": [
+        "retouch"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -6824,6 +7500,9 @@
         "detail"
       ],
       "screenshots": [],
+      "groups": [
+        "sharpness"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.3.1",
@@ -6868,6 +7547,9 @@
         "display-referred"
       ],
       "screenshots": [],
+      "groups": [
+        "noise"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.2.0",
@@ -6914,6 +7596,9 @@
         "chromatic adaptation"
       ],
       "screenshots": [],
+      "groups": [
+        "accurate"
+      ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
@@ -6960,6 +7645,9 @@
         "burn"
       ],
       "screenshots": [],
+      "groups": [
+        "exposure"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.4.1",
@@ -6994,6 +7682,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7023,6 +7714,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7052,6 +7746,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "light-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7081,6 +7778,9 @@
       "type": null,
       "keywords": [],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7127,6 +7827,9 @@
         "https://cdn.jsdelivr.net/gh/OPGERUIMD97/gmic-studio-bundle/docs/screenshots/gmic-studio.jpg",
         "https://cdn.jsdelivr.net/gh/OPGERUIMD97/gmic-studio-bundle/docs/screenshots/gmic-studio-stack.jpg"
       ],
+      "groups": [
+        "filters"
+      ],
       "worksWith": [],
       "latest": {
         "version": "0.6.22",
@@ -7166,6 +7869,9 @@
         "neutral"
       ],
       "screenshots": [],
+      "groups": [
+        "dark-themes"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
