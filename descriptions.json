@@ -32,7 +32,6 @@
     "anthonyreimche/Colour-Harmonizer": "Pulls hues into a palette, complementary or triad",
     "anthonyreimche/Colour-Look-Up-Table": "Moves up to 49 colours to new ones, blending the rest",
     "anthonyreimche/Colour-Mapping": "Matches a photo's colours and tones to another photo",
-    "anthonyreimche/Colour-Pull": "Gathers, removes and turns colours on one circle",
     "anthonyreimche/Colour-Zones": "Shifts hue, strength and lightness of colours on curves",
     "anthonyreimche/Composite": "Lays another photo over yours, as in a double exposure",
     "anthonyreimche/Continuous-2D-Color-Editor": "Adjusts any colour you pick from the photo or a wheel",
@@ -141,6 +140,7 @@
     "anthonyreimche/Virtual-Copies": "Keeps several edits of a photo without copying the file",
     "anthonyreimche/Wavelet-Decompose": "Splits detail into layers by size, to soften skin or lift texture",
     "anthonyreimche/Web-Tools": "Publishes client galleries and brings their picks back",
+    "anthonyreimche/Weighted-Colour": "Gathers, removes and turns colours on one circle",
     "anthonyreimche/White-Balance": "Removes colour casts with temperature and tint",
     "anthonyreimche/XMP-Tools": "Keeps ratings, keywords and edits in sidecar files",
     "anthonyreimche/Zones": "Applies the zone system: drag borders to shift tones"
