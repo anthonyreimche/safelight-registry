@@ -173,6 +173,7 @@
       "label": "Grade and tint",
       "extensions": [
         "anthonyreimche/Color-Grading",
+        "anthonyreimche/Colour-Pull",
         "anthonyreimche/Colour-Correction",
         "anthonyreimche/Colour-Harmonizer",
         "anthonyreimche/Channel-Mixer",
