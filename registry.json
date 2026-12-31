@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:26:04.380Z",
+  "generatedAt": "2026-12-31T07:29:03.783Z",
   "topic": "safelight-extension",
   "count": 164,
   "categories": [
@@ -533,7 +533,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 126
+      "downloads": 127
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
@@ -3549,7 +3549,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Pull",
-      "description": "Pull the outline of a colour circle to gather a photo's colours…",
+      "description": "Gathers, removes and turns colours on one circle",
       "stars": 0,
       "createdAt": "2026-12-31T07:22:21Z",
       "updatedAt": "2026-12-31T07:22:30Z",
@@ -3581,7 +3581,9 @@
         "selective colour"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -4411,11 +4413,11 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/External-Editor/releases/download/v1.0.0/External-Editor-1.0.0.zip"
+          "https://github.com/anthonyreimche/External-Editor/releases/download/v1.0.1/External-Editor-1.0.1.zip"
         ],
         "minAppVersion": "3.3.1"
       },
