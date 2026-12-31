@@ -380,6 +380,14 @@ test("an unreadable manifest keeps the previous build's deprecated mark", () => 
   });
 });
 
+test("the AI field is copied, left out when missing or malformed, and kept through an unreadable build", () => {
+  const ai = (manifest, previous) => entryStoreFields("acme/warp", ["safelight-tone"], manifest, previous, store).fields;
+  assert.equal(ai({ ai: "local" }).ai, "local");
+  for (const manifest of [null, {}, { ai: "yes" }]) assert.equal("ai" in ai(manifest), false);
+  assert.equal(ai(UNREADABLE, { categories: ["tone"], ai: "server" }).ai, "server");
+  assert.equal("ai" in ai(UNREADABLE, { categories: ["tone"] }), false);
+});
+
 test("the registry's own deprecated.json mark wins over the manifest's, and stands in for none", () => {
   const marks = new Map([["acme/old", { replacedBy: "acme/next", message: "Moved" }]]);
   const own = { categories: [], deprecated: { replacedBy: null, message: "From the manifest" } };
