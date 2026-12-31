@@ -112,6 +112,7 @@
     { "repo": "anthonyreimche/Card-Ingest", "version": "1.0.0", "commit": "b2203512cadea31c85d6971c24ef304d2c0430f0" },
     { "repo": "anthonyreimche/Colour-Look-Up-Table", "version": "1.0.1", "commit": "ee11f03dcb5f3e30d624d11573c644daf0788231" },
     { "repo": "anthonyreimche/Colour-Mapping", "version": "1.1.1", "commit": "7bf174c8e6eeceae3d96f8af2a5d5498c213eb0e" },
+    { "repo": "anthonyreimche/Colour-Pull", "version": "1.0.0", "commit": "8eab4c596389e87daff64a6161eb1623af9f4b1b" },
     { "repo": "anthonyreimche/Control-Points", "version": "1.0.0", "commit": "0f10c76b8b856b7174c581b737cf6f73b5225d2a" },
     { "repo": "anthonyreimche/Demosaic", "version": "1.0.0", "commit": "06affe1f8d2944b017014938440006a46066ffbe" },
     { "repo": "anthonyreimche/Film-Look", "version": "1.0.1", "commit": "fb64f2c8d53b037a99938e95309aaedd918cc092" },
