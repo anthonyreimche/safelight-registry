@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:49:26.214Z",
+  "generatedAt": "2026-12-31T23:50:45.694Z",
   "topic": "safelight-extension",
   "count": 170,
   "categories": [
@@ -3606,7 +3606,7 @@
     },
     {
       "fullName": "anthonyreimche/Colour-Pull",
-      "description": "Gathers, removes and turns colours on one circle",
+      "description": "Pull the outline of a colour circle to gather a photo's colours…",
       "stars": 0,
       "createdAt": "2026-12-31T07:22:21Z",
       "updatedAt": "2026-12-31T07:22:30Z",
@@ -3642,9 +3642,7 @@
         "replacedBy": "anthonyreimche/Weighted-Colour",
         "message": "Colour Pull is now Weighted Colour."
       },
-      "groups": [
-        "grade"
-      ],
+      "groups": [],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7946,7 +7944,7 @@
     },
     {
       "fullName": "anthonyreimche/Weighted-Colour",
-      "description": "Pull the outline of a colour circle to gather a photo's colours…",
+      "description": "Gathers, removes and turns colours on one circle",
       "stars": 0,
       "createdAt": "2026-12-31T23:44:54Z",
       "updatedAt": "2026-12-31T23:45:05Z",
@@ -7978,7 +7976,9 @@
         "selective colour"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "grade"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.1.0",
