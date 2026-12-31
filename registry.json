@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:44:57.565Z",
+  "generatedAt": "2026-12-31T23:49:26.214Z",
   "topic": "safelight-extension",
-  "count": 169,
+  "count": 170,
   "categories": [
     {
       "slug": "library",
@@ -3638,6 +3638,10 @@
         "selective colour"
       ],
       "screenshots": [],
+      "deprecated": {
+        "replacedBy": "anthonyreimche/Weighted-Colour",
+        "message": "Colour Pull is now Weighted Colour."
+      },
       "groups": [
         "grade"
       ],
@@ -7939,6 +7943,53 @@
         "minAppVersion": "3.2.11"
       },
       "downloads": 28
+    },
+    {
+      "fullName": "anthonyreimche/Weighted-Colour",
+      "description": "Pull the outline of a colour circle to gather a photo's colours…",
+      "stars": 0,
+      "createdAt": "2026-12-31T23:44:54Z",
+      "updatedAt": "2026-12-31T23:45:05Z",
+      "topics": [
+        "safelight-color",
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Weighted Colour",
+      "categories": [
+        "color"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "weighted colour",
+        "weighted color",
+        "colour wheel",
+        "hue",
+        "saturation",
+        "colour grading",
+        "monotone",
+        "palette",
+        "selective colour"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.1.0",
+        "tag": "v1.1.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Weighted-Colour/releases/download/v1.1.0/Weighted-Colour-1.1.0.zip"
+        ],
+        "minAppVersion": "3.2.11"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/White-Balance",
