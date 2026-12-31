@@ -314,6 +314,11 @@ The builder also copies, from the default branch's `safelight.json`:
 - `worksWith`: `"owner/repo"` extensions it pairs well with (at most 6). The
   link shows on this extension's page, and on the other extension's page too
   when this one is verified;
+- `ai`: `"local"` when the extension runs an AI model on the person's computer,
+  `"server"` when it sends photos to a server for one. It's the author's own
+  statement and nobody checks it; the app shows it as Local AI or Online AI.
+  Any other value is left out, and an entry without the field says nothing
+  either way;
 - `deprecated`: marks a discontinued extension, as `true` or
   `{ "replacedBy": "owner/repo", "message": "..." }`. The app shows a
   Discontinued bar on it where it is installed, with Install replacement and

@@ -402,3 +402,11 @@ export function cleanDeprecated(fullName, manifest) {
     message: message && message.length <= LIMITS.deprecatedMessage ? message : null,
   };
 }
+
+/** Where the manifest's `ai` says the extension's AI model runs: "local" (the
+ *  person's computer) or "server" (photos are sent to one). The author's own
+ *  word, never checked. Null when it says neither. */
+export function cleanAiUse(manifest) {
+  const ai = isObject(manifest) ? manifest.ai : undefined;
+  return ai === "local" || ai === "server" ? ai : null;
+}

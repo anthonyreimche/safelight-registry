@@ -23,6 +23,7 @@
 //         avatarUrl, thumbnail: { url, custom }, name?,
 //         categories: [slug], type: slug | null, keywords: [string],
 //         screenshots: [url], worksWith: ["owner/repo"],
+//         ai?: "local" | "server",
 //         deprecated?: { replacedBy: "owner/repo" | null, message: string | null },
 //         latest?: { version, from: "release", tag, zips, minAppVersion? }
 //                | { version, from: "branch", minAppVersion? },
@@ -38,6 +39,7 @@ import { writeFile, readFile } from "node:fs/promises";
 import { parseDeprecated } from "./apply-changes.mjs";
 import { pathToFileURL } from "node:url";
 import {
+  cleanAiUse,
   cleanDeprecated,
   cleanKeywords,
   cleanName,
@@ -166,6 +168,7 @@ const isMark = (v) => !!v && typeof v === "object" && !Array.isArray(v);
  *  before these fields existed has nothing to keep, so it reads as no manifest. */
 export function entryStoreFields(fullName, topics, manifest, previous, { vocabulary, overrides }) {
   const type = resolveType(topics, vocabulary);
+  const ai = cleanAiUse(manifest === UNREADABLE ? previous : manifest);
   if (manifest === UNREADABLE && Array.isArray(previous?.categories)) {
     const known = new Set(vocabulary.categories.map((c) => c.slug));
     return {
@@ -175,6 +178,7 @@ export function entryStoreFields(fullName, topics, manifest, previous, { vocabul
         type,
         keywords: list(previous.keywords),
         screenshots: list(previous.screenshots),
+        ...(ai ? { ai } : {}),
         ...(isMark(previous.deprecated) ? { deprecated: previous.deprecated } : {}),
       },
       declared: list(previous.worksWith),
@@ -197,6 +201,7 @@ export function entryStoreFields(fullName, topics, manifest, previous, { vocabul
       type,
       keywords: cleanKeywords(readable),
       screenshots: cleanScreenshots(fullName, readable),
+      ...(ai ? { ai } : {}),
       ...(deprecated ? { deprecated } : {}),
     },
     declared: declaredWorksWith(fullName, readable),

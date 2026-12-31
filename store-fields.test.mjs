@@ -3,7 +3,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { LIMITS, cleanDeprecated, cleanDescription, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseDescriptions, parseGroups, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveDescription, resolveGroups, resolveType } from "./store-fields.mjs";
+import { LIMITS, cleanAiUse, cleanDeprecated, cleanDescription, cleanKeywords, cleanName, cleanScreenshots, declaredWorksWith, linkWorksWith, parseCategories, parseDescriptions, parseGroups, parseOverrides, publicVocabulary, resolveAssetUrl, resolveCategories, resolveDescription, resolveGroups, resolveType } from "./store-fields.mjs";
 
 const committed = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 
@@ -394,6 +394,14 @@ test("a manifest not marked deprecated gives nothing", () => {
   for (const deprecated of [undefined, null, false, "yes", []])
     assert.equal(cleanDeprecated("acme/old", { deprecated }), null);
   assert.equal(cleanDeprecated("acme/old", null), null);
+});
+
+test("ai says where the extension's model runs, and anything else gives nothing", () => {
+  assert.equal(cleanAiUse({ ai: "local" }), "local");
+  assert.equal(cleanAiUse({ ai: "server" }), "server");
+  for (const ai of [undefined, null, true, "Local", "none", ["local"], { runs: "local" }])
+    assert.equal(cleanAiUse({ ai }), null);
+  assert.equal(cleanAiUse(null), null);
 });
 
 test("an extension's groups start with those under its first category", () => {
