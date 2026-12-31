@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T06:50:30.919Z",
+  "generatedAt": "2026-12-31T07:26:04.380Z",
   "topic": "safelight-extension",
-  "count": 162,
+  "count": 164,
   "categories": [
     {
       "slug": "library",
@@ -2637,6 +2637,61 @@
       "downloads": 586
     },
     {
+      "fullName": "anthonyreimche/Action-Recorder",
+      "description": "Record what you do to a photo as an action, and play it on…",
+      "stars": 0,
+      "createdAt": "2026-12-31T06:53:21Z",
+      "updatedAt": "2026-12-31T06:53:41Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-workflow"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Action Recorder",
+      "categories": [
+        "workflow"
+      ],
+      "type": "panel",
+      "keywords": [
+        "action",
+        "actions",
+        "macro",
+        "record",
+        "replay",
+        "batch",
+        "automate",
+        "automation",
+        "workflow",
+        "steps",
+        "shortcut",
+        "auto tone",
+        "export"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [
+        "anthonyreimche/Batch-Tools",
+        "anthonyreimche/Export-Recipes",
+        "anthonyreimche/Presets",
+        "anthonyreimche/Terminal"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Action-Recorder/releases/download/v1.0.0/Action-Recorder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.3.1"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Advanced-Exposure",
       "description": "Sets exposure to 1/100 stop, with metered auto modes",
       "stars": 0,
@@ -2776,11 +2831,11 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/AI-Select/releases/download/v1.1.0/AI-Select-1.1.0.zip"
+          "https://github.com/anthonyreimche/AI-Select/releases/download/v1.1.1/AI-Select-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3491,6 +3546,53 @@
         "minAppVersion": "3.2.11"
       },
       "downloads": 19
+    },
+    {
+      "fullName": "anthonyreimche/Colour-Pull",
+      "description": "Pull the outline of a colour circle to gather a photo's colours…",
+      "stars": 0,
+      "createdAt": "2026-12-31T07:22:21Z",
+      "updatedAt": "2026-12-31T07:22:30Z",
+      "topics": [
+        "safelight-color",
+        "safelight-extension",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Colour Pull",
+      "categories": [
+        "color"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "colour pull",
+        "color pull",
+        "colour wheel",
+        "hue",
+        "saturation",
+        "colour grading",
+        "monotone",
+        "palette",
+        "selective colour"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Colour-Pull/releases/download/v1.0.0/Colour-Pull-1.0.0.zip"
+        ],
+        "minAppVersion": "3.2.11"
+      },
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Colour-Zones",
@@ -4306,7 +4408,6 @@
         "files"
       ],
       "worksWith": [
-        "anthonyreimche/Input-Colour-Profiles",
         "anthonyreimche/Library"
       ],
       "latest": {
@@ -5546,11 +5647,11 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.3.0/Lens-Blur-1.3.0.zip"
+          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.3.1/Lens-Blur-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6143,11 +6244,11 @@
         "anthonyreimche/Keywords"
       ],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/People/releases/download/v1.2.0/People-1.2.0.zip"
+          "https://github.com/anthonyreimche/People/releases/download/v1.2.1/People-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6619,11 +6720,11 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Select-Background/releases/download/v1.1.0/Select-Background-1.1.0.zip"
+          "https://github.com/anthonyreimche/Select-Background/releases/download/v1.1.1/Select-Background-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6665,11 +6766,11 @@
         "anthonyreimche/Masking"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Select-Subject/releases/download/v1.1.0/Select-Subject-1.1.0.zip"
+          "https://github.com/anthonyreimche/Select-Subject/releases/download/v1.1.1/Select-Subject-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6906,11 +7007,11 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.1.0/Sky-Replacement-1.1.0.zip"
+          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.1.1/Sky-Replacement-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
