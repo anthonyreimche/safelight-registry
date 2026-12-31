@@ -13,6 +13,7 @@
     "anthonyreimche/Red-Eye-Correction",
     "anthonyreimche/Batch-Tools",
     "anthonyreimche/3rd-Party-Preset-Tools",
+    { "repo": "anthonyreimche/Weighted-Colour", "version": "1.1.0", "commit": "2e8261ce054eaf964f0dc16f050cae797851eed1" },
     "anthonyreimche/XMP-Tools",
     "anthonyreimche/Continuous-2D-Color-Editor",
     "anthonyreimche/Duplicate-Photo-Detector",
