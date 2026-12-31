@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T07:29:03.783Z",
+  "generatedAt": "2026-12-31T08:24:38.253Z",
   "topic": "safelight-extension",
   "count": 164,
   "categories": [
@@ -2824,6 +2824,7 @@
         "selection"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "select"
       ],
@@ -2839,7 +2840,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 22
+      "downloads": 24
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -3594,7 +3595,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Colour-Zones",
@@ -4421,7 +4422,7 @@
         ],
         "minAppVersion": "3.3.1"
       },
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Film-Look",
@@ -5642,6 +5643,7 @@
         "mask"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "blur"
       ],
@@ -5657,7 +5659,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 37
+      "downloads": 39
     },
     {
       "fullName": "anthonyreimche/Library",
@@ -6238,6 +6240,7 @@
         "portrait"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "keywords"
       ],
@@ -6254,7 +6257,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 17
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
@@ -6715,6 +6718,7 @@
         "selection"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "select"
       ],
@@ -6730,7 +6734,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 18
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Select-Subject",
@@ -6761,6 +6765,7 @@
         "selection"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "select"
       ],
@@ -6776,7 +6781,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 17
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Sessions",
@@ -7004,6 +7009,7 @@
         "segmentation"
       ],
       "screenshots": [],
+      "ai": "local",
       "groups": [
         "overlay"
       ],
@@ -7017,7 +7023,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 17
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Snapshots",
