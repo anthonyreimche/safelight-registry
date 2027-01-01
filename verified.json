@@ -166,7 +166,6 @@
     { "repo": "anthonyreimche/Immich-Web-Folders", "version": "1.2.0", "commit": "9d18521dd60ec1b6c0ee86eef17fe61328136ab3" },
     { "repo": "anthonyreimche/Keyframes", "version": "1.1.0", "commit": "c370028fe8749204fde6fa92760ac43cfd055f19" },
     { "repo": "anthonyreimche/Panel-Switches", "version": "1.4.0", "commit": "38d11c8a4a0575fa803ff50700109d83c42eb97f" },
-    { "repo": "anthonyreimche/People", "version": "1.2.2", "commit": "4d5376c63929ff3ed4bc26cf85dccc82dccf2f4c" },
     { "repo": "anthonyreimche/Retinex", "version": "1.2.0", "commit": "0920a160e6e951c8d524fffdee1fb3c2c5c17674" },
     { "repo": "anthonyreimche/Select-Background", "version": "1.1.1", "commit": "f16357fb7344e8c53abdce64cb3a508b4a809612" },
     { "repo": "anthonyreimche/Select-Subject", "version": "1.1.1", "commit": "82b2ed2ee0406e30f3f22477a049a45b91bfce31" },
