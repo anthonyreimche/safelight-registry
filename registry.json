@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:22:19.616Z",
+  "generatedAt": "2027-01-01T03:16:49.030Z",
   "topic": "safelight-extension",
-  "count": 175,
+  "count": 176,
   "categories": [
     {
       "slug": "library",
@@ -2691,7 +2691,7 @@
         "minAppVersion": "2.6.0"
       },
       "older": [],
-      "downloads": 20
+      "downloads": 21
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2951,7 +2951,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.0.1/Advanced-Exposure-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.0.0/Advanced-Exposure-1.0.0.zip"],"minAppVersion":"3.2.5"}
       ],
-      "downloads": 26
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Advanced-Layouts",
@@ -3054,7 +3054,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/AI-Select",
@@ -3105,7 +3105,67 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/AI-Select/releases/download/v1.0.0/AI-Select-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 30
+      "downloads": 32
+    },
+    {
+      "fullName": "anthonyreimche/Astrophotography",
+      "description": "For photos of the night sky. Stack several with their stars…",
+      "stars": 0,
+      "createdAt": "2027-01-01T03:15:51Z",
+      "updatedAt": "2027-01-01T03:16:01Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-look",
+        "safelight-panel",
+        "safelight-pipeline"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Astrophotography",
+      "categories": [
+        "library",
+        "look"
+      ],
+      "type": "pipeline",
+      "keywords": [
+        "astrophotography",
+        "night sky",
+        "stars",
+        "milky way",
+        "nightscape",
+        "star stacking",
+        "star alignment",
+        "noise",
+        "light pollution",
+        "gradient removal",
+        "background extraction",
+        "star reduction",
+        "nebula",
+        "tripod",
+        "tracker"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [
+        "anthonyreimche/Flat-Field-and-Dark-Frame",
+        "anthonyreimche/RAW-Denoise",
+        "anthonyreimche/Stacking-Tools"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Astrophotography/releases/download/v1.0.0/Astrophotography-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -3378,7 +3438,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Blurs/releases/download/v1.0.0/Blurs-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 14
+      "downloads": 16
     },
     {
       "fullName": "anthonyreimche/Burst-Detection",
@@ -3769,7 +3829,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.1/Clipping-Warning-1.0.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.0/Clipping-Warning-1.0.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 20
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Color-Grading",
@@ -4090,7 +4150,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Composite/releases/download/v1.0.0/Composite-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 12
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Contrast-and-Texture",
@@ -4513,7 +4573,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.0.0/Dodge-and-Burn-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 20
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Edit-History",
@@ -4666,7 +4726,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Enlarger/releases/download/v1.0.0/Enlarger-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 6
+      "downloads": 8
     },
     {
       "fullName": "anthonyreimche/Export",
@@ -4940,7 +5000,7 @@
         "minAppVersion": "3.3.1"
       },
       "older": [],
-      "downloads": 4
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Film-Look",
@@ -5317,7 +5377,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Git-History/releases/download/v1.0.0/Git-History-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 5
+      "downloads": 7
     },
     {
       "fullName": "anthonyreimche/Glass-Theme",
@@ -5926,7 +5986,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.1.0/Immich-Web-Folders-1.1.0.zip"],"minAppVersion":"3.2.5"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.0.0/Immich-Web-Folders-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 9
+      "downloads": 11
     },
     {
       "fullName": "anthonyreimche/Impulse-Noise-Reduction",
@@ -6189,7 +6249,7 @@
       "older": [
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Keyframes/releases/download/v1.0.1/Keyframes-1.0.1.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 8
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Keywords",
@@ -6297,7 +6357,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.1.0/Lens-Blur-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.0.0/Lens-Blur-1.0.0.zip"],"minAppVersion":"3.2.7"}
       ],
-      "downloads": 52
+      "downloads": 53
     },
     {
       "fullName": "anthonyreimche/Lens-Profile-Maker",
@@ -6567,16 +6627,16 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.0.0/LibRaw-Decoder-1.0.0.zip"
+          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.0.1/LibRaw-Decoder-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 3
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -7016,7 +7076,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Panel-Switches/releases/download/v1.1.0/Panel-Switches-1.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Panel-Switches/releases/download/v1.0.0/Panel-Switches-1.0.0.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 23
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
@@ -7122,7 +7182,7 @@
       "older": [
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/People/releases/download/v1.1.0/People-1.1.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 21
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/Pixel-Shift-Merge",
@@ -7552,7 +7612,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Retinex/releases/download/v1.0.3/Retinex-1.0.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Retinex/releases/download/v1.0.2/Retinex-1.0.2.zip"],"minAppVersion":"3.2.5"}
       ],
-      "downloads": 20
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Saturation-and-Density",
@@ -7706,7 +7766,7 @@
       "older": [
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Select-Background/releases/download/v1.0.1/Select-Background-1.0.1.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 21
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/Select-Subject",
@@ -7756,7 +7816,7 @@
       "older": [
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Select-Subject/releases/download/v1.0.1/Select-Subject-1.0.1.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 20
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Sessions",
@@ -7810,7 +7870,7 @@
       "older": [
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Sessions/releases/download/v1.0.1/Sessions-1.0.1.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 6
+      "downloads": 8
     },
     {
       "fullName": "anthonyreimche/Sharpen-Edges",
@@ -8022,7 +8082,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.0.2/Sky-Replacement-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.0.1/Sky-Replacement-1.0.1.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 26
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Slideshow",
@@ -8475,7 +8535,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Texture-Brushes/releases/download/v1.0.2/Texture-Brushes-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Texture-Brushes/releases/download/v1.0.1/Texture-Brushes-1.0.1.zip"],"minAppVersion":"3.2.5"}
       ],
-      "downloads": 13
+      "downloads": 15
     },
     {
       "fullName": "anthonyreimche/Tone-Curve",
