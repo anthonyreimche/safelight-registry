@@ -11,6 +11,7 @@ import {
   branchFields,
   branchOrPrevious,
   catalogPayload,
+  catalogText,
   compareSemver,
   downloadCount,
   eligibleReleases,
@@ -20,10 +21,14 @@ import {
   iconFromManifest,
   loadStoreConfig,
   withCuratedDeprecation,
+  loadReleaseNeeds,
   loadVerified,
+  needsText,
+  olderReleases,
   pickVersionFields,
   releaseFields,
   sameCatalog,
+  versionFields,
 } from "./build-registry.mjs";
 
 const REPO = "acme/widget";
@@ -113,6 +118,211 @@ test("version order matches the app's", () => {
   assert.equal(compareSemver("1.3.0-beta.10", "1.3.0-beta.2"), 1);
   assert.equal(compareSemver("v1.3", "1.3.0"), 0);
   assert.equal(compareSemver("1.10.0", "1.9.0"), 1);
+});
+
+// ── The versions an older Safelight can run ──
+
+const needs = (min, version) => ({ version, minAppVersion: min });
+const zip = (tag) => [{ name: "w.zip", browser_download_url: dl(tag, "w.zip") }];
+const withZip = (tag, over) => gh(tag, { assets: zip(tag), ...over });
+/** olderReleases as a build calls it, with what it read and what it keeps. */
+async function older(payload, byTag, known) {
+  const read = [];
+  const manifestAt = async (tag) => {
+    read.push(tag);
+    if (byTag[tag] instanceof Error) throw byTag[tag];
+    return byTag[tag] ?? null;
+  };
+  const fields = await releaseFields(payload, REPO, manifests(byTag));
+  const answer = await olderReleases(payload, REPO, fields, manifestAt, known);
+  return { ...answer, read };
+}
+const versions = ({ releases }) => releases?.map((r) => [r.version, r.minAppVersion]);
+
+test("lists the newest version for each older Safelight, with its download", async () => {
+  const answer = await older(["v1.5.0", "v1.4.0", "v1.3.0", "v1.2.0", "v1.1.0", "v1.0.0"].map((t) => withZip(t)), {
+    "v1.5.0": needs("3.4.0", "1.5.0"),
+    "v1.4.0": needs("3.3.0", "1.4.0"),
+    "v1.3.0": needs("3.3.0", "1.3.0"),
+    "v1.2.0": needs("3.2.0", "1.2.0"),
+    "v1.1.0": needs("3.2.0", "1.1.0"),
+    "v1.0.0": needs("2.6.0", "1.0.0"),
+  });
+  assert.deepEqual(answer.releases, [
+    { version: "1.4.0", tag: "v1.4.0", zips: [dl("v1.4.0", "w.zip")], minAppVersion: "3.3.0" },
+    { version: "1.2.0", tag: "v1.2.0", zips: [dl("v1.2.0", "w.zip")], minAppVersion: "3.2.0" },
+    { version: "1.0.0", tag: "v1.0.0", zips: [dl("v1.0.0", "w.zip")], minAppVersion: "2.6.0" },
+  ]);
+});
+
+test("a version needing a newer Safelight than one above it is passed over", async () => {
+  const answer = await older([gh("v1.3.0"), gh("v1.2.0"), gh("v1.1.0"), gh("v1.0.0")], {
+    "v1.3.0": needs("3.4.0", "1.3.0"),
+    "v1.2.0": needs("3.1.0", "1.2.0"),
+    "v1.1.0": needs("3.3.0", "1.1.0"),
+    "v1.0.0": needs("3.0.0", "1.0.0"),
+  });
+  assert.deepEqual(versions(answer), [["1.2.0", "3.1.0"], ["1.0.0", "3.0.0"]]);
+});
+
+test("goes by version, not by when a release was published", async () => {
+  const answer = await older([gh("v1.0.1"), gh("v2.0.0"), gh("v1.0.0")], {
+    "v2.0.0": needs("3.4.0", "2.0.0"),
+    "v1.0.1": needs("3.2.0", "1.0.1"),
+    "v1.0.0": needs("3.2.0", "1.0.0"),
+  });
+  assert.deepEqual(versions(answer), [["1.0.1", "3.2.0"]]);
+});
+
+test("stops at a version that runs on every Safelight", async () => {
+  const answer = await older([gh("v1.3.0"), gh("v1.2.0"), gh("v1.1.0")], {
+    "v1.3.0": needs("3.4.0", "1.3.0"),
+    "v1.2.0": { version: "1.2.0" },
+    "v1.1.0": { version: "1.1.0" },
+  });
+  assert.deepEqual(answer.releases, [{ version: "1.2.0", tag: "v1.2.0", zips: [] }]);
+  assert.deepEqual(answer.read, ["v1.2.0"]);
+});
+
+test("a latest that runs on every Safelight needs no older versions", async () => {
+  const answer = await older([gh("v1.1.0"), gh("v1.0.0")], { "v1.1.0": { version: "1.1.0" } });
+  assert.equal(answer.releases, undefined);
+  assert.deepEqual(answer.read, []);
+});
+
+test("says so when no older version runs on an older Safelight", async () => {
+  const answer = await older([gh("v1.1.0"), gh("v1.0.0")], {
+    "v1.1.0": needs("3.3.0", "1.1.0"),
+    "v1.0.0": needs("3.3.0", "1.0.0"),
+  });
+  assert.deepEqual(answer.releases, []);
+});
+
+test("a release without a zip is listed to install from its source, unless it has no manifest there either", async () => {
+  const answer = await older([gh("v1.3.0"), gh("v1.2.0"), gh("v1.1.0"), withZip("v1.0.0")], {
+    "v1.3.0": needs("3.4.0", "1.3.0"),
+    "v1.1.0": needs("3.2.0", "1.1.0"),
+  });
+  assert.deepEqual(answer.releases, [
+    { version: "1.1.0", tag: "v1.1.0", zips: [], minAppVersion: "3.2.0" },
+    { version: "1.0.0", tag: "v1.0.0", zips: [dl("v1.0.0", "w.zip")] },
+  ]);
+});
+
+test("a release whose manifest disagrees, a draft and an unversioned tag are passed over", async () => {
+  const answer = await older([gh("v1.3.0"), gh("v1.2.0"), gh("v1.1.0", { draft: true }), gh("nightly"), gh("v1.0.0")], {
+    "v1.3.0": needs("3.4.0", "1.3.0"),
+    "v1.2.0": needs("3.2.0", "1.1.9"),
+    "v1.0.0": needs("3.2.0", "1.0.0"),
+  });
+  assert.deepEqual(versions(answer), [["1.0.0", "3.2.0"]]);
+});
+
+test("pre-releases are marked, and never stand in for a full release", async () => {
+  const answer = await older(
+    [gh("v2.0.0-beta.2"), gh("v2.0.0-beta.1"), gh("v1.3.0"), gh("v1.2.0", { prerelease: true }), gh("v1.1.0")],
+    {
+      "v2.0.0-beta.2": needs("3.5.0", "2.0.0-beta.2"),
+      "v2.0.0-beta.1": needs("3.4.0", "2.0.0-beta.1"),
+      "v1.3.0": needs("3.4.0", "1.3.0"),
+      "v1.2.0": needs("3.2.0", "1.2.0"),
+      "v1.1.0": needs("3.2.0", "1.1.0"),
+    },
+  );
+  assert.deepEqual(answer.releases, [
+    { version: "2.0.0-beta.1", tag: "v2.0.0-beta.1", zips: [], minAppVersion: "3.4.0", prerelease: true },
+    { version: "1.2.0", tag: "v1.2.0", zips: [], minAppVersion: "3.2.0", prerelease: true },
+    { version: "1.1.0", tag: "v1.1.0", zips: [], minAppVersion: "3.2.0" },
+  ]);
+});
+
+// ── What a build keeps, so the next reads only what is new ──
+
+const THREE = {
+  "v1.2.0": needs("3.4.0", "1.2.0"),
+  "v1.1.0": needs("3.3.0", "1.1.0"),
+  "v1.0.0": needs("3.2.0", "1.0.0"),
+};
+
+test("an older release is read once, then remembered", async () => {
+  const first = await older([gh("v1.2.0"), gh("v1.1.0"), gh("v1.0.0")], THREE);
+  assert.deepEqual(first.read, ["v1.1.0", "v1.0.0"]);
+  assert.deepEqual(first.known, { "v1.1.0": "3.3.0", "v1.0.0": "3.2.0" });
+  const second = await older([gh("v1.2.0"), gh("v1.1.0"), gh("v1.0.0")], THREE, first.known);
+  assert.deepEqual(second.read, []);
+  assert.deepEqual(second.releases, first.releases);
+});
+
+test("a withdrawn release leaves the list and is forgotten", async () => {
+  const known = { "v1.1.0": "3.3.0", "v1.0.0": "3.2.0" };
+  const answer = await older([gh("v1.2.0"), gh("v1.0.0")], THREE, known);
+  assert.deepEqual(versions(answer), [["1.0.0", "3.2.0"]]);
+  assert.deepEqual(answer.known, { "v1.0.0": "3.2.0" });
+});
+
+test("a release that can't be read leaves the list out, and keeps what was read", async () => {
+  const answer = await older([gh("v1.2.0"), gh("v1.1.0"), gh("v1.0.0")], { ...THREE, "v1.0.0": new Error("500") });
+  assert.equal(answer.releases, undefined);
+  assert.deepEqual(answer.known, { "v1.1.0": "3.3.0" });
+});
+
+/** GitHub as versionFields sees it; anything not in `answers` fails. */
+const github = (answers, asked = []) => async (url) => {
+  asked.push(url);
+  const hit = Object.entries(answers).find(([end]) => String(url).includes(end));
+  return hit ? Response.json(hit[1]) : new Response("", { status: 500 });
+};
+const ANSWERS = {
+  "/releases?": [gh("v1.1.0"), gh("v1.0.0")],
+  "/v1.1.0/": needs("3.4.0", "1.1.0"),
+  "/v1.0.0/": needs("3.2.0", "1.0.0"),
+};
+const LATEST = { version: "1.1.0", tag: "v1.1.0", from: "release", zips: [], minAppVersion: "3.4.0" };
+const OLDER = [{ version: "1.0.0", tag: "v1.0.0", zips: [], minAppVersion: "3.2.0" }];
+
+test("a build asks GitHub's API once per extension, whatever it already knows", async () => {
+  for (const known of [undefined, { "v1.0.0": "3.2.0" }]) {
+    const asked = [];
+    const { fields, known: kept } = await withFetch(github(ANSWERS, asked), () => versionFields(REPO, null, undefined, known));
+    assert.deepEqual(fields, { latest: LATEST, older: OLDER, downloads: 0 });
+    assert.deepEqual(kept, { "v1.0.0": "3.2.0" });
+    assert.equal(asked.filter((u) => u.includes("api.github.com")).length, 1);
+  }
+});
+
+test("when GitHub can't be read, the last build's older versions and what it knew are kept", async () => {
+  const known = { "v1.0.0": "3.2.0" };
+  const before = { fullName: REPO, latest: LATEST, older: OLDER };
+  const answer = await withFetch(github({}), () => versionFields(REPO, null, before, known));
+  assert.deepEqual(answer, { fields: { latest: LATEST, older: OLDER }, known });
+});
+
+test("what releases need round-trips through its file; a missing or broken file knows nothing", async () => {
+  const tmp = tempFiles();
+  try {
+    const kept = new Map([["acme/widget", { "v1.0.0": "3.2.0" }], ["acme/empty", {}], ["acme/a", { "v2.0.0": "any" }]]);
+    const text = needsText(kept);
+    assert.equal(text.split("\n").filter((l) => l.includes("acme/")).length, 2);
+    const loaded = await loadReleaseNeeds(tmp.put("needs.json", text));
+    assert.deepEqual([...loaded], [["acme/a", { "v2.0.0": "any" }], ["acme/widget", { "v1.0.0": "3.2.0" }]]);
+    assert.equal((await loadReleaseNeeds(path.join(tmp.dir, "none.json"))).size, 0);
+    assert.equal((await loadReleaseNeeds(tmp.put("bad.json", "{"))).size, 0);
+  } finally {
+    tmp.cleanup();
+  }
+});
+
+test("the catalogue's text keeps one older version to a line and parses back to the same", () => {
+  const payload = {
+    schemaVersion: 1,
+    extensions: [
+      { fullName: REPO, description: '\n      "older": [', latest: LATEST, older: OLDER },
+      { fullName: "acme/b", older: [] },
+    ],
+  };
+  const text = catalogText(payload);
+  assert.deepEqual(JSON.parse(text), payload);
+  assert.equal(text.split("\n").filter((l) => l.includes('"version":"1.0.0"')).length, 1);
 });
 
 test("a failed lookup keeps the previous build's version fields and downloads", () => {

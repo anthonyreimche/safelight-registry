@@ -18,6 +18,7 @@ It is a community safety aid, **not a guarantee**. See [Scope & disclaimer](#sco
 | [`verified.json`](verified.json) | Repos a maintainer has code-reviewed at a point in time. Shown with a **✓ Verified** badge in the Extensions store and installed without the unverified-risk prompt. |
 | [`banned.json`](banned.json) | Repos / accounts assessed as malicious: refused at install **and** disabled at load, even if already installed. The kill-switch. |
 | `registry.json` | The store's **browse catalogue** — auto-generated, do not hand-edit. See [Registry index](#registry-index-registryjson). |
+| `release-needs.json` | Which Safelight each older release needs, remembered between registry builds — auto-generated, do not hand-edit. See [Version records](#version-records). |
 | [`categories.json`](categories.json) | The Extensions store's categories: slug, label, description, aliases, and the type badges. Hand-edited. See [Store categories](#store-categories-categoriesjson). |
 | [`category-overrides.json`](category-overrides.json) | Categories for repos whose authors haven't tagged one. Used only when the repo has no purpose topic and no matching manifest categories. |
 | [`groups.json`](groups.json) | The smaller groups inside each category (Grain and noise, Sharpness and focus) and the extensions in them. Hand-edited. See [Store groups](#store-groups-groupsjson). |
@@ -75,16 +76,25 @@ sign-in):
   with no releases gets `{ version, from: "branch", minAppVersion? }` from its
   default branch's `safelight.json`.
 - `prerelease`: present only when a pre-release is newer than `latest`.
-- `releaseError`: replaces both when the repo has full releases but none agrees
+- `older`: the releases below those that an older Safelight would pick, newest
+  first: for each Safelight version that releases have needed, the newest one
+  that runs there — `{ version, tag, zips, minAppVersion?, prerelease?: true }`.
+  Safelight 3.4.0 and newer pick from it when `latest` needs a newer Safelight.
+  `[]` means no older release runs on an older Safelight. Without the field the
+  app asks GitHub: it's left out when `latest` runs everywhere, and when a
+  release couldn't be read.
+- `releaseError`: replaces them when the repo has full releases but none agrees
   with its manifest (for example `"v1.3.0: safelight.json says 1.2.0"`).
 - `downloads`: how many times the assets of its version releases were
-  downloaded, summed over the newest 30 releases. The website uses it to show
+  downloaded, summed over the newest 100 releases. The website uses it to show
   popular extensions.
 
 A repo with only pre-releases gets none of these, and the app asks GitHub
 itself. If GitHub can't be read for a repo during a build, its fields from the
-previous build are kept. The build commits only when the catalogue's content
-changed, not on every run just because `generatedAt` moved.
+previous build are kept. `release-needs.json`, also generated, remembers which
+Safelight each older release needs, so a build reads a release's manifest once
+and then only checks that the release is still published. The build commits only
+when the content changed, not on every run just because `generatedAt` moved.
 
 ## What "verified" means — and doesn't
 

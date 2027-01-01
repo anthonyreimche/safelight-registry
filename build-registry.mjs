@@ -28,6 +28,7 @@
 //         latest?: { version, from: "release", tag, zips, minAppVersion? }
 //                | { version, from: "branch", minAppVersion? },
 //         prerelease?: { version, from: "release", tag, zips, minAppVersion? },
+//         older?: [{ version, tag, zips, minAppVersion?, prerelease?: true }],
 //         releaseError?: string }, … ] }
 //
 // `description` is the line a store card shows: descriptions.json's, else the
@@ -67,6 +68,7 @@ const CATEGORIES_FILE = process.env.CATEGORIES_FILE || "categories.json";
 const OVERRIDES_FILE = process.env.OVERRIDES_FILE || "category-overrides.json";
 const GROUPS_FILE = process.env.GROUPS_FILE || "groups.json";
 const DESCRIPTIONS_FILE = process.env.DESCRIPTIONS_FILE || "descriptions.json";
+const NEEDS_FILE = process.env.NEEDS_FILE || "release-needs.json";
 const DEPRECATED_FILE = process.env.DEPRECATED_FILE || "deprecated.json";
 const MAX_PAGES = 10; // 10 × 100 = up to 1000 extensions; raise if ever needed
 const CONCURRENCY = 8; // parallel thumbnail resolutions
@@ -460,8 +462,103 @@ async function firstAgreeing(candidates, manifestAt) {
   return { rec: null, mismatches };
 }
 
+// ── Older versions ────────────────────────────────────────────────────────────
+// What an older Safelight can run when the latest needs a newer one, so the app
+// needn't ask GitHub, which allows it 60 requests an hour. Which Safelight a
+// release needs is read from its safelight.json once and kept in
+// release-needs.json: a version, ANY, or UNUSABLE when it can't be installed.
+
+const ANY = "any";
+const UNUSABLE = "unusable";
+
+/** What `release` needs, by the rules the app picks a release with: one whose
+ *  manifest disagrees is passed over, and a missing manifest passes, since the
+ *  app checks the downloaded one. Without a zip there is none to download. */
+function releaseNeed(release, manifest) {
+  if (!manifest) return release.zips.length ? ANY : UNUSABLE;
+  if (typeof manifest.version === "string" && compareSemver(manifest.version, release.version) !== 0) return UNUSABLE;
+  return minimumOf(manifest);
+}
+
+const minimumOf = ({ minAppVersion: min }) => (typeof min === "string" && isSemver(min) ? min : ANY);
+
+const runsOnOlder = (need, floor) => floor !== ANY && (need === ANY || compareSemver(need, floor) < 0);
+
+/** The releases below `fields` (a releaseFields answer) that an older Safelight
+ *  would pick, newest first: each runs on an older one than every release above
+ *  it. Pre-releases are weighed only against all releases, so leaving them out
+ *  still leaves the right full ones. Undefined when nothing needs them, or when
+ *  a release couldn't be read, since the app asks GitHub itself then. `known` is
+ *  what each listed release needs, with what this build read added. */
+export async function olderReleases(payload, repo, { latest, prerelease }, manifestAt, known = {}) {
+  const list = eligibleReleases(payload, repo);
+  const kept = Object.fromEntries(list.filter((r) => r.tag in known).map((r) => [r.tag, known[r.tag]]));
+  const newest = prerelease ?? latest;
+  if (!latest || (minimumOf(latest) === ANY && minimumOf(newest) === ANY)) return { releases: undefined, known: kept };
+  const releases = [];
+  let floor = minimumOf(newest);
+  let fullFloor = null;
+  for (const r of list) {
+    if (compareSemver(r.version, newest.version) >= 0 && r.tag !== latest.tag) continue;
+    if (r.tag === latest.tag) {
+      fullFloor = minimumOf(latest);
+      if (runsOnOlder(fullFloor, floor)) floor = fullFloor;
+    } else if (r.prerelease || fullFloor !== null) {
+      try {
+        kept[r.tag] ??= releaseNeed(r, await manifestAt(r.tag));
+      } catch (e) {
+        console.error(`older versions of ${repo} left out: ${e?.message || e}`);
+        return { releases: undefined, known: kept };
+      }
+      const need = kept[r.tag];
+      if (need === UNUSABLE || !runsOnOlder(need, r.prerelease ? floor : fullFloor)) continue;
+      releases.push({
+        version: r.version,
+        tag: r.tag,
+        zips: r.zips,
+        ...(need === ANY ? {} : { minAppVersion: need }),
+        ...(r.prerelease ? { prerelease: true } : {}),
+      });
+      if (!r.prerelease) fullFloor = need;
+      if (runsOnOlder(need, floor)) floor = need;
+    }
+    if (fullFloor === ANY) break;
+  }
+  return { releases, known: kept };
+}
+
+/** What the last build knew each repo's releases need, by lowercase name. The
+ *  file only saves reading them again, so a missing or broken one is empty. */
+export async function loadReleaseNeeds(file = NEEDS_FILE) {
+  try {
+    return new Map(Object.entries(JSON.parse(await readFile(file, "utf8")).repos ?? {}));
+  } catch {
+    return new Map();
+  }
+}
+
+/** release-needs.json's text, a repo to a line. */
+export function needsText(needs) {
+  const rows = [...needs]
+    .filter(([, known]) => Object.keys(known).length > 0)
+    .sort(([a], [b]) => (a < b ? -1 : 1))
+    .map(([repo, known]) => `    ${JSON.stringify(repo)}: ${JSON.stringify(known)}`);
+  return `{\n  "schema": 1,\n  "repos": {\n${rows.join(",\n")}\n  }\n}\n`;
+}
+
+/** registry.json's text, with each older version on one line: they are most of
+ *  what the file grows by. A raw line break is never inside a JSON string, so
+ *  only an entry's own `older` starts a line this way. */
+export function catalogText(payload) {
+  const text = JSON.stringify(payload, null, 2);
+  return `${text.replace(/^ {6}"older": \[\n[\s\S]*?\n {6}\]/gm, (block) => {
+    const rows = JSON.parse(`{${block}}`).older.map((r) => `        ${JSON.stringify(r)}`);
+    return `      "older": [\n${rows.join(",\n")}\n      ]`;
+  })}\n`;
+}
+
 /** Every download of every asset the repo's published releases carry (the
- *  newest 30, as fetched), so the store and website can show real use. */
+ *  newest 100, as fetched), so the store and website can show real use. */
 export function downloadCount(payload) {
   if (!Array.isArray(payload)) return 0;
   let total = 0;
@@ -506,7 +603,7 @@ export function branchOrPrevious(manifest, previous) {
 /** The version fields of a previous build's entry. */
 export function pickVersionFields(entry) {
   const out = {};
-  for (const k of ["latest", "prerelease", "releaseError", "downloads"])
+  for (const k of ["latest", "prerelease", "older", "releaseError", "downloads"])
     if (entry && entry[k] !== undefined) out[k] = entry[k];
   return out;
 }
@@ -520,7 +617,7 @@ export function sameCatalog(a, b) {
 
 async function fetchReleases(repo) {
   const res = await fetchWithTimeout(
-    `https://api.github.com/repos/${repo}/releases?per_page=30`,
+    `https://api.github.com/repos/${repo}/releases?per_page=100`,
     { headers: apiHeaders() },
   );
   if (res.status === 404) return [];
@@ -543,16 +640,26 @@ async function fetchManifestAt(repo, ref) {
   }
 }
 
-// One repo's version fields. Any failure keeps what the previous build
-// recorded, so a GitHub hiccup never drops an extension's update record.
-async function versionFields(repo, manifest, previous) {
+/** One repo's version fields, and what its releases are now known to need. Any
+ *  failure keeps what the previous build recorded, so a GitHub hiccup never
+ *  drops an extension's update record. */
+export async function versionFields(repo, manifest, previous, known) {
+  const manifestAt = (tag) => fetchManifestAt(repo, tag);
   try {
     const payload = await fetchReleases(repo);
-    const fields = await releaseFields(payload, repo, (tag) => fetchManifestAt(repo, tag));
-    return { ...(fields ?? branchOrPrevious(manifest, previous)), downloads: downloadCount(payload) };
+    const fields = await releaseFields(payload, repo, manifestAt);
+    const older = await olderReleases(payload, repo, fields ?? {}, manifestAt, known);
+    return {
+      fields: {
+        ...(fields ?? branchOrPrevious(manifest, previous)),
+        ...(older.releases ? { older: older.releases } : {}),
+        downloads: downloadCount(payload),
+      },
+      known: older.known,
+    };
   } catch (e) {
     console.error(`versions for ${repo} kept from the last build: ${e?.message || e}`);
-    return pickVersionFields(previous);
+    return { fields: pickVersionFields(previous), known: known ?? {} };
   }
 }
 
@@ -587,6 +694,8 @@ async function main() {
   const storeConfig = await loadStoreConfig();
   const verified = await loadVerified();
   const deprecated = await loadDeprecated();
+  const knownNeeds = await loadReleaseNeeds();
+  const needs = new Map();
   const declared = new Map();
   const repos = (await searchAll()).filter(
     (r) => r.full_name && !isBanned(r.full_name, banned),
@@ -602,7 +711,10 @@ async function main() {
     const own = entryStoreFields(r.full_name, topics, manifest, previous, storeConfig);
     if (own.ignored.length)
       console.error(`${r.full_name}: manifest categories not in categories.json: ${own.ignored.join(", ")}`);
-    declared.set(r.full_name.toLowerCase(), own.declared);
+    const key = r.full_name.toLowerCase();
+    declared.set(key, own.declared);
+    const versions = await versionFields(r.full_name, manifest, previous, knownNeeds.get(key));
+    needs.set(key, versions.known);
     return {
       fullName: r.full_name,
       description: entryDescription(r.full_name, r.description, manifest, previous, storeConfig),
@@ -615,7 +727,7 @@ async function main() {
       ...withCuratedDeprecation(own.fields, deprecated, r.full_name),
       groups: resolveGroups(r.full_name, own.fields.categories, storeConfig),
       worksWith: [],
-      ...(await versionFields(r.full_name, manifest, previous)),
+      ...versions.fields,
     };
   });
 
@@ -640,11 +752,12 @@ async function main() {
     topic: TOPIC,
     generatedAt: new Date().toISOString(),
   });
+  await writeFile(NEEDS_FILE, needsText(needs));
   if (sameCatalog(previous, payload)) {
     console.error(`${OUT} unchanged (${extensions.length} extensions)`);
     return;
   }
-  await writeFile(OUT, JSON.stringify(payload, null, 2) + "\n");
+  await writeFile(OUT, catalogText(payload));
   console.error(`Wrote ${OUT} (${extensions.length} extensions)`);
 }
 
