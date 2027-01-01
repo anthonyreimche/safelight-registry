@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T23:59:41.111Z",
+  "generatedAt": "2027-01-01T00:26:23.922Z",
   "topic": "safelight-extension",
-  "count": 171,
+  "count": 173,
   "categories": [
     {
       "slug": "library",
@@ -533,7 +533,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 129
+      "downloads": 130
     },
     {
       "fullName": "anthonyreimche/Advanced-Denoise-Tools",
@@ -3358,7 +3358,7 @@
         ],
         "minAppVersion": "3.4.0"
       },
-      "downloads": 4
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/Channel-Mixer",
@@ -5980,6 +5980,55 @@
       "downloads": 2
     },
     {
+      "fullName": "anthonyreimche/LibRaw-Decoder",
+      "description": "Opens RAW photos from most cameras with LibRaw 0.22.1.",
+      "stars": 0,
+      "createdAt": "2026-12-31T23:59:38Z",
+      "updatedAt": "2026-12-31T23:59:48Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "LibRaw Decoder",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "raw",
+        "decoder",
+        "libraw",
+        "camera",
+        "cr2",
+        "cr3",
+        "nef",
+        "arw",
+        "raf",
+        "dng",
+        "orf",
+        "rw2",
+        "pef"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.0.0/LibRaw-Decoder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "downloads": 2
+    },
+    {
       "fullName": "anthonyreimche/Local-Contrast",
       "description": "Adds clarity, or evens out light and dark for an HDR look",
       "stars": 0,
@@ -6221,7 +6270,7 @@
         ],
         "minAppVersion": "3.2.12"
       },
-      "downloads": 681
+      "downloads": 684
     },
     {
       "fullName": "anthonyreimche/Offline-Copies",
@@ -6575,7 +6624,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Presets",
@@ -7904,6 +7953,56 @@
       "downloads": 611
     },
     {
+      "fullName": "anthonyreimche/Upscale",
+      "description": "Enlarges photos two or four times with a model that runs on your…",
+      "stars": 0,
+      "createdAt": "2027-01-01T00:23:47Z",
+      "updatedAt": "2027-01-01T00:24:04Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-export",
+        "safelight-extension",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Upscale",
+      "categories": [
+        "detail",
+        "export"
+      ],
+      "type": "panel",
+      "keywords": [
+        "upscale",
+        "enlarge",
+        "resize",
+        "super resolution",
+        "2x",
+        "4x",
+        "print",
+        "crop",
+        "resolution",
+        "ai"
+      ],
+      "screenshots": [],
+      "ai": "local",
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Upscale/releases/download/v1.0.0/Upscale-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "downloads": 0
+    },
+    {
       "fullName": "anthonyreimche/USM-and-RL-Sharpening",
       "description": "Sharpens with unsharp mask or deconvolution",
       "stars": 0,
@@ -8043,7 +8142,7 @@
         ],
         "minAppVersion": "3.2.11"
       },
-      "downloads": 1
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/White-Balance",
