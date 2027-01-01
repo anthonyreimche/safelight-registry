@@ -19,7 +19,7 @@
     { "repo": "anthonyreimche/Continuous-2D-Color-Editor", "version": "1.2.0", "commit": "81fc13d1e760573a1722b4920c71f07bce64615b" },
     { "repo": "anthonyreimche/Duplicate-Photo-Detector", "version": "1.1.1", "commit": "e3353a376aa62c958d506882814f05221bd205d9" },
     { "repo": "anthonyreimche/Contrast-Equalizer", "version": "2.4.0", "commit": "a13a274395df3dc89855a795aabc677013481da3" },
-    { "repo": "anthonyreimche/Lens-Correction", "version": "1.5.2", "commit": "37d0ba3a5dd87b11283d2383b8f4bd17ba7a507d" },
+    { "repo": "anthonyreimche/Lens-Correction", "version": "1.6.0", "commit": "5e49891ecf51c4390d4956968c42028a3492dfc9" },
     { "repo": "anthonyreimche/Custom-Cursors", "version": "1.1.0", "commit": "55df9662e491b6ea4e609fe4d4ead29ace634813" },
     { "repo": "anthonyreimche/Panel-Toggle", "version": "1.3.0", "commit": "6519d8cc1fb72ace633a3bb9151001b5b0161cf5" },
     { "repo": "anthonyreimche/Advanced-Exif-Tools", "version": "1.5.0", "commit": "9f7393ef9a69fcc9d229ee6c700741101d7a46a7" },
@@ -153,7 +153,7 @@
     { "repo": "anthonyreimche/Portrait-Tools", "version": "1.0.0", "commit": "560d6c6c101ea42636fad916f4c7a4d6613fe15c" },
     { "repo": "anthonyreimche/Upscale", "version": "1.0.0", "commit": "7ed7caf17dac3e82a3e10fc31128832532371446" },
     { "repo": "anthonyreimche/Video-Clips", "version": "1.0.0", "commit": "e35b4482c4ee3e23a8619770ad1308a98a406a88" },
-    { "repo": "anthonyreimche/LibRaw-Decoder", "version": "1.0.0", "commit": "d0fcc96d2b2c67e6e6e497df6cefbf8a7604d943" },
+    { "repo": "anthonyreimche/LibRaw-Decoder", "version": "1.1.1", "commit": "a171eab3d10cc87c6b7f63e30e7dbeec177655f0" },
     { "repo": "anthonyreimche/Advanced-Exposure", "version": "1.1.0", "commit": "36bfb37f5f1d64cc850519ba66b0dbe3083d47a3" },
     { "repo": "anthonyreimche/AI-Select", "version": "1.1.4", "commit": "938b942b3ac08d1ef740e275515a617f60b4517f" },
     { "repo": "anthonyreimche/Blurs", "version": "1.1.1", "commit": "368cb842381d00f6ed2ec13f0b247ca445f8ce10" },
@@ -172,6 +172,12 @@
     { "repo": "anthonyreimche/Sessions", "version": "1.1.0", "commit": "af50d4f0bd2e3772ca9cf2850475bb8962c8a01d" },
     { "repo": "anthonyreimche/Sky-Replacement", "version": "1.1.4", "commit": "195c9c695953a8124e523a759c47bbf4c64bb2f3" },
     { "repo": "anthonyreimche/Texture-Brushes", "version": "1.1.0", "commit": "63d66209d40b20f281a52b211a78e0e4804f24d1" },
-    { "repo": "anthonyreimche/AI-Denoise", "version": "1.0.0", "commit": "8861d76b9d9252ee4596362fac9f4582dd8189bb" }
+    { "repo": "anthonyreimche/AI-Denoise", "version": "1.0.0", "commit": "8861d76b9d9252ee4596362fac9f4582dd8189bb" },
+    { "repo": "anthonyreimche/People", "version": "1.3.0", "commit": "1c59e3b27298fc0091e9c076fdd6dfebc392ace2" },
+    { "repo": "anthonyreimche/Astrophotography", "version": "1.0.0", "commit": "f5e6bd3f8635407de8ef2489fb1abbfc5eb58846" },
+    { "repo": "anthonyreimche/HEIC-Decoder", "version": "1.0.0", "commit": "32f217ee4a12ff1d87065358e382799d6a16b1a1" },
+    { "repo": "anthonyreimche/TIFF-Decoder", "version": "1.0.0", "commit": "92003671afca20be4434f66d2c4cd286de361799" },
+    { "repo": "anthonyreimche/DNG-Decoder", "version": "1.0.0", "commit": "2e1b31ae10b889e3bf988f0279902a60cd2ad6aa" },
+    { "repo": "anthonyreimche/Netpbm-Decoder", "version": "1.0.0", "commit": "c4f97bc6a91a9be4e017b0d52af27415993af279" }
   ]
 }
