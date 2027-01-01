@@ -184,6 +184,22 @@ Editing the lists by hand in a pull request still works.
 When you ship a new version, ask again (the form fills in the new version and commit)
 so the update is covered by verification again.
 
+### What is waiting for a review
+
+`node review-status.mjs` lists every entry of `verified.json` that isn't pinned to
+its extension's newest release, with the release's commit and a link to what changed:
+
+- **behind**: a newer release than the one reviewed;
+- **moved**: the same version, now on another commit;
+- **without a version**: an entry that was never pinned;
+- **without a release to compare**: the catalogue has no version for it.
+
+`--zips` also compares each release's zip, which is what Safelight installs, with the
+files at the release's tag, `--main` reads the lists on main instead of the local
+files, and `--json` prints every entry. It only reads, and needs git but no token.
+
+Every release is reviewed and pinned the same way, the maintainer's own included.
+
 ## Reporting a malicious extension
 
 Reports are private, so nobody is accused in public before the report is checked.
