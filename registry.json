@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T18:09:24.348Z",
+  "generatedAt": "2027-01-01T19:59:41.881Z",
   "topic": "safelight-extension",
   "count": 180,
   "categories": [
@@ -450,18 +450,18 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "2.8.6",
-        "tag": "v2.8.6",
+        "version": "2.9.1",
+        "tag": "v2.9.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-border/releases/download/v2.8.6/safelight-border-2.8.6.zip"
+          "https://github.com/OPGERUIMD97/safelight-border/releases/download/v2.9.1/safelight-border-2.9.1.zip"
         ],
         "minAppVersion": "3.2.6"
       },
       "older": [
         {"version":"1.1.0","tag":"v1.1.0","zips":[]}
       ],
-      "downloads": 64
+      "downloads": 68
     },
     {
       "fullName": "OPGERUIMD97/safelight-claude-theme",
@@ -2155,11 +2155,11 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "2.5.0",
-        "tag": "v2.5.0",
+        "version": "2.6.0",
+        "tag": "v2.6.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Spektrafilm-Support/releases/download/v2.5.0/Spektrafilm-Support-2.5.0.zip"
+          "https://github.com/anthonyreimche/Spektrafilm-Support/releases/download/v2.6.0/Spektrafilm-Support-2.6.0.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2168,7 +2168,7 @@
         {"version":"2.4.4","tag":"v2.4.4","zips":["https://github.com/anthonyreimche/Spektrafilm-Support/releases/download/v2.4.4/Spektrafilm-Support-2.4.4.zip"],"minAppVersion":"3.2.9"},
         {"version":"2.4.2","tag":"v2.4.2","zips":["https://github.com/anthonyreimche/Spektrafilm-Support/releases/download/v2.4.2/Spektrafilm-Support-2.4.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 234
+      "downloads": 237
     },
     {
       "fullName": "anthonyreimche/Virtual-Copies",
@@ -2462,14 +2462,14 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.1.4",
-        "tag": "v1.1.4",
+        "version": "1.2.0",
+        "tag": "v1.2.0",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.1.4/safelight-image-info-1.1.4.zip"
+          "https://github.com/OPGERUIMD97/safelight-image-info/releases/download/v1.2.0/safelight-image-info-1.2.0.zip"
         ]
       },
-      "downloads": 14
+      "downloads": 15
     },
     {
       "fullName": "OPGERUIMD97/safelight-inspect",
@@ -2505,11 +2505,11 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-inspect/releases/download/v1.0.1/safelight-inspect-1.0.1.zip"
+          "https://github.com/OPGERUIMD97/safelight-inspect/releases/download/v1.1.0/safelight-inspect-1.1.0.zip"
         ],
         "minAppVersion": "3.2.6"
       },
@@ -2596,16 +2596,16 @@
         "OPGERUIMD97/safelight-print"
       ],
       "latest": {
-        "version": "3.0.5",
-        "tag": "v3.0.5",
+        "version": "3.1.1",
+        "tag": "v3.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-mat-frame/releases/download/v3.0.5/safelight-mat-frame-3.0.5.zip"
+          "https://github.com/OPGERUIMD97/safelight-mat-frame/releases/download/v3.1.1/safelight-mat-frame-3.1.1.zip"
         ],
         "minAppVersion": "2.6.0"
       },
       "older": [],
-      "downloads": 29
+      "downloads": 32
     },
     {
       "fullName": "OPGERUIMD97/safelight-orange-dashboard",
@@ -2684,16 +2684,16 @@
         "OPGERUIMD97/safelight-mat-frame"
       ],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.2.0/safelight-print-1.2.0.zip"
+          "https://github.com/OPGERUIMD97/safelight-print/releases/download/v1.3.1/safelight-print-1.3.1.zip"
         ],
         "minAppVersion": "2.6.0"
       },
       "older": [],
-      "downloads": 21
+      "downloads": 24
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2722,16 +2722,16 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.3.4",
-        "tag": "v1.3.4",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/OPGERUIMD97/safelight-watermark/releases/download/v1.3.4/safelight-watermark-1.3.4.zip"
+          "https://github.com/OPGERUIMD97/safelight-watermark/releases/download/v1.4.1/safelight-watermark-1.4.1.zip"
         ],
         "minAppVersion": "3.2.6"
       },
       "older": [],
-      "downloads": 20
+      "downloads": 23
     },
     {
       "fullName": "anthonyreimche/3D-Colorimetric-Film",
@@ -5560,21 +5560,22 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "2.2.2",
-        "tag": "v2.2.2",
+        "version": "2.3.0",
+        "tag": "v2.3.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/GMIC/releases/download/v2.2.2/GMIC-2.2.2.zip"
+          "https://github.com/anthonyreimche/GMIC/releases/download/v2.3.0/GMIC-2.3.0.zip"
         ],
-        "minAppVersion": "3.2.11"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"2.2.2","tag":"v2.2.2","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.2.2/GMIC-2.2.2.zip"],"minAppVersion":"3.2.11"},
         {"version":"2.1.0","tag":"v2.1.0","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.1.0/GMIC-2.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"2.0.3","tag":"v2.0.3","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.0.3/GMIC-2.0.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"2.0.1","tag":"v2.0.1","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.0.1/GMIC-2.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"2.0.0","tag":"v2.0.0","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.0.0/GMIC-2.0.0.zip"],"minAppVersion":"3.2.6"}
       ],
-      "downloads": 42
+      "downloads": 48
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
@@ -8400,7 +8401,7 @@
         "minAppVersion": "3.2.7"
       },
       "older": [],
-      "downloads": 9
+      "downloads": 12
     },
     {
       "fullName": "anthonyreimche/Soft-Proofing",
