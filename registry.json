@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:08:18.253Z",
+  "generatedAt": "2027-01-01T01:22:19.616Z",
   "topic": "safelight-extension",
-  "count": 174,
+  "count": 175,
   "categories": [
     {
       "slug": "library",
@@ -307,7 +307,9 @@
       "groups": [
         "lens"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Lens-Profile-Maker"
+      ],
       "latest": {
         "version": "1.5.2",
         "tag": "v1.5.2",
@@ -539,7 +541,9 @@
       "groups": [
         "switching"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Catalogue-Import"
+      ],
       "latest": {
         "version": "1.3.2",
         "tag": "v1.3.2",
@@ -697,7 +701,9 @@
       "groups": [
         "find"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Library-Groups"
+      ],
       "latest": {
         "version": "1.4.1",
         "tag": "v1.4.1",
@@ -785,7 +791,9 @@
         "speed",
         "reuse"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Action-Recorder"
+      ],
       "latest": {
         "version": "1.5.0",
         "tag": "v1.5.0",
@@ -895,7 +903,11 @@
       "groups": [
         "find"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Catalogue-Import",
+        "anthonyreimche/Library-Groups",
+        "anthonyreimche/Slideshow"
+      ],
       "latest": {
         "version": "1.2.0",
         "tag": "v1.2.0",
@@ -1608,7 +1620,9 @@
       "groups": [
         "keywords"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Catalogue-Import"
+      ],
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -1676,7 +1690,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.1/Image-Comparison-Tools-1.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.0/Image-Comparison-Tools-1.1.0.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 218
+      "downloads": 219
     },
     {
       "fullName": "anthonyreimche/Image-Warp",
@@ -1714,7 +1728,9 @@
       "groups": [
         "retouch"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Portrait-Tools"
+      ],
       "latest": {
         "version": "1.3.0",
         "tag": "v1.3.0",
@@ -2283,7 +2299,9 @@
         "details",
         "switching"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Catalogue-Import"
+      ],
       "latest": {
         "version": "1.3.0",
         "tag": "v1.3.0",
@@ -2815,7 +2833,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.1.0/Accessibility-1.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.0.4/Accessibility-1.0.4.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 600
+      "downloads": 601
     },
     {
       "fullName": "anthonyreimche/Action-Recorder",
@@ -2986,6 +3004,57 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.0.1/Advanced-Layouts-1.0.1.zip"],"minAppVersion":"3.2.6"}
       ],
       "downloads": 28
+    },
+    {
+      "fullName": "anthonyreimche/AI-Denoise",
+      "description": "Takes the noise out of high-ISO RAW photos with a model that…",
+      "stars": 0,
+      "createdAt": "2027-01-01T01:09:27Z",
+      "updatedAt": "2027-01-01T01:09:43Z",
+      "topics": [
+        "safelight-detail",
+        "safelight-extension",
+        "safelight-library",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "AI Denoise",
+      "categories": [
+        "detail",
+        "library"
+      ],
+      "type": "panel",
+      "keywords": [
+        "noise",
+        "denoise",
+        "noise reduction",
+        "high iso",
+        "raw",
+        "demosaic",
+        "bayer",
+        "x-trans",
+        "dng",
+        "ai"
+      ],
+      "screenshots": [],
+      "ai": "local",
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/AI-Denoise/releases/download/v1.0.0/AI-Denoise-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/AI-Select",
@@ -4696,7 +4765,8 @@
         "files"
       ],
       "worksWith": [
-        "anthonyreimche/Export"
+        "anthonyreimche/Export",
+        "anthonyreimche/Action-Recorder"
       ],
       "latest": {
         "version": "1.2.0",
@@ -5528,7 +5598,8 @@
         "retouch"
       ],
       "worksWith": [
-        "anthonyreimche/Develop"
+        "anthonyreimche/Develop",
+        "anthonyreimche/Portrait-Tools"
       ],
       "latest": {
         "version": "3.2.0",
@@ -6316,10 +6387,10 @@
       "worksWith": [
         "anthonyreimche/Batch-Consistency",
         "anthonyreimche/Burst-Detection",
+        "anthonyreimche/Calendar",
         "anthonyreimche/Card-Ingest",
         "anthonyreimche/Export",
-        "anthonyreimche/Folders",
-        "anthonyreimche/Info"
+        "anthonyreimche/External-Editor"
       ],
       "latest": {
         "version": "1.2.1",
@@ -6337,7 +6408,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.1.0/Library-1.1.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.0.1/Library-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 677
+      "downloads": 678
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -6379,7 +6450,8 @@
         "find"
       ],
       "worksWith": [
-        "anthonyreimche/Library"
+        "anthonyreimche/Library",
+        "anthonyreimche/Calendar"
       ],
       "latest": {
         "version": "1.4.0",
@@ -6439,7 +6511,8 @@
       "worksWith": [
         "anthonyreimche/Advanced-Library-Sort",
         "anthonyreimche/Collections",
-        "anthonyreimche/Library"
+        "anthonyreimche/Library",
+        "anthonyreimche/Calendar"
       ],
       "latest": {
         "version": "1.0.0",
@@ -6503,7 +6576,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -6597,7 +6670,9 @@
         "filters",
         "reuse"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Video-Clips"
+      ],
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -7196,7 +7271,8 @@
         "reuse"
       ],
       "worksWith": [
-        "anthonyreimche/Develop"
+        "anthonyreimche/Develop",
+        "anthonyreimche/Action-Recorder"
       ],
       "latest": {
         "version": "1.2.1",
@@ -7874,7 +7950,9 @@
       "groups": [
         "retouch"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Portrait-Tools"
+      ],
       "latest": {
         "version": "1.2.0",
         "tag": "v1.2.0",
@@ -8330,7 +8408,9 @@
       "groups": [
         "scripts"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Action-Recorder"
+      ],
       "latest": {
         "version": "1.4.0",
         "tag": "v1.4.0",
