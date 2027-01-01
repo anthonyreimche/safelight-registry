@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T05:41:39.088Z",
+  "generatedAt": "2027-01-01T08:42:59.221Z",
   "topic": "safelight-extension",
   "count": 180,
   "categories": [
@@ -3007,7 +3007,7 @@
     },
     {
       "fullName": "anthonyreimche/AI-Denoise",
-      "description": "Takes the noise out of high-ISO RAW photos with a model that…",
+      "description": "Takes the noise out of high-ISO RAW photos, on your computer",
       "stars": 0,
       "createdAt": "2027-01-01T01:09:27Z",
       "updatedAt": "2027-01-01T01:09:43Z",
@@ -3042,7 +3042,9 @@
       ],
       "screenshots": [],
       "ai": "local",
-      "groups": [],
+      "groups": [
+        "noise"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -3109,7 +3111,7 @@
     },
     {
       "fullName": "anthonyreimche/Astrophotography",
-      "description": "For photos of the night sky. Stack several with their stars…",
+      "description": "Stacks night skies, removes light pollution and shrinks stars",
       "stars": 0,
       "createdAt": "2027-01-01T03:15:51Z",
       "updatedAt": "2027-01-01T03:16:01Z",
@@ -3149,7 +3151,10 @@
         "tracker"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "merge",
+        "overlay"
+      ],
       "worksWith": [
         "anthonyreimche/Flat-Field-and-Dark-Frame",
         "anthonyreimche/RAW-Denoise",
@@ -4525,7 +4530,7 @@
     },
     {
       "fullName": "anthonyreimche/DNG-Decoder",
-      "description": "Opens floating-point and linear DNGs, such as HDR and panorama…",
+      "description": "Opens HDR merges, denoised photos and other linear DNGs",
       "stars": 0,
       "createdAt": "2027-01-01T04:34:20Z",
       "updatedAt": "2027-01-01T04:34:30Z",
@@ -4551,7 +4556,9 @@
         "decoder"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "decoders"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -5722,7 +5729,7 @@
     },
     {
       "fullName": "anthonyreimche/HEIC-Decoder",
-      "description": "Opens HEIC and HEIF photos, such as an iPhone's and Sony's and…",
+      "description": "Opens HEIC and HEIF photos from phones and cameras",
       "stars": 0,
       "createdAt": "2027-01-01T03:57:51Z",
       "updatedAt": "2027-01-01T03:58:00Z",
@@ -5750,7 +5757,9 @@
         "libheif"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "decoders"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -7001,7 +7010,7 @@
     },
     {
       "fullName": "anthonyreimche/Netpbm-Decoder",
-      "description": "Opens PPM, PGM, PBM and PNM images, up to 16 bits.",
+      "description": "Opens PPM, PGM, PBM and PNM pictures",
       "stars": 0,
       "createdAt": "2027-01-01T03:58:01Z",
       "updatedAt": "2027-01-01T03:58:10Z",
@@ -7028,7 +7037,9 @@
         "decoder"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "decoders"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
@@ -8668,7 +8679,7 @@
     },
     {
       "fullName": "anthonyreimche/TIFF-Decoder",
-      "description": "Opens TIFF photos at their full bit depth: scans, exports, CMYK…",
+      "description": "Opens TIFF photos and scans, up to 32 bits a channel",
       "stars": 0,
       "createdAt": "2027-01-01T04:34:11Z",
       "updatedAt": "2027-01-01T04:34:21Z",
@@ -8696,7 +8707,9 @@
         "decoder"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "decoders"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
