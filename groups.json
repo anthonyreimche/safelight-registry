@@ -49,6 +49,10 @@
       "label": "Open RAW and other files",
       "extensions": [
         "anthonyreimche/LibRaw-Decoder",
+        "anthonyreimche/DNG-Decoder",
+        "anthonyreimche/HEIC-Decoder",
+        "anthonyreimche/TIFF-Decoder",
+        "anthonyreimche/Netpbm-Decoder",
         "anthonyreimche/Pixel-Shift-Merge",
         "anthonyreimche/Demosaic"
       ]
