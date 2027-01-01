@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:42:59.221Z",
+  "generatedAt": "2027-01-01T08:45:06.430Z",
   "topic": "safelight-extension",
   "count": 180,
   "categories": [
@@ -308,6 +308,7 @@
         "lens"
       ],
       "worksWith": [
+        "anthonyreimche/Fill-Edges",
         "anthonyreimche/Lens-Profile-Maker"
       ],
       "latest": {
@@ -3321,7 +3322,8 @@
         "match"
       ],
       "worksWith": [
-        "anthonyreimche/Library"
+        "anthonyreimche/Library",
+        "anthonyreimche/Keyframes"
       ],
       "latest": {
         "version": "1.1.0",
@@ -4294,7 +4296,8 @@
         "retouch"
       ],
       "worksWith": [
-        "anthonyreimche/Develop"
+        "anthonyreimche/Develop",
+        "anthonyreimche/Fill-Edges"
       ],
       "latest": {
         "version": "3.4.0",
@@ -5309,7 +5312,8 @@
         "find"
       ],
       "worksWith": [
-        "anthonyreimche/Library"
+        "anthonyreimche/Library",
+        "anthonyreimche/Immich-Web-Folders"
       ],
       "latest": {
         "version": "1.2.0",
@@ -6987,8 +6991,11 @@
       ],
       "worksWith": [
         "anthonyreimche/Develop",
+        "anthonyreimche/AI-Select",
         "anthonyreimche/Fuzzy-Select",
-        "anthonyreimche/Lens-Blur"
+        "anthonyreimche/Lens-Blur",
+        "anthonyreimche/Select-Background",
+        "anthonyreimche/Select-Subject"
       ],
       "latest": {
         "version": "3.6.1",
@@ -8489,7 +8496,9 @@
       "groups": [
         "merge"
       ],
-      "worksWith": [],
+      "worksWith": [
+        "anthonyreimche/Fill-Edges"
+      ],
       "latest": {
         "version": "2.8.1",
         "tag": "v2.8.1",
@@ -8919,7 +8928,8 @@
         "retouch"
       ],
       "worksWith": [
-        "anthonyreimche/Develop"
+        "anthonyreimche/Develop",
+        "anthonyreimche/Fill-Edges"
       ],
       "latest": {
         "version": "3.3.0",
