@@ -1,6 +1,7 @@
 # Checks a pull request that adds registry requests: every change file must
 # apply cleanly, and the request scripts' tests pass. The issue forms must
-# match FORMS in requests.mjs (a test renders and compares them).
+# match FORMS in requests.mjs (a test renders and compares them). Also runs
+# the tests of review-status.mjs, which lists the releases waiting for a review.
 
 name: Check registry requests
 
@@ -13,6 +14,8 @@ on:
       - requests.test.mjs
       - apply-changes.mjs
       - apply-changes.test.mjs
+      - review-status.mjs
+      - review-status.test.mjs
       - deprecated.json
       - .github/ISSUE_TEMPLATE/**
       - .github/workflows/check-requests.yml
@@ -23,6 +26,8 @@ on:
       - requests.test.mjs
       - apply-changes.mjs
       - apply-changes.test.mjs
+      - review-status.mjs
+      - review-status.test.mjs
       - .github/ISSUE_TEMPLATE/**
       - .github/workflows/check-requests.yml
 
@@ -37,5 +42,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --test requests.test.mjs apply-changes.test.mjs
+      - run: node --test requests.test.mjs apply-changes.test.mjs review-status.test.mjs
       - run: node apply-changes.mjs --check
