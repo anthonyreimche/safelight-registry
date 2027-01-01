@@ -71,6 +71,7 @@
       "label": "Merge photos",
       "extensions": [
         "anthonyreimche/Stacking-Tools",
+        "anthonyreimche/Astrophotography",
         "anthonyreimche/Pixel-Shift-Merge",
         "anthonyreimche/Composite"
       ]
@@ -248,6 +249,7 @@
       "label": "Skies, overlays and paint",
       "extensions": [
         "anthonyreimche/Sky-Replacement",
+        "anthonyreimche/Astrophotography",
         "anthonyreimche/Composite",
         "anthonyreimche/Paint-Layers",
         "anthonyreimche/Texture-Brushes"
@@ -271,6 +273,7 @@
         "anthonyreimche/Detail",
         "anthonyreimche/Advanced-Denoise-Tools",
         "anthonyreimche/RAW-Denoise",
+        "anthonyreimche/AI-Denoise",
         "anthonyreimche/Impulse-Noise-Reduction",
         "anthonyreimche/Wavelet-Decompose"
       ]
