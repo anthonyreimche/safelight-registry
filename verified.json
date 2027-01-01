@@ -120,7 +120,7 @@
     { "repo": "anthonyreimche/Film-Look", "version": "1.1.0", "commit": "644575491e642cd24f03a8e03a0051d861ea7bc3" },
     { "repo": "anthonyreimche/Film-Negative", "version": "1.2.0", "commit": "e2739346810afc60a33b5750788c79f1bb8d3939" },
     { "repo": "anthonyreimche/Fuzzy-Select", "version": "1.1.0", "commit": "efece0573d07a5b7eacfc510649574b31532e3ac" },
-    { "repo": "anthonyreimche/GMIC", "version": "2.2.1", "commit": "b9d02f7df82bdfcfaf4088b9b504ac900bf45ac9" },
+    { "repo": "anthonyreimche/GMIC", "version": "2.2.2", "commit": "578c8712c1920fda7c7d44609e1a75d193d3f548" },
     { "repo": "anthonyreimche/Graduated-Density", "version": "1.3.1", "commit": "da3a60b36812a0f2dd57f79db3cca46de8c1a28f" },
     { "repo": "anthonyreimche/Highlight-Inspection", "version": "1.1.0", "commit": "5a5bf9674a88c9ab0910e59a87e8cc12313c636e" },
     { "repo": "anthonyreimche/High-Pass-Sharpen", "version": "1.1.0", "commit": "f174422d9bf9138aa06af2456a2a3c6167e74f8c" },
