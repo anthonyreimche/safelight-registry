@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:16:49.030Z",
+  "generatedAt": "2027-01-01T05:41:39.088Z",
   "topic": "safelight-extension",
-  "count": 176,
+  "count": 180,
   "categories": [
     {
       "slug": "library",
@@ -311,11 +311,11 @@
         "anthonyreimche/Lens-Profile-Maker"
       ],
       "latest": {
-        "version": "1.5.2",
-        "tag": "v1.5.2",
+        "version": "1.6.0",
+        "tag": "v1.6.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.5.2/Lens-Correction-1.5.2.zip"
+          "https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.6.0/Lens-Correction-1.6.0.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -324,7 +324,7 @@
         {"version":"1.3.1","tag":"v1.3.1","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.3.1/Lens-Correction-1.3.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.2.5","tag":"v1.2.5","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.2.5/Lens-Correction-1.2.5.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 422
+      "downloads": 425
     },
     {
       "fullName": "digicrea/osp-rclip-bridge",
@@ -592,11 +592,11 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.4.0",
+        "tag": "v1.4.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.3.0/Advanced-Denoise-Tools-1.3.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.4.0/Advanced-Denoise-Tools-1.4.0.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -606,7 +606,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.2.0/Advanced-Denoise-Tools-1.2.0.zip"],"minAppVersion":"3.2.0"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.1.3/Advanced-Denoise-Tools-1.1.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 358
+      "downloads": 362
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
@@ -972,7 +972,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.2.0/Colour-Correction-1.2.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.1.3/Colour-Correction-1.1.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 303
+      "downloads": 304
     },
     {
       "fullName": "anthonyreimche/Colour-Equaliser",
@@ -1027,7 +1027,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.2.0/Colour-Equaliser-1.2.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.2","tag":"v1.1.2","zips":["https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.1.2/Colour-Equaliser-1.1.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 312
+      "downloads": 313
     },
     {
       "fullName": "anthonyreimche/Colour-Harmonizer",
@@ -1081,7 +1081,7 @@
         {"version":"1.2.1","tag":"v1.2.1","zips":["https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.2.1/Colour-Harmonizer-1.2.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.1.1/Colour-Harmonizer-1.1.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 285
+      "downloads": 286
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
@@ -1189,7 +1189,7 @@
         {"version":"1.0.5","tag":"v1.0.5","zips":["https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.0.5/Continuous-2D-Color-Editor-1.0.5.zip"],"minAppVersion":"3.2.7"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.0.4/Continuous-2D-Color-Editor-1.0.4.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 269
+      "downloads": 270
     },
     {
       "fullName": "anthonyreimche/Contrast-Equalizer",
@@ -1238,7 +1238,7 @@
         {"version":"2.2.3","tag":"v2.2.3","zips":["https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.2.3/Contrast-Equalizer-2.2.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"2.2.2","tag":"v2.2.2","zips":["https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.2.2/Contrast-Equalizer-2.2.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 335
+      "downloads": 336
     },
     {
       "fullName": "anthonyreimche/Custom-Cursors",
@@ -1287,7 +1287,7 @@
       "older": [
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Custom-Cursors/releases/download/v1.0.3/Custom-Cursors-1.0.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 138
+      "downloads": 139
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
@@ -1346,7 +1346,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.0.2/Custom-Input-Styling-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.0.1/Custom-Input-Styling-1.0.1.zip"],"minAppVersion":"2.5.4"}
       ],
-      "downloads": 167
+      "downloads": 168
     },
     {
       "fullName": "anthonyreimche/Darkroom-Amber-Theme",
@@ -1747,7 +1747,7 @@
         {"version":"1.0.5","tag":"v1.0.5","zips":["https://github.com/anthonyreimche/Image-Warp/releases/download/v1.0.5/Image-Warp-1.0.5.zip"],"minAppVersion":"3.2.0"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Image-Warp/releases/download/v1.0.4/Image-Warp-1.0.4.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 301
+      "downloads": 302
     },
     {
       "fullName": "anthonyreimche/Ivory-Theme",
@@ -1836,7 +1836,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Moire-Reduction/releases/download/v1.1.1/Moire-Reduction-1.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Moire-Reduction/releases/download/v1.0.2/Moire-Reduction-1.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 284
+      "downloads": 285
     },
     {
       "fullName": "anthonyreimche/Panel-Toggle",
@@ -1889,7 +1889,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.2.0/Panel-Toggle-1.2.0.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.0.1/Panel-Toggle-1.0.1.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 179
+      "downloads": 180
     },
     {
       "fullName": "anthonyreimche/Red-Eye-Correction",
@@ -1932,7 +1932,7 @@
         {"version":"2.2.4","tag":"v2.2.4","zips":["https://github.com/anthonyreimche/Red-Eye-Correction/releases/download/v2.2.4/Red-Eye-Correction-2.2.4.zip"],"minAppVersion":"3.2.7"},
         {"version":"2.2.3","tag":"v2.2.3","zips":["https://github.com/anthonyreimche/Red-Eye-Correction/releases/download/v2.2.3/Red-Eye-Correction-2.2.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 244
+      "downloads": 245
     },
     {
       "fullName": "anthonyreimche/Scopes",
@@ -1986,7 +1986,7 @@
       "older": [
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Scopes/releases/download/v1.0.3/Scopes-1.0.3.zip"],"minAppVersion":"2.5.4"}
       ],
-      "downloads": 272
+      "downloads": 273
     },
     {
       "fullName": "anthonyreimche/Slate-Theme",
@@ -2833,7 +2833,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.1.0/Accessibility-1.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.0.4/Accessibility-1.0.4.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 601
+      "downloads": 602
     },
     {
       "fullName": "anthonyreimche/Action-Recorder",
@@ -3165,7 +3165,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 0
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -3275,7 +3275,7 @@
         {"version":"3.1.3","tag":"v3.1.3","zips":["https://github.com/anthonyreimche/Basic/releases/download/v3.1.3/Basic-3.1.3.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Basic/releases/download/v3.0.2/Basic-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 626
+      "downloads": 627
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -3882,7 +3882,7 @@
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Color-Grading/releases/download/v3.1.1/Color-Grading-3.1.1.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Color-Grading/releases/download/v3.0.1/Color-Grading-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 609
+      "downloads": 610
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -4306,7 +4306,7 @@
         {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/Crop/releases/download/v3.2.0/Crop-3.2.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Crop/releases/download/v3.1.0/Crop-3.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 672
+      "downloads": 673
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -4413,7 +4413,7 @@
       "older": [
         {"version":"3.0.3","tag":"v3.0.3","zips":["https://github.com/anthonyreimche/Detail/releases/download/v3.0.3/Detail-3.0.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 602
+      "downloads": 603
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -4467,7 +4467,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Develop/releases/download/v1.1.1/Develop-1.1.1.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Develop/releases/download/v1.1.0/Develop-1.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 639
+      "downloads": 640
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -4522,6 +4522,48 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Developer-Tools/releases/download/v1.1.0/Developer-Tools-1.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
       "downloads": 81
+    },
+    {
+      "fullName": "anthonyreimche/DNG-Decoder",
+      "description": "Opens floating-point and linear DNGs, such as HDR and panorama…",
+      "stars": 0,
+      "createdAt": "2027-01-01T04:34:20Z",
+      "updatedAt": "2027-01-01T04:34:30Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "DNG Decoder",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "dng",
+        "linear dng",
+        "raw",
+        "hdr",
+        "decoder"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/DNG-Decoder/releases/download/v1.0.0/DNG-Decoder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 2
     },
     {
       "fullName": "anthonyreimche/Dodge-and-Burn",
@@ -4623,7 +4665,7 @@
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Edit-History/releases/download/v1.1.3/Edit-History-1.1.3.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Edit-History/releases/download/v1.0.1/Edit-History-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 613
+      "downloads": 614
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -4672,7 +4714,7 @@
         {"version":"3.1.2","tag":"v3.1.2","zips":["https://github.com/anthonyreimche/Effects/releases/download/v3.1.2/Effects-3.1.2.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Effects/releases/download/v3.0.2/Effects-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 605
+      "downloads": 606
     },
     {
       "fullName": "anthonyreimche/Enlarger",
@@ -4784,7 +4826,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Export/releases/download/v1.1.0/Export-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Export/releases/download/v1.0.3/Export-1.0.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 611
+      "downloads": 612
     },
     {
       "fullName": "anthonyreimche/Export-Recipes",
@@ -5275,7 +5317,7 @@
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Folders/releases/download/v1.1.3/Folders-1.1.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Folders/releases/download/v1.1.1/Folders-1.1.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 610
+      "downloads": 611
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -5676,7 +5718,51 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.0/Heal-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.0.1/Heal-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 621
+      "downloads": 622
+    },
+    {
+      "fullName": "anthonyreimche/HEIC-Decoder",
+      "description": "Opens HEIC and HEIF photos, such as an iPhone's and Sony's and…",
+      "stars": 0,
+      "createdAt": "2027-01-01T03:57:51Z",
+      "updatedAt": "2027-01-01T03:58:00Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "HEIC Decoder",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "heic",
+        "heif",
+        "hif",
+        "hevc",
+        "iphone",
+        "decoder",
+        "libheif"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/HEIC-Decoder/releases/download/v1.0.0/HEIC-Decoder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 5
     },
     {
       "fullName": "anthonyreimche/High-Pass-Sharpen",
@@ -5826,7 +5912,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Histogram/releases/download/v1.0.3/Histogram-1.0.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Histogram/releases/download/v1.0.2/Histogram-1.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 585
+      "downloads": 586
     },
     {
       "fullName": "anthonyreimche/History",
@@ -5932,7 +6018,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/HSL/releases/download/v3.1.0/HSL-3.1.0.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/HSL/releases/download/v3.0.1/HSL-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 621
+      "downloads": 622
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -6089,7 +6175,7 @@
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Info/releases/download/v1.1.3/Info-1.1.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Info/releases/download/v1.1.1/Info-1.1.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 602
+      "downloads": 603
     },
     {
       "fullName": "anthonyreimche/Input-Colour-Profiles",
@@ -6300,7 +6386,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Keywords/releases/download/v1.0.2/Keywords-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Keywords/releases/download/v1.0.1/Keywords-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 550
+      "downloads": 551
     },
     {
       "fullName": "anthonyreimche/Lens-Blur",
@@ -6468,7 +6554,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.1.0/Library-1.1.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.0.1/Library-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 678
+      "downloads": 679
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -6529,7 +6615,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Library-Filters/releases/download/v1.1.0/Library-Filters-1.1.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Library-Filters/releases/download/v1.0.1/Library-Filters-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 623
+      "downloads": 624
     },
     {
       "fullName": "anthonyreimche/Library-Groups",
@@ -6627,16 +6713,16 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.1.0",
+        "tag": "v1.1.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.0.1/LibRaw-Decoder-1.0.1.zip"
+          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.1.0/LibRaw-Decoder-1.1.0.zip"
         ],
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 6
+      "downloads": 11
     },
     {
       "fullName": "anthonyreimche/Local-Contrast",
@@ -6911,7 +6997,50 @@
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.1.1/Masking-3.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.0.2/Masking-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 692
+      "downloads": 693
+    },
+    {
+      "fullName": "anthonyreimche/Netpbm-Decoder",
+      "description": "Opens PPM, PGM, PBM and PNM images, up to 16 bits.",
+      "stars": 0,
+      "createdAt": "2027-01-01T03:58:01Z",
+      "updatedAt": "2027-01-01T03:58:10Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Netpbm Decoder",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "netpbm",
+        "ppm",
+        "pgm",
+        "pbm",
+        "pnm",
+        "decoder"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Netpbm-Decoder/releases/download/v1.0.0/Netpbm-Decoder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Offline-Copies",
@@ -7349,7 +7478,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Presets/releases/download/v1.0.2/Presets-1.0.2.zip"],"minAppVersion":"3.2.4"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Presets/releases/download/v1.0.1/Presets-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 600
+      "downloads": 601
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -8538,6 +8667,50 @@
       "downloads": 15
     },
     {
+      "fullName": "anthonyreimche/TIFF-Decoder",
+      "description": "Opens TIFF photos at their full bit depth: scans, exports, CMYK…",
+      "stars": 0,
+      "createdAt": "2027-01-01T04:34:11Z",
+      "updatedAt": "2027-01-01T04:34:21Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "TIFF Decoder",
+      "categories": [
+        "library"
+      ],
+      "type": null,
+      "keywords": [
+        "tiff",
+        "tif",
+        "scan",
+        "cmyk",
+        "lab",
+        "16-bit",
+        "decoder"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/TIFF-Decoder/releases/download/v1.0.0/TIFF-Decoder-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 3
+    },
+    {
       "fullName": "anthonyreimche/Tone-Curve",
       "description": "Shapes contrast on a curve, overall or per channel",
       "stars": 0,
@@ -8588,7 +8761,7 @@
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.1.1/Tone-Curve-3.1.1.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.0.1/Tone-Curve-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 618
+      "downloads": 619
     },
     {
       "fullName": "anthonyreimche/Tone-Equalizer",
@@ -8750,7 +8923,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.1.0/Transform-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.0.1/Transform-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 617
+      "downloads": 618
     },
     {
       "fullName": "anthonyreimche/Upscale",
@@ -9073,7 +9246,7 @@
         {"version":"3.2.1","tag":"v3.2.1","zips":["https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.1/White-Balance-3.2.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.0/White-Balance-3.2.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 641
+      "downloads": 642
     },
     {
       "fullName": "anthonyreimche/Zones",
