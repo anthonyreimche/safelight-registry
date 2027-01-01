@@ -1,183 +1,905 @@
 {
   "_comment": "Safelight verified-extension allowlist. Each entry is either a GitHub 'owner/repo' string (verified but NOT pinned to a version) or an object { repo, version, commit } that pins the exact reviewed point (preferred). Listed repos show a Verified badge and install without the unverified-risk prompt — but for pinned entries, once the repo publishes a version newer than 'version', that newer version is treated as unreviewed (amber badge + install prompt) until re-reviewed and bumped here. To get verified, fill in the Get an extension verified issue form (it opens the pull request) or open one yourself; a maintainer reviews the code before merging. See README.",
   "verified": [
-    { "repo": "anthonyreimche/Graphite-Theme", "version": "1.0.1", "commit": "a5662ab4e97d732cda499f018b3005758a73b02b" },
-    { "repo": "anthonyreimche/Solarized-Theme", "version": "1.0.2", "commit": "3be88f375f1f7b5642f2d7b721c0e64b49d5a06d" },
-    { "repo": "anthonyreimche/Ivory-Theme", "version": "1.0.1", "commit": "608b1234310e23d0795582c71e1477d7181e9236" },
-    { "repo": "anthonyreimche/Slate-Theme", "version": "1.0.2", "commit": "eeb2c827d9dad47dddda5a32d76e09c00a3e2cd5" },
-    { "repo": "anthonyreimche/Darkroom-Amber-Theme", "version": "1.0.2", "commit": "0311d8155fa559794ef78a13ee2f236742b18092" },
-    { "repo": "anthonyreimche/Advanced-Denoise-Tools", "version": "1.4.0", "commit": "ec4ca5db30b17269a936af1e5bc679fd13cb6b5b" },
-    { "repo": "anthonyreimche/Advanced-Library-Sort", "version": "1.4.1", "commit": "079ca91ab0046716a12f8ce3127099106e3d8832" },
-    { "repo": "anthonyreimche/Image-Comparison-Tools", "version": "1.3.0", "commit": "941ecf70206b563c9a85aa8c08b2b5fa44952336" },
-    { "repo": "anthonyreimche/Advanced-Rendering", "version": "1.3.0", "commit": "df8563199caca31eb5347e0144eb45b04d8e5558" },
-    { "repo": "anthonyreimche/Image-Warp", "version": "1.3.0", "commit": "43b984798f2aba40345df5d2c389f176204f88ac" },
-    { "repo": "anthonyreimche/Red-Eye-Correction", "version": "2.3.1", "commit": "ed98be0006d56a58575df2e2cce15bb5fa095f78" },
-    { "repo": "anthonyreimche/Batch-Tools", "version": "1.5.0", "commit": "b99a096f4f1d85c6502ca34395a0f91815e5106b" },
-    { "repo": "anthonyreimche/3rd-Party-Preset-Tools", "version": "1.3.2", "commit": "3425378582ffdb833a9a9933c23f7099a36d2dcc" },
-    { "repo": "anthonyreimche/Weighted-Colour", "version": "1.1.0", "commit": "2e8261ce054eaf964f0dc16f050cae797851eed1" },
-    { "repo": "anthonyreimche/XMP-Tools", "version": "1.3.0", "commit": "968f4395906c690053de1a21c0ab9247f6efbafa" },
-    { "repo": "anthonyreimche/Continuous-2D-Color-Editor", "version": "1.2.0", "commit": "81fc13d1e760573a1722b4920c71f07bce64615b" },
-    { "repo": "anthonyreimche/Duplicate-Photo-Detector", "version": "1.1.1", "commit": "e3353a376aa62c958d506882814f05221bd205d9" },
-    { "repo": "anthonyreimche/Contrast-Equalizer", "version": "2.4.0", "commit": "a13a274395df3dc89855a795aabc677013481da3" },
-    { "repo": "anthonyreimche/Lens-Correction", "version": "1.6.0", "commit": "5e49891ecf51c4390d4956968c42028a3492dfc9" },
-    { "repo": "anthonyreimche/Custom-Cursors", "version": "1.1.0", "commit": "55df9662e491b6ea4e609fe4d4ead29ace634813" },
-    { "repo": "anthonyreimche/Panel-Toggle", "version": "1.3.0", "commit": "6519d8cc1fb72ace633a3bb9151001b5b0161cf5" },
-    { "repo": "anthonyreimche/Advanced-Exif-Tools", "version": "1.5.0", "commit": "9f7393ef9a69fcc9d229ee6c700741101d7a46a7" },
-    { "repo": "anthonyreimche/Collections", "version": "1.2.0", "commit": "a498caf71ac2995941c8b8a34cca8b492a8c2fd1" },
-    { "repo": "anthonyreimche/Colour-Correction", "version": "1.3.0", "commit": "c820bb5404c6d6e69d33906d2ed002f0611a4a37" },
-    { "repo": "anthonyreimche/Colour-Equaliser", "version": "1.3.0", "commit": "a507b58eec2635aa59e0e5eaaf0dd19e8440042c" },
-    { "repo": "anthonyreimche/Colour-Harmonizer", "version": "1.3.0", "commit": "b22718abb2e0f8ef43910db0e49e389333cb3aef" },
-    { "repo": "anthonyreimche/Custom-Input-Styling", "version": "1.3.0", "commit": "b666a3dda034eda43775c7584f0283e19cfc2a19" },
-    { "repo": "anthonyreimche/Filmstrip", "version": "1.4.1", "commit": "5b42e1442d62acb1f0434d4493a4060088c0b418" },
-    { "repo": "anthonyreimche/Hierarchical-Keywording", "version": "1.1.1", "commit": "2422e6d1fcd9e035c0fc29289c33e841d26eaa1b" },
-    { "repo": "anthonyreimche/JPG-Tone-Match", "version": "1.4.0", "commit": "3080fa92d9f628e4413b00eb7954ea13670f0deb" },
-    { "repo": "anthonyreimche/Moire-Reduction", "version": "1.2.0", "commit": "eed2813052156a11b27df06f397fdafc58f1acc4" },
-    { "repo": "anthonyreimche/Scopes", "version": "1.1.0", "commit": "2bf92f447277896192d4f261ca93c5ca005031ac" },
-    { "repo": "anthonyreimche/Speed-Edit", "version": "1.2.0", "commit": "723eeff06162a5e2a39eabc8950ff6d347e8e2e9" },
-    { "repo": "anthonyreimche/Spektrafilm-Support", "version": "2.6.0", "commit": "8d68605d94b1d23b53b9aa240f8379452e733e86" },
-    { "repo": "anthonyreimche/Virtual-Copies", "version": "1.2.0", "commit": "196b29ffb9e7b704dbf700944fbe6361df52dce8" },
-    { "repo": "anthonyreimche/Web-Tools", "version": "0.3.0", "commit": "d6a11bdc139a1a89df7271d12953c39682751daf" },
-    { "repo": "OPGERUIMD97/safelight-claude-theme", "version": "1.2.4", "commit": "63510849ed78e6f618f54164368a07cc510ac73d" },
-    { "repo": "OPGERUIMD97/safelight-watermark", "version": "1.3.4", "commit": "1cf7fa247f5bce9fc78fdcf9e4d735a4e6f3b3a3" },
-    { "repo": "OPGERUIMD97/safelight-exif-plus", "version": "1.0.1", "commit": "2e02600a400cf7509ee64fb81d42b2014e0a607a" },
-    { "repo": "OPGERUIMD97/safelight-image-info", "version": "1.1.4", "commit": "3002525f733d874b7ae6f2d84d31a51c8eb04a98" },
-    { "repo": "OPGERUIMD97/safelight-print-mat", "version": "1.3.0", "commit": "5f5da24116bc2fdae2f3448e1642a5aaa5918131" },
-    { "repo": "OPGERUIMD97/safelight-mat-frame", "version": "3.0.5", "commit": "9233255a220894a68b20a3581a1e7d4b99b43075" },
-    { "repo": "OPGERUIMD97/safelight-border", "version": "2.8.6", "commit": "c1a4b7513dd4419bbe03ebc3f33f440c020fb988" },
-    { "repo": "oatbiscuit/safelight-theme-catppuccin-mocha", "version": "1.0.0", "commit": "4fa4e734fba98bbccc20703f5940dfa4665549a0" },
-    { "repo": "oatbiscuit/safelight-theme-catppuccin-macchiato", "version": "1.0.0", "commit": "91210061013b1c9be3ccb70660d977ff3e53699a" },
-    { "repo": "oatbiscuit/safelight-theme-catppuccin-frappe", "version": "1.0.0", "commit": "5253a626053daf12475f720c0c6baaa518bcbaaa" },
-    { "repo": "oatbiscuit/safelight-theme-catppuccin-latte", "version": "1.0.0", "commit": "6e027875c93eb15df2fb18aa8a8c5cccaf0f7096" },
-    { "repo": "oatbiscuit/safelight-theme-adwaita", "version": "1.0.0", "commit": "0e1f9c0ba917a9cc470100291879ed65e4dda91e" },
-    { "repo": "anthonyreimche/Library", "version": "1.2.1", "commit": "39112db9ef162eb9020a23ec12986fab158012ab" },
-    { "repo": "anthonyreimche/Develop", "version": "1.2.0", "commit": "58a24f5c89ee31e6db5691b61c12944d4eba7016" },
-    { "repo": "anthonyreimche/Edit-History", "version": "1.2.1", "commit": "9ec7a7e428cff93ec3b1140c9c33575fee131363" },
-    { "repo": "anthonyreimche/Histogram", "version": "1.1.0", "commit": "5988ade2ef2e3ec59dc6eb8707223d595dcd063a" },
-    { "repo": "anthonyreimche/Transform", "version": "3.3.0", "commit": "fb51148eb0a9bc3b7c29b7a2435d9e152a49a518" },
-    { "repo": "anthonyreimche/Crop", "version": "3.4.0", "commit": "8c17adacf7f361ece98ef8f3fff60d7564e6c3d1" },
-    { "repo": "anthonyreimche/Heal", "version": "3.2.0", "commit": "b8b0251cb4c2e66f92916840d119b7b7d6a0ed58" },
-    { "repo": "anthonyreimche/Masking", "version": "3.6.1", "commit": "c31d1ad5f6bec4a9692a93f087237c20658922e4" },
-    { "repo": "anthonyreimche/White-Balance", "version": "3.3.0", "commit": "f31059708fb1179186516d51d49f70c62fc15008" },
-    { "repo": "anthonyreimche/Basic", "version": "3.2.0", "commit": "f98176b293f9abd5a5f223ea7e6af2f0a774d289" },
-    { "repo": "anthonyreimche/Tone-Curve", "version": "3.3.0", "commit": "a32ca1e32f22cb967c790baaf5607d4717550070" },
-    { "repo": "anthonyreimche/Color-Grading", "version": "3.3.0", "commit": "60c2121e5d324d37a10a3336ee44aab7eb9c6edd" },
-    { "repo": "anthonyreimche/Detail", "version": "3.1.0", "commit": "13cac198c375a4ce86e6d3ba70e3b40f51577688" },
-    { "repo": "anthonyreimche/Effects", "version": "3.2.0", "commit": "f3fb2385c1d8778208f46b0cd185217d045b7d34" },
-    { "repo": "anthonyreimche/HSL", "version": "3.3.0", "commit": "d425da7b81369b16c7fdb96fb5a4ff202c2cb1b3" },
-    { "repo": "anthonyreimche/Presets", "version": "1.2.1", "commit": "e9d2e585103fd394f0bb7bc528e1c2db75d0253e" },
-    { "repo": "anthonyreimche/Folders", "version": "1.2.0", "commit": "11e57865f85182c37acc33d961a3d5843a055b0d" },
-    { "repo": "anthonyreimche/Library-Filters", "version": "1.4.0", "commit": "f31f0e2fcbd3f29ae3a020a0fd75ac79b1f2b500" },
-    { "repo": "anthonyreimche/Keywords", "version": "1.1.0", "commit": "3200c13c4c19937f88caeb2119bcc47179326e86" },
-    { "repo": "anthonyreimche/Info", "version": "1.2.1", "commit": "fcf082ffe57b85d0d81f058c6a0340e114054a88" },
-    { "repo": "anthonyreimche/Export", "version": "1.3.1", "commit": "03d75bda7f366e349b1f8e1dc4615118b2596088" },
-    { "repo": "anthonyreimche/Accessibility", "version": "1.3.0", "commit": "2eb50ffbe835a1e1d27e1611e75f5a8179e37d68" },
-    { "repo": "OPGERUIMD97/safelight-print", "version": "1.2.0", "commit": "7e0da83b3b6790ef4936915e096c9a1b16cb71dd" },
-    { "repo": "anthonyreimche/BW-Tools", "version": "1.4.0", "commit": "c05411ea225363f49e3c4d120659e0b300f3bfe3" },
-    { "repo": "anthonyreimche/Channel-Mixer", "version": "1.1.0", "commit": "1279b710945dd36c98fc16f9fae2004deef9b971" },
-    { "repo": "anthonyreimche/Colorise", "version": "1.2.0", "commit": "4f68d0c9c99970bc3e9b0654b1e56c9319bfa6dc" },
-    { "repo": "anthonyreimche/Colour-Zones", "version": "1.1.0", "commit": "5a4c3260cb78d307f2111e085ea39cd6d689d243" },
-    { "repo": "anthonyreimche/Contrast-and-Texture", "version": "1.1.0", "commit": "018b683d38ccd89e18d0ffa28dfe4295c1598463" },
-    { "repo": "anthonyreimche/Developer-Tools", "version": "1.4.0", "commit": "4af59a22c5f1b653525c9b9d560865a84245d35d" },
-    { "repo": "anthonyreimche/Export-Recipes", "version": "1.2.0", "commit": "3275c40397a67f682aee838d06b20195d946a585" },
-    { "repo": "anthonyreimche/Exposure-Histogram", "version": "1.1.1", "commit": "4528e7f2486be0cce5476691693431b854ef40fe" },
-    { "repo": "anthonyreimche/Flat-Field-and-Dark-Frame", "version": "1.2.0", "commit": "bf31b14c882e26da6103a03a8724c41d2d73a223" },
-    { "repo": "anthonyreimche/Focus-Mask", "version": "1.1.0", "commit": "9f2fb879f1fa7eb07f98a4ac7f4692f835756d29" },
-    { "repo": "anthonyreimche/Glass-Theme", "version": "1.9.1", "commit": "b01d65f216b483b8212e013558159eed55302197" },
-    { "repo": "anthonyreimche/Glow", "version": "1.1.0", "commit": "eba1def9d7d410ee1f5bb05bc9bcc4cd76fdcba0" },
-    { "repo": "anthonyreimche/GPS-Track", "version": "1.1.0", "commit": "3818cb2d20a118582b4235664ed580b3c381752d" },
-    { "repo": "anthonyreimche/HDR-Editing", "version": "1.2.1", "commit": "1c0558dbc40e103d82e6f65a50aab5c0b3806d71" },
-    { "repo": "anthonyreimche/History", "version": "1.4.0", "commit": "30168a58f6ac29e57b0bc5c7ac39782527e0f917" },
-    { "repo": "anthonyreimche/Impulse-Noise-Reduction", "version": "1.2.0", "commit": "bd9213ffe2ce2a47f47b328a13968eda5c7309e8" },
-    { "repo": "anthonyreimche/Input-Colour-Profiles", "version": "1.1.0", "commit": "346a4d256e1dda09b81bdc205fb701027162b52b" },
-    { "repo": "anthonyreimche/LUT-Tools", "version": "1.1.1", "commit": "b60d8123764c69698a25db8f19236c37155bf33c" },
-    { "repo": "anthonyreimche/Map", "version": "2.2.0", "commit": "60ad725112527765cf84ed5f69db80d359f34179" },
-    { "repo": "anthonyreimche/Paint-Layers", "version": "1.4.0", "commit": "fcfecdc5c3cc5c1e3106411b81610648add51ff0" },
-    { "repo": "anthonyreimche/Parametric-Tone-Mappers", "version": "1.2.0", "commit": "98758b97e8a3c064e41d9b9805a5f0a1dc49a9b4" },
-    { "repo": "anthonyreimche/Pyramid-Local-Contrast", "version": "1.2.0", "commit": "173a3537b5d3df8be9b8862834f4befdf80702d3" },
-    { "repo": "anthonyreimche/RAW-Denoise", "version": "1.3.0", "commit": "03cff56efa66ecaae572697ae55e0f3b815aaae1" },
-    { "repo": "anthonyreimche/Relight", "version": "1.3.1", "commit": "65fc103d86f61d8cde5e1199ce88c3cbd3a5e2bc" },
-    { "repo": "anthonyreimche/Saturation-and-Density", "version": "1.2.0", "commit": "1416b7f976d5e8fcd0e50d35809c56f704af8b19" },
-    { "repo": "anthonyreimche/Saturation-Curve", "version": "1.2.0", "commit": "106b40a1a88044fd2526f1e4bb6eb9062dab0ec5" },
-    { "repo": "anthonyreimche/Sharpen-Edges", "version": "1.1.0", "commit": "99db11f2febd36108ca90fb9415ccb6ab9d8ec29" },
-    { "repo": "anthonyreimche/Sharpen-Microcontrast", "version": "1.1.0", "commit": "2bece42f23d929d2889d4308328f352f4bee45e7" },
-    { "repo": "anthonyreimche/Skin-Tone-Brush", "version": "1.2.0", "commit": "e59133f9acc512209fbbc1298e4770c4d2cb9d50" },
-    { "repo": "anthonyreimche/Tone-Equalizer", "version": "1.3.0", "commit": "990837a94d331d66bbf051ea8cec3ac26edd4ee1" },
-    { "repo": "anthonyreimche/Tone-Levels", "version": "1.3.0", "commit": "57810100cd9776178bff0b1ed3bdfe2895888f48" },
-    { "repo": "anthonyreimche/USM-and-RL-Sharpening", "version": "1.3.1", "commit": "e74a0c92bc45c63674ed7a004e275c87532c3d05" },
-    { "repo": "anthonyreimche/3D-Colorimetric-Film", "version": "1.1.0", "commit": "ace0073d54313dc23b5980ed7858637730766b6e" },
-    { "repo": "anthonyreimche/Advanced-Layouts", "version": "1.2.0", "commit": "84c8246578c2edd02c28bfbd89bbb7d398fcc152" },
-    { "repo": "anthonyreimche/Base-Curve", "version": "1.2.0", "commit": "08e1425f6ed07461ce818becf193384cd8a828b2" },
-    { "repo": "anthonyreimche/Batch-Consistency", "version": "1.1.0", "commit": "711116fd7c8b6355b38848d62e97ed9726eb1dbd" },
-    { "repo": "anthonyreimche/Blur-Reduction", "version": "1.2.0", "commit": "bdb364eda4ad997af2fba65b93061ddb1a62db58" },
-    { "repo": "anthonyreimche/Burst-Detection", "version": "1.1.1", "commit": "111a2da477c61bf9ef276a8e951626e2a4542fad" },
-    { "repo": "anthonyreimche/Capture-Sharpening", "version": "1.3.1", "commit": "bf099449c2c49aa9009e39fc830461e72ec223f2" },
-    { "repo": "anthonyreimche/Card-Ingest", "version": "1.3.0", "commit": "5adee2668fc9626495be91b0b88ed027e61db92e" },
-    { "repo": "anthonyreimche/Colour-Look-Up-Table", "version": "2.2.1", "commit": "dac49e50b2c09d081ae9e929694fdf7bf293e59c" },
-    { "repo": "anthonyreimche/Colour-Mapping", "version": "1.3.0", "commit": "fa37f28631203ded9a34f51a5ac3d6e2aa2963d8" },
-    { "repo": "anthonyreimche/Colour-Pull", "version": "1.0.0", "commit": "8eab4c596389e87daff64a6161eb1623af9f4b1b" },
-    { "repo": "anthonyreimche/Control-Points", "version": "1.1.0", "commit": "199674dbae14dbb52c774f86e57ca69895ef8cc6" },
-    { "repo": "anthonyreimche/Demosaic", "version": "1.1.0", "commit": "960ab36a3690f8af73bda467f880bc8f2a4eec14" },
-    { "repo": "anthonyreimche/Film-Look", "version": "1.1.0", "commit": "644575491e642cd24f03a8e03a0051d861ea7bc3" },
-    { "repo": "anthonyreimche/Film-Negative", "version": "1.2.0", "commit": "e2739346810afc60a33b5750788c79f1bb8d3939" },
-    { "repo": "anthonyreimche/Fuzzy-Select", "version": "1.1.0", "commit": "efece0573d07a5b7eacfc510649574b31532e3ac" },
-    { "repo": "anthonyreimche/GMIC", "version": "2.3.0", "commit": "99b6bd6549270db6ae1e13a81719748e506464f2" },
-    { "repo": "anthonyreimche/Graduated-Density", "version": "1.3.1", "commit": "da3a60b36812a0f2dd57f79db3cca46de8c1a28f" },
-    { "repo": "anthonyreimche/Highlight-Inspection", "version": "1.1.0", "commit": "5a5bf9674a88c9ab0910e59a87e8cc12313c636e" },
-    { "repo": "anthonyreimche/High-Pass-Sharpen", "version": "1.1.0", "commit": "f174422d9bf9138aa06af2456a2a3c6167e74f8c" },
-    { "repo": "anthonyreimche/Lens-Blur", "version": "1.4.1", "commit": "149a65dc9a959cf3e44feac815cbec1d70493a16" },
-    { "repo": "anthonyreimche/Local-Contrast", "version": "1.2.1", "commit": "fe975d62a5ce2500ff0cc92ee2dff3ee484d619c" },
-    { "repo": "anthonyreimche/Magnifier-Loupe", "version": "1.2.0", "commit": "a4d750ba56715bdcc9e2c566ab46de0743eab447" },
-    { "repo": "anthonyreimche/Pixel-Shift-Merge", "version": "1.1.0", "commit": "93a867894993daf8359895c5e66d02878a4cbd46" },
-    { "repo": "anthonyreimche/Reference-View", "version": "1.1.0", "commit": "9bcb08ad5b27c071e7ff00d346a1b6cc53c1db0f" },
-    { "repo": "anthonyreimche/Snapshots", "version": "1.1.0", "commit": "5b44bf93c04e23826ac33f3314b2c59433b7de58" },
-    { "repo": "anthonyreimche/Social-Export", "version": "1.0.1", "commit": "10c5f9a717ee96901a0cce49c354344cd61d5183" },
-    { "repo": "anthonyreimche/Soft-Proofing", "version": "1.1.0", "commit": "6593854ae40c03aee8d4a122ec5324583bc19e2a" },
-    { "repo": "anthonyreimche/Stacking-Tools", "version": "2.8.1", "commit": "f3dfcbd463305149d42ee8e407491bf878b2b980" },
-    { "repo": "anthonyreimche/Studio-Collab", "version": "1.2.1", "commit": "4770688c448365b0f118c00543517f65901d182f" },
-    { "repo": "anthonyreimche/Terminal", "version": "1.4.0", "commit": "721547d46fd1b338dbc0cae260541e2794824f32" },
-    { "repo": "anthonyreimche/Wavelet-Decompose", "version": "1.2.0", "commit": "0d9a237ee42b491ac58adccaaf422b41e0afce81" },
-    { "repo": "anthonyreimche/Zones", "version": "1.4.1", "commit": "810cb6f659ff15121d6b080b0770138804d751b9" },
-    { "repo": "OPGERUIMD97/safelight-classic-grey", "version": "1.0.3", "commit": "35cd350f955f01aea32e398299bc4c8c98a364c3" },
-    { "repo": "OPGERUIMD97/safelight-graphite-separated", "version": "1.0.5", "commit": "6c7e6bf3779d6c643b21d0419dc35220c774ff5c" },
-    { "repo": "OPGERUIMD97/safelight-inspect", "version": "1.0.1", "commit": "066c89dfc3539c46cf72fa6e1d7c45bedad9a544" },
-    { "repo": "OPGERUIMD97/safelight-lights-out", "version": "1.0.2", "commit": "71fe209d5a42ae37ae6dddc0b7de8b1bd4528311" },
-    { "repo": "OPGERUIMD97/safelight-orange-dashboard", "version": "1.0.3", "commit": "931d801e930b3e6e261e7af07a3eba2e75b68a1f" },
-    { "repo": "anthonyreimche/Library-Groups", "version": "1.0.0", "commit": "e800c77d4b29949251aba6fbe71ce8ad0cdb3f77" },
-    { "repo": "anthonyreimche/Action-Recorder", "version": "1.0.1", "commit": "31979a88ef36d17bc901e8becedfa2ce0a55d492" },
-    { "repo": "anthonyreimche/External-Editor", "version": "1.0.2", "commit": "60f8ab852fdd2e9026e93e38d9a78cded19b4833" },
-    { "repo": "anthonyreimche/Offline-Copies", "version": "1.1.1", "commit": "624f4ab921ba83a20a7e3b8a14681185414c43e0" },
-    { "repo": "anthonyreimche/Catalogue-Import", "version": "1.1.1", "commit": "ae0d509de2ca7a8142f903d48e7716dd3d30f4e9" },
-    { "repo": "anthonyreimche/Lens-Profile-Maker", "version": "1.0.0", "commit": "d2b86a882100ea8dcb2b3e7ed96e6687f965fa1f" },
-    { "repo": "anthonyreimche/Calendar", "version": "1.0.0", "commit": "608c6848755f90e32ec62aa6512b41cd6fa1f53d" },
-    { "repo": "anthonyreimche/Slideshow", "version": "1.0.0", "commit": "c75468b0e79ace79a3a949c312be0159ab1cb406" },
-    { "repo": "anthonyreimche/Portrait-Tools", "version": "1.0.0", "commit": "560d6c6c101ea42636fad916f4c7a4d6613fe15c" },
-    { "repo": "anthonyreimche/Upscale", "version": "1.0.0", "commit": "7ed7caf17dac3e82a3e10fc31128832532371446" },
-    { "repo": "anthonyreimche/Video-Clips", "version": "1.0.0", "commit": "e35b4482c4ee3e23a8619770ad1308a98a406a88" },
-    { "repo": "anthonyreimche/LibRaw-Decoder", "version": "1.1.1", "commit": "a171eab3d10cc87c6b7f63e30e7dbeec177655f0" },
-    { "repo": "anthonyreimche/Advanced-Exposure", "version": "1.1.0", "commit": "36bfb37f5f1d64cc850519ba66b0dbe3083d47a3" },
-    { "repo": "anthonyreimche/AI-Select", "version": "1.1.4", "commit": "938b942b3ac08d1ef740e275515a617f60b4517f" },
-    { "repo": "anthonyreimche/Blurs", "version": "1.1.1", "commit": "368cb842381d00f6ed2ec13f0b247ca445f8ce10" },
-    { "repo": "anthonyreimche/Clipping-Warning", "version": "1.1.0", "commit": "2946ed19145b401e329a1c70b1427b21391cc6bc" },
-    { "repo": "anthonyreimche/Composite", "version": "1.2.2", "commit": "70c62f7566519fbd1a2eac84ff264f1bc81ce59d" },
-    { "repo": "anthonyreimche/Dodge-and-Burn", "version": "1.1.0", "commit": "d7ea1432935c5504e3b5c51b20653755ad3322c4" },
-    { "repo": "anthonyreimche/Enlarger", "version": "1.1.0", "commit": "9286cb109fca3ccf6d95ceb122a958330d4461d8" },
-    { "repo": "anthonyreimche/Fill-Edges", "version": "1.0.1", "commit": "ef6dca397800fad477f08c5d7634a1995d505140" },
-    { "repo": "anthonyreimche/Git-History", "version": "1.1.0", "commit": "a8f7e27fa6b7bbfab43cfb4c6e69079ae7e93420" },
-    { "repo": "anthonyreimche/Immich-Web-Folders", "version": "1.2.0", "commit": "9d18521dd60ec1b6c0ee86eef17fe61328136ab3" },
-    { "repo": "anthonyreimche/Keyframes", "version": "1.1.0", "commit": "c370028fe8749204fde6fa92760ac43cfd055f19" },
-    { "repo": "anthonyreimche/Panel-Switches", "version": "1.4.0", "commit": "38d11c8a4a0575fa803ff50700109d83c42eb97f" },
-    { "repo": "anthonyreimche/Retinex", "version": "1.2.0", "commit": "0920a160e6e951c8d524fffdee1fb3c2c5c17674" },
-    { "repo": "anthonyreimche/Select-Background", "version": "1.1.1", "commit": "f16357fb7344e8c53abdce64cb3a508b4a809612" },
-    { "repo": "anthonyreimche/Select-Subject", "version": "1.1.1", "commit": "82b2ed2ee0406e30f3f22477a049a45b91bfce31" },
-    { "repo": "anthonyreimche/Sessions", "version": "1.1.0", "commit": "af50d4f0bd2e3772ca9cf2850475bb8962c8a01d" },
-    { "repo": "anthonyreimche/Sky-Replacement", "version": "1.1.4", "commit": "195c9c695953a8124e523a759c47bbf4c64bb2f3" },
-    { "repo": "anthonyreimche/Texture-Brushes", "version": "1.1.0", "commit": "63d66209d40b20f281a52b211a78e0e4804f24d1" },
-    { "repo": "anthonyreimche/AI-Denoise", "version": "1.0.0", "commit": "8861d76b9d9252ee4596362fac9f4582dd8189bb" },
-    { "repo": "anthonyreimche/People", "version": "1.3.0", "commit": "1c59e3b27298fc0091e9c076fdd6dfebc392ace2" },
-    { "repo": "anthonyreimche/Astrophotography", "version": "1.0.0", "commit": "f5e6bd3f8635407de8ef2489fb1abbfc5eb58846" },
-    { "repo": "anthonyreimche/HEIC-Decoder", "version": "1.0.0", "commit": "32f217ee4a12ff1d87065358e382799d6a16b1a1" },
-    { "repo": "anthonyreimche/TIFF-Decoder", "version": "1.0.0", "commit": "92003671afca20be4434f66d2c4cd286de361799" },
-    { "repo": "anthonyreimche/DNG-Decoder", "version": "1.0.0", "commit": "2e1b31ae10b889e3bf988f0279902a60cd2ad6aa" },
-    { "repo": "anthonyreimche/Netpbm-Decoder", "version": "1.0.0", "commit": "c4f97bc6a91a9be4e017b0d52af27415993af279" }
+    {
+      "repo": "anthonyreimche/Graphite-Theme",
+      "version": "1.0.1",
+      "commit": "a5662ab4e97d732cda499f018b3005758a73b02b"
+    },
+    {
+      "repo": "anthonyreimche/Solarized-Theme",
+      "version": "1.0.2",
+      "commit": "3be88f375f1f7b5642f2d7b721c0e64b49d5a06d"
+    },
+    {
+      "repo": "anthonyreimche/Ivory-Theme",
+      "version": "1.0.1",
+      "commit": "608b1234310e23d0795582c71e1477d7181e9236"
+    },
+    {
+      "repo": "anthonyreimche/Slate-Theme",
+      "version": "1.0.2",
+      "commit": "eeb2c827d9dad47dddda5a32d76e09c00a3e2cd5"
+    },
+    {
+      "repo": "anthonyreimche/Darkroom-Amber-Theme",
+      "version": "1.0.2",
+      "commit": "0311d8155fa559794ef78a13ee2f236742b18092"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Denoise-Tools",
+      "version": "1.4.0",
+      "commit": "ec4ca5db30b17269a936af1e5bc679fd13cb6b5b"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Library-Sort",
+      "version": "1.4.1",
+      "commit": "079ca91ab0046716a12f8ce3127099106e3d8832"
+    },
+    {
+      "repo": "anthonyreimche/Image-Comparison-Tools",
+      "version": "1.3.0",
+      "commit": "941ecf70206b563c9a85aa8c08b2b5fa44952336"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Rendering",
+      "version": "1.3.0",
+      "commit": "df8563199caca31eb5347e0144eb45b04d8e5558"
+    },
+    {
+      "repo": "anthonyreimche/Image-Warp",
+      "version": "1.3.0",
+      "commit": "43b984798f2aba40345df5d2c389f176204f88ac"
+    },
+    {
+      "repo": "anthonyreimche/Red-Eye-Correction",
+      "version": "2.3.1",
+      "commit": "ed98be0006d56a58575df2e2cce15bb5fa095f78"
+    },
+    {
+      "repo": "anthonyreimche/Batch-Tools",
+      "version": "1.5.0",
+      "commit": "b99a096f4f1d85c6502ca34395a0f91815e5106b"
+    },
+    {
+      "repo": "anthonyreimche/3rd-Party-Preset-Tools",
+      "version": "1.3.2",
+      "commit": "3425378582ffdb833a9a9933c23f7099a36d2dcc"
+    },
+    {
+      "repo": "anthonyreimche/Weighted-Colour",
+      "version": "1.1.0",
+      "commit": "2e8261ce054eaf964f0dc16f050cae797851eed1"
+    },
+    {
+      "repo": "anthonyreimche/XMP-Tools",
+      "version": "1.3.0",
+      "commit": "968f4395906c690053de1a21c0ab9247f6efbafa"
+    },
+    {
+      "repo": "anthonyreimche/Continuous-2D-Color-Editor",
+      "version": "1.2.0",
+      "commit": "81fc13d1e760573a1722b4920c71f07bce64615b"
+    },
+    {
+      "repo": "anthonyreimche/Duplicate-Photo-Detector",
+      "version": "1.1.1",
+      "commit": "e3353a376aa62c958d506882814f05221bd205d9"
+    },
+    {
+      "repo": "anthonyreimche/Contrast-Equalizer",
+      "version": "2.4.0",
+      "commit": "a13a274395df3dc89855a795aabc677013481da3"
+    },
+    {
+      "repo": "anthonyreimche/Lens-Correction",
+      "version": "1.6.0",
+      "commit": "5e49891ecf51c4390d4956968c42028a3492dfc9"
+    },
+    {
+      "repo": "anthonyreimche/Custom-Cursors",
+      "version": "1.1.0",
+      "commit": "55df9662e491b6ea4e609fe4d4ead29ace634813"
+    },
+    {
+      "repo": "anthonyreimche/Panel-Toggle",
+      "version": "1.3.0",
+      "commit": "6519d8cc1fb72ace633a3bb9151001b5b0161cf5"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Exif-Tools",
+      "version": "1.5.0",
+      "commit": "9f7393ef9a69fcc9d229ee6c700741101d7a46a7"
+    },
+    {
+      "repo": "anthonyreimche/Collections",
+      "version": "1.2.0",
+      "commit": "a498caf71ac2995941c8b8a34cca8b492a8c2fd1"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Correction",
+      "version": "1.3.0",
+      "commit": "c820bb5404c6d6e69d33906d2ed002f0611a4a37"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Equaliser",
+      "version": "1.3.0",
+      "commit": "a507b58eec2635aa59e0e5eaaf0dd19e8440042c"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Harmonizer",
+      "version": "1.3.0",
+      "commit": "b22718abb2e0f8ef43910db0e49e389333cb3aef"
+    },
+    {
+      "repo": "anthonyreimche/Custom-Input-Styling",
+      "version": "1.3.0",
+      "commit": "b666a3dda034eda43775c7584f0283e19cfc2a19"
+    },
+    {
+      "repo": "anthonyreimche/Filmstrip",
+      "version": "1.4.1",
+      "commit": "5b42e1442d62acb1f0434d4493a4060088c0b418"
+    },
+    {
+      "repo": "anthonyreimche/Hierarchical-Keywording",
+      "version": "1.1.1",
+      "commit": "2422e6d1fcd9e035c0fc29289c33e841d26eaa1b"
+    },
+    {
+      "repo": "anthonyreimche/JPG-Tone-Match",
+      "version": "1.4.0",
+      "commit": "3080fa92d9f628e4413b00eb7954ea13670f0deb"
+    },
+    {
+      "repo": "anthonyreimche/Moire-Reduction",
+      "version": "1.2.0",
+      "commit": "eed2813052156a11b27df06f397fdafc58f1acc4"
+    },
+    {
+      "repo": "anthonyreimche/Scopes",
+      "version": "1.1.0",
+      "commit": "2bf92f447277896192d4f261ca93c5ca005031ac"
+    },
+    {
+      "repo": "anthonyreimche/Speed-Edit",
+      "version": "1.2.0",
+      "commit": "723eeff06162a5e2a39eabc8950ff6d347e8e2e9"
+    },
+    {
+      "repo": "anthonyreimche/Spektrafilm-Support",
+      "version": "2.6.0",
+      "commit": "8d68605d94b1d23b53b9aa240f8379452e733e86"
+    },
+    {
+      "repo": "anthonyreimche/Virtual-Copies",
+      "version": "1.2.0",
+      "commit": "196b29ffb9e7b704dbf700944fbe6361df52dce8"
+    },
+    {
+      "repo": "anthonyreimche/Web-Tools",
+      "version": "0.3.0",
+      "commit": "d6a11bdc139a1a89df7271d12953c39682751daf"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-claude-theme",
+      "version": "1.2.4",
+      "commit": "63510849ed78e6f618f54164368a07cc510ac73d"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-watermark",
+      "version": "1.4.1",
+      "commit": "5d8bc7d4d398a57b11c164135c74ff9474cfd1f8"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-exif-plus",
+      "version": "1.0.1",
+      "commit": "2e02600a400cf7509ee64fb81d42b2014e0a607a"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-image-info",
+      "version": "1.2.0",
+      "commit": "44feb879742c475849a9880da82c5fea2284e6b9"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-print-mat",
+      "version": "1.3.0",
+      "commit": "5f5da24116bc2fdae2f3448e1642a5aaa5918131"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-mat-frame",
+      "version": "3.1.1",
+      "commit": "2d48145898712fc52e09e88dedfd96fbbed4da8c"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-border",
+      "version": "2.9.1",
+      "commit": "0f7218fa9c7cffba5abdba52fc13c42badc66370"
+    },
+    {
+      "repo": "oatbiscuit/safelight-theme-catppuccin-mocha",
+      "version": "1.0.0",
+      "commit": "4fa4e734fba98bbccc20703f5940dfa4665549a0"
+    },
+    {
+      "repo": "oatbiscuit/safelight-theme-catppuccin-macchiato",
+      "version": "1.0.0",
+      "commit": "91210061013b1c9be3ccb70660d977ff3e53699a"
+    },
+    {
+      "repo": "oatbiscuit/safelight-theme-catppuccin-frappe",
+      "version": "1.0.0",
+      "commit": "5253a626053daf12475f720c0c6baaa518bcbaaa"
+    },
+    {
+      "repo": "oatbiscuit/safelight-theme-catppuccin-latte",
+      "version": "1.0.0",
+      "commit": "6e027875c93eb15df2fb18aa8a8c5cccaf0f7096"
+    },
+    {
+      "repo": "oatbiscuit/safelight-theme-adwaita",
+      "version": "1.0.0",
+      "commit": "0e1f9c0ba917a9cc470100291879ed65e4dda91e"
+    },
+    {
+      "repo": "anthonyreimche/Library",
+      "version": "1.2.1",
+      "commit": "39112db9ef162eb9020a23ec12986fab158012ab"
+    },
+    {
+      "repo": "anthonyreimche/Develop",
+      "version": "1.2.0",
+      "commit": "58a24f5c89ee31e6db5691b61c12944d4eba7016"
+    },
+    {
+      "repo": "anthonyreimche/Edit-History",
+      "version": "1.2.1",
+      "commit": "9ec7a7e428cff93ec3b1140c9c33575fee131363"
+    },
+    {
+      "repo": "anthonyreimche/Histogram",
+      "version": "1.1.0",
+      "commit": "5988ade2ef2e3ec59dc6eb8707223d595dcd063a"
+    },
+    {
+      "repo": "anthonyreimche/Transform",
+      "version": "3.3.0",
+      "commit": "fb51148eb0a9bc3b7c29b7a2435d9e152a49a518"
+    },
+    {
+      "repo": "anthonyreimche/Crop",
+      "version": "3.4.0",
+      "commit": "8c17adacf7f361ece98ef8f3fff60d7564e6c3d1"
+    },
+    {
+      "repo": "anthonyreimche/Heal",
+      "version": "3.2.0",
+      "commit": "b8b0251cb4c2e66f92916840d119b7b7d6a0ed58"
+    },
+    {
+      "repo": "anthonyreimche/Masking",
+      "version": "3.6.1",
+      "commit": "c31d1ad5f6bec4a9692a93f087237c20658922e4"
+    },
+    {
+      "repo": "anthonyreimche/White-Balance",
+      "version": "3.3.0",
+      "commit": "f31059708fb1179186516d51d49f70c62fc15008"
+    },
+    {
+      "repo": "anthonyreimche/Basic",
+      "version": "3.2.0",
+      "commit": "f98176b293f9abd5a5f223ea7e6af2f0a774d289"
+    },
+    {
+      "repo": "anthonyreimche/Tone-Curve",
+      "version": "3.3.0",
+      "commit": "a32ca1e32f22cb967c790baaf5607d4717550070"
+    },
+    {
+      "repo": "anthonyreimche/Color-Grading",
+      "version": "3.3.0",
+      "commit": "60c2121e5d324d37a10a3336ee44aab7eb9c6edd"
+    },
+    {
+      "repo": "anthonyreimche/Detail",
+      "version": "3.1.0",
+      "commit": "13cac198c375a4ce86e6d3ba70e3b40f51577688"
+    },
+    {
+      "repo": "anthonyreimche/Effects",
+      "version": "3.2.0",
+      "commit": "f3fb2385c1d8778208f46b0cd185217d045b7d34"
+    },
+    {
+      "repo": "anthonyreimche/HSL",
+      "version": "3.3.0",
+      "commit": "d425da7b81369b16c7fdb96fb5a4ff202c2cb1b3"
+    },
+    {
+      "repo": "anthonyreimche/Presets",
+      "version": "1.2.1",
+      "commit": "e9d2e585103fd394f0bb7bc528e1c2db75d0253e"
+    },
+    {
+      "repo": "anthonyreimche/Folders",
+      "version": "1.2.0",
+      "commit": "11e57865f85182c37acc33d961a3d5843a055b0d"
+    },
+    {
+      "repo": "anthonyreimche/Library-Filters",
+      "version": "1.4.0",
+      "commit": "f31f0e2fcbd3f29ae3a020a0fd75ac79b1f2b500"
+    },
+    {
+      "repo": "anthonyreimche/Keywords",
+      "version": "1.1.0",
+      "commit": "3200c13c4c19937f88caeb2119bcc47179326e86"
+    },
+    {
+      "repo": "anthonyreimche/Info",
+      "version": "1.2.1",
+      "commit": "fcf082ffe57b85d0d81f058c6a0340e114054a88"
+    },
+    {
+      "repo": "anthonyreimche/Export",
+      "version": "1.3.1",
+      "commit": "03d75bda7f366e349b1f8e1dc4615118b2596088"
+    },
+    {
+      "repo": "anthonyreimche/Accessibility",
+      "version": "1.3.0",
+      "commit": "2eb50ffbe835a1e1d27e1611e75f5a8179e37d68"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-print",
+      "version": "1.3.1",
+      "commit": "f482db0af1b21b624bc2b6278d20f092bd7bb564"
+    },
+    {
+      "repo": "anthonyreimche/BW-Tools",
+      "version": "1.4.0",
+      "commit": "c05411ea225363f49e3c4d120659e0b300f3bfe3"
+    },
+    {
+      "repo": "anthonyreimche/Channel-Mixer",
+      "version": "1.1.0",
+      "commit": "1279b710945dd36c98fc16f9fae2004deef9b971"
+    },
+    {
+      "repo": "anthonyreimche/Colorise",
+      "version": "1.2.0",
+      "commit": "4f68d0c9c99970bc3e9b0654b1e56c9319bfa6dc"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Zones",
+      "version": "1.1.0",
+      "commit": "5a4c3260cb78d307f2111e085ea39cd6d689d243"
+    },
+    {
+      "repo": "anthonyreimche/Contrast-and-Texture",
+      "version": "1.1.0",
+      "commit": "018b683d38ccd89e18d0ffa28dfe4295c1598463"
+    },
+    {
+      "repo": "anthonyreimche/Developer-Tools",
+      "version": "1.4.0",
+      "commit": "4af59a22c5f1b653525c9b9d560865a84245d35d"
+    },
+    {
+      "repo": "anthonyreimche/Export-Recipes",
+      "version": "1.2.0",
+      "commit": "3275c40397a67f682aee838d06b20195d946a585"
+    },
+    {
+      "repo": "anthonyreimche/Exposure-Histogram",
+      "version": "1.1.1",
+      "commit": "4528e7f2486be0cce5476691693431b854ef40fe"
+    },
+    {
+      "repo": "anthonyreimche/Flat-Field-and-Dark-Frame",
+      "version": "1.2.0",
+      "commit": "bf31b14c882e26da6103a03a8724c41d2d73a223"
+    },
+    {
+      "repo": "anthonyreimche/Focus-Mask",
+      "version": "1.1.0",
+      "commit": "9f2fb879f1fa7eb07f98a4ac7f4692f835756d29"
+    },
+    {
+      "repo": "anthonyreimche/Glass-Theme",
+      "version": "1.9.1",
+      "commit": "b01d65f216b483b8212e013558159eed55302197"
+    },
+    {
+      "repo": "anthonyreimche/Glow",
+      "version": "1.1.0",
+      "commit": "eba1def9d7d410ee1f5bb05bc9bcc4cd76fdcba0"
+    },
+    {
+      "repo": "anthonyreimche/GPS-Track",
+      "version": "1.1.0",
+      "commit": "3818cb2d20a118582b4235664ed580b3c381752d"
+    },
+    {
+      "repo": "anthonyreimche/HDR-Editing",
+      "version": "1.2.1",
+      "commit": "1c0558dbc40e103d82e6f65a50aab5c0b3806d71"
+    },
+    {
+      "repo": "anthonyreimche/History",
+      "version": "1.4.0",
+      "commit": "30168a58f6ac29e57b0bc5c7ac39782527e0f917"
+    },
+    {
+      "repo": "anthonyreimche/Impulse-Noise-Reduction",
+      "version": "1.2.0",
+      "commit": "bd9213ffe2ce2a47f47b328a13968eda5c7309e8"
+    },
+    {
+      "repo": "anthonyreimche/Input-Colour-Profiles",
+      "version": "1.1.0",
+      "commit": "346a4d256e1dda09b81bdc205fb701027162b52b"
+    },
+    {
+      "repo": "anthonyreimche/LUT-Tools",
+      "version": "1.1.1",
+      "commit": "b60d8123764c69698a25db8f19236c37155bf33c"
+    },
+    {
+      "repo": "anthonyreimche/Map",
+      "version": "2.2.0",
+      "commit": "60ad725112527765cf84ed5f69db80d359f34179"
+    },
+    {
+      "repo": "anthonyreimche/Paint-Layers",
+      "version": "1.4.0",
+      "commit": "fcfecdc5c3cc5c1e3106411b81610648add51ff0"
+    },
+    {
+      "repo": "anthonyreimche/Parametric-Tone-Mappers",
+      "version": "1.2.0",
+      "commit": "98758b97e8a3c064e41d9b9805a5f0a1dc49a9b4"
+    },
+    {
+      "repo": "anthonyreimche/Pyramid-Local-Contrast",
+      "version": "1.2.0",
+      "commit": "173a3537b5d3df8be9b8862834f4befdf80702d3"
+    },
+    {
+      "repo": "anthonyreimche/RAW-Denoise",
+      "version": "1.3.0",
+      "commit": "03cff56efa66ecaae572697ae55e0f3b815aaae1"
+    },
+    {
+      "repo": "anthonyreimche/Relight",
+      "version": "1.3.1",
+      "commit": "65fc103d86f61d8cde5e1199ce88c3cbd3a5e2bc"
+    },
+    {
+      "repo": "anthonyreimche/Saturation-and-Density",
+      "version": "1.2.0",
+      "commit": "1416b7f976d5e8fcd0e50d35809c56f704af8b19"
+    },
+    {
+      "repo": "anthonyreimche/Saturation-Curve",
+      "version": "1.2.0",
+      "commit": "106b40a1a88044fd2526f1e4bb6eb9062dab0ec5"
+    },
+    {
+      "repo": "anthonyreimche/Sharpen-Edges",
+      "version": "1.1.0",
+      "commit": "99db11f2febd36108ca90fb9415ccb6ab9d8ec29"
+    },
+    {
+      "repo": "anthonyreimche/Sharpen-Microcontrast",
+      "version": "1.1.0",
+      "commit": "2bece42f23d929d2889d4308328f352f4bee45e7"
+    },
+    {
+      "repo": "anthonyreimche/Skin-Tone-Brush",
+      "version": "1.2.0",
+      "commit": "e59133f9acc512209fbbc1298e4770c4d2cb9d50"
+    },
+    {
+      "repo": "anthonyreimche/Tone-Equalizer",
+      "version": "1.3.0",
+      "commit": "990837a94d331d66bbf051ea8cec3ac26edd4ee1"
+    },
+    {
+      "repo": "anthonyreimche/Tone-Levels",
+      "version": "1.3.0",
+      "commit": "57810100cd9776178bff0b1ed3bdfe2895888f48"
+    },
+    {
+      "repo": "anthonyreimche/USM-and-RL-Sharpening",
+      "version": "1.3.1",
+      "commit": "e74a0c92bc45c63674ed7a004e275c87532c3d05"
+    },
+    {
+      "repo": "anthonyreimche/3D-Colorimetric-Film",
+      "version": "1.1.0",
+      "commit": "ace0073d54313dc23b5980ed7858637730766b6e"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Layouts",
+      "version": "1.2.0",
+      "commit": "84c8246578c2edd02c28bfbd89bbb7d398fcc152"
+    },
+    {
+      "repo": "anthonyreimche/Base-Curve",
+      "version": "1.2.0",
+      "commit": "08e1425f6ed07461ce818becf193384cd8a828b2"
+    },
+    {
+      "repo": "anthonyreimche/Batch-Consistency",
+      "version": "1.1.0",
+      "commit": "711116fd7c8b6355b38848d62e97ed9726eb1dbd"
+    },
+    {
+      "repo": "anthonyreimche/Blur-Reduction",
+      "version": "1.2.0",
+      "commit": "bdb364eda4ad997af2fba65b93061ddb1a62db58"
+    },
+    {
+      "repo": "anthonyreimche/Burst-Detection",
+      "version": "1.1.1",
+      "commit": "111a2da477c61bf9ef276a8e951626e2a4542fad"
+    },
+    {
+      "repo": "anthonyreimche/Capture-Sharpening",
+      "version": "1.3.1",
+      "commit": "bf099449c2c49aa9009e39fc830461e72ec223f2"
+    },
+    {
+      "repo": "anthonyreimche/Card-Ingest",
+      "version": "1.3.0",
+      "commit": "5adee2668fc9626495be91b0b88ed027e61db92e"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Look-Up-Table",
+      "version": "2.2.1",
+      "commit": "dac49e50b2c09d081ae9e929694fdf7bf293e59c"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Mapping",
+      "version": "1.3.0",
+      "commit": "fa37f28631203ded9a34f51a5ac3d6e2aa2963d8"
+    },
+    {
+      "repo": "anthonyreimche/Colour-Pull",
+      "version": "1.0.0",
+      "commit": "8eab4c596389e87daff64a6161eb1623af9f4b1b"
+    },
+    {
+      "repo": "anthonyreimche/Control-Points",
+      "version": "1.1.0",
+      "commit": "199674dbae14dbb52c774f86e57ca69895ef8cc6"
+    },
+    {
+      "repo": "anthonyreimche/Demosaic",
+      "version": "1.1.0",
+      "commit": "960ab36a3690f8af73bda467f880bc8f2a4eec14"
+    },
+    {
+      "repo": "anthonyreimche/Film-Look",
+      "version": "1.1.0",
+      "commit": "644575491e642cd24f03a8e03a0051d861ea7bc3"
+    },
+    {
+      "repo": "anthonyreimche/Film-Negative",
+      "version": "1.2.0",
+      "commit": "e2739346810afc60a33b5750788c79f1bb8d3939"
+    },
+    {
+      "repo": "anthonyreimche/Fuzzy-Select",
+      "version": "1.1.0",
+      "commit": "efece0573d07a5b7eacfc510649574b31532e3ac"
+    },
+    {
+      "repo": "anthonyreimche/GMIC",
+      "version": "2.3.0",
+      "commit": "99b6bd6549270db6ae1e13a81719748e506464f2"
+    },
+    {
+      "repo": "anthonyreimche/Graduated-Density",
+      "version": "1.3.1",
+      "commit": "da3a60b36812a0f2dd57f79db3cca46de8c1a28f"
+    },
+    {
+      "repo": "anthonyreimche/Highlight-Inspection",
+      "version": "1.1.0",
+      "commit": "5a5bf9674a88c9ab0910e59a87e8cc12313c636e"
+    },
+    {
+      "repo": "anthonyreimche/High-Pass-Sharpen",
+      "version": "1.1.0",
+      "commit": "f174422d9bf9138aa06af2456a2a3c6167e74f8c"
+    },
+    {
+      "repo": "anthonyreimche/Lens-Blur",
+      "version": "1.4.1",
+      "commit": "149a65dc9a959cf3e44feac815cbec1d70493a16"
+    },
+    {
+      "repo": "anthonyreimche/Local-Contrast",
+      "version": "1.2.1",
+      "commit": "fe975d62a5ce2500ff0cc92ee2dff3ee484d619c"
+    },
+    {
+      "repo": "anthonyreimche/Magnifier-Loupe",
+      "version": "1.2.0",
+      "commit": "a4d750ba56715bdcc9e2c566ab46de0743eab447"
+    },
+    {
+      "repo": "anthonyreimche/Pixel-Shift-Merge",
+      "version": "1.1.0",
+      "commit": "93a867894993daf8359895c5e66d02878a4cbd46"
+    },
+    {
+      "repo": "anthonyreimche/Reference-View",
+      "version": "1.1.0",
+      "commit": "9bcb08ad5b27c071e7ff00d346a1b6cc53c1db0f"
+    },
+    {
+      "repo": "anthonyreimche/Snapshots",
+      "version": "1.1.0",
+      "commit": "5b44bf93c04e23826ac33f3314b2c59433b7de58"
+    },
+    {
+      "repo": "anthonyreimche/Social-Export",
+      "version": "1.0.1",
+      "commit": "10c5f9a717ee96901a0cce49c354344cd61d5183"
+    },
+    {
+      "repo": "anthonyreimche/Soft-Proofing",
+      "version": "1.1.0",
+      "commit": "6593854ae40c03aee8d4a122ec5324583bc19e2a"
+    },
+    {
+      "repo": "anthonyreimche/Stacking-Tools",
+      "version": "2.8.1",
+      "commit": "f3dfcbd463305149d42ee8e407491bf878b2b980"
+    },
+    {
+      "repo": "anthonyreimche/Studio-Collab",
+      "version": "1.2.1",
+      "commit": "4770688c448365b0f118c00543517f65901d182f"
+    },
+    {
+      "repo": "anthonyreimche/Terminal",
+      "version": "1.4.0",
+      "commit": "721547d46fd1b338dbc0cae260541e2794824f32"
+    },
+    {
+      "repo": "anthonyreimche/Wavelet-Decompose",
+      "version": "1.2.0",
+      "commit": "0d9a237ee42b491ac58adccaaf422b41e0afce81"
+    },
+    {
+      "repo": "anthonyreimche/Zones",
+      "version": "1.4.1",
+      "commit": "810cb6f659ff15121d6b080b0770138804d751b9"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-classic-grey",
+      "version": "1.0.3",
+      "commit": "35cd350f955f01aea32e398299bc4c8c98a364c3"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-graphite-separated",
+      "version": "1.0.5",
+      "commit": "6c7e6bf3779d6c643b21d0419dc35220c774ff5c"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-inspect",
+      "version": "1.1.0",
+      "commit": "601e9eb23ba5a0f87a945711e20bd58b9f097b81"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-lights-out",
+      "version": "1.0.2",
+      "commit": "71fe209d5a42ae37ae6dddc0b7de8b1bd4528311"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-orange-dashboard",
+      "version": "1.0.3",
+      "commit": "931d801e930b3e6e261e7af07a3eba2e75b68a1f"
+    },
+    {
+      "repo": "anthonyreimche/Library-Groups",
+      "version": "1.0.0",
+      "commit": "e800c77d4b29949251aba6fbe71ce8ad0cdb3f77"
+    },
+    {
+      "repo": "anthonyreimche/Action-Recorder",
+      "version": "1.0.1",
+      "commit": "31979a88ef36d17bc901e8becedfa2ce0a55d492"
+    },
+    {
+      "repo": "anthonyreimche/External-Editor",
+      "version": "1.0.2",
+      "commit": "60f8ab852fdd2e9026e93e38d9a78cded19b4833"
+    },
+    {
+      "repo": "anthonyreimche/Offline-Copies",
+      "version": "1.1.1",
+      "commit": "624f4ab921ba83a20a7e3b8a14681185414c43e0"
+    },
+    {
+      "repo": "anthonyreimche/Catalogue-Import",
+      "version": "1.1.1",
+      "commit": "ae0d509de2ca7a8142f903d48e7716dd3d30f4e9"
+    },
+    {
+      "repo": "anthonyreimche/Lens-Profile-Maker",
+      "version": "1.0.0",
+      "commit": "d2b86a882100ea8dcb2b3e7ed96e6687f965fa1f"
+    },
+    {
+      "repo": "anthonyreimche/Calendar",
+      "version": "1.0.0",
+      "commit": "608c6848755f90e32ec62aa6512b41cd6fa1f53d"
+    },
+    {
+      "repo": "anthonyreimche/Slideshow",
+      "version": "1.0.0",
+      "commit": "c75468b0e79ace79a3a949c312be0159ab1cb406"
+    },
+    {
+      "repo": "anthonyreimche/Portrait-Tools",
+      "version": "1.0.0",
+      "commit": "560d6c6c101ea42636fad916f4c7a4d6613fe15c"
+    },
+    {
+      "repo": "anthonyreimche/Upscale",
+      "version": "1.0.0",
+      "commit": "7ed7caf17dac3e82a3e10fc31128832532371446"
+    },
+    {
+      "repo": "anthonyreimche/Video-Clips",
+      "version": "1.0.0",
+      "commit": "e35b4482c4ee3e23a8619770ad1308a98a406a88"
+    },
+    {
+      "repo": "anthonyreimche/LibRaw-Decoder",
+      "version": "1.1.1",
+      "commit": "a171eab3d10cc87c6b7f63e30e7dbeec177655f0"
+    },
+    {
+      "repo": "anthonyreimche/Advanced-Exposure",
+      "version": "1.1.0",
+      "commit": "36bfb37f5f1d64cc850519ba66b0dbe3083d47a3"
+    },
+    {
+      "repo": "anthonyreimche/AI-Select",
+      "version": "1.1.4",
+      "commit": "938b942b3ac08d1ef740e275515a617f60b4517f"
+    },
+    {
+      "repo": "anthonyreimche/Blurs",
+      "version": "1.1.1",
+      "commit": "368cb842381d00f6ed2ec13f0b247ca445f8ce10"
+    },
+    {
+      "repo": "anthonyreimche/Clipping-Warning",
+      "version": "1.1.0",
+      "commit": "2946ed19145b401e329a1c70b1427b21391cc6bc"
+    },
+    {
+      "repo": "anthonyreimche/Composite",
+      "version": "1.2.2",
+      "commit": "70c62f7566519fbd1a2eac84ff264f1bc81ce59d"
+    },
+    {
+      "repo": "anthonyreimche/Dodge-and-Burn",
+      "version": "1.1.0",
+      "commit": "d7ea1432935c5504e3b5c51b20653755ad3322c4"
+    },
+    {
+      "repo": "anthonyreimche/Enlarger",
+      "version": "1.1.0",
+      "commit": "9286cb109fca3ccf6d95ceb122a958330d4461d8"
+    },
+    {
+      "repo": "anthonyreimche/Fill-Edges",
+      "version": "1.0.1",
+      "commit": "ef6dca397800fad477f08c5d7634a1995d505140"
+    },
+    {
+      "repo": "anthonyreimche/Git-History",
+      "version": "1.1.0",
+      "commit": "a8f7e27fa6b7bbfab43cfb4c6e69079ae7e93420"
+    },
+    {
+      "repo": "anthonyreimche/Immich-Web-Folders",
+      "version": "1.2.0",
+      "commit": "9d18521dd60ec1b6c0ee86eef17fe61328136ab3"
+    },
+    {
+      "repo": "anthonyreimche/Keyframes",
+      "version": "1.1.0",
+      "commit": "c370028fe8749204fde6fa92760ac43cfd055f19"
+    },
+    {
+      "repo": "anthonyreimche/Panel-Switches",
+      "version": "1.4.0",
+      "commit": "38d11c8a4a0575fa803ff50700109d83c42eb97f"
+    },
+    {
+      "repo": "anthonyreimche/Retinex",
+      "version": "1.2.0",
+      "commit": "0920a160e6e951c8d524fffdee1fb3c2c5c17674"
+    },
+    {
+      "repo": "anthonyreimche/Select-Background",
+      "version": "1.1.1",
+      "commit": "f16357fb7344e8c53abdce64cb3a508b4a809612"
+    },
+    {
+      "repo": "anthonyreimche/Select-Subject",
+      "version": "1.1.1",
+      "commit": "82b2ed2ee0406e30f3f22477a049a45b91bfce31"
+    },
+    {
+      "repo": "anthonyreimche/Sessions",
+      "version": "1.1.0",
+      "commit": "af50d4f0bd2e3772ca9cf2850475bb8962c8a01d"
+    },
+    {
+      "repo": "anthonyreimche/Sky-Replacement",
+      "version": "1.1.4",
+      "commit": "195c9c695953a8124e523a759c47bbf4c64bb2f3"
+    },
+    {
+      "repo": "anthonyreimche/Texture-Brushes",
+      "version": "1.1.0",
+      "commit": "63d66209d40b20f281a52b211a78e0e4804f24d1"
+    },
+    {
+      "repo": "anthonyreimche/AI-Denoise",
+      "version": "1.0.0",
+      "commit": "8861d76b9d9252ee4596362fac9f4582dd8189bb"
+    },
+    {
+      "repo": "anthonyreimche/People",
+      "version": "1.3.0",
+      "commit": "1c59e3b27298fc0091e9c076fdd6dfebc392ace2"
+    },
+    {
+      "repo": "anthonyreimche/Astrophotography",
+      "version": "1.0.0",
+      "commit": "f5e6bd3f8635407de8ef2489fb1abbfc5eb58846"
+    },
+    {
+      "repo": "anthonyreimche/HEIC-Decoder",
+      "version": "1.0.0",
+      "commit": "32f217ee4a12ff1d87065358e382799d6a16b1a1"
+    },
+    {
+      "repo": "anthonyreimche/TIFF-Decoder",
+      "version": "1.0.0",
+      "commit": "92003671afca20be4434f66d2c4cd286de361799"
+    },
+    {
+      "repo": "anthonyreimche/DNG-Decoder",
+      "version": "1.0.0",
+      "commit": "2e1b31ae10b889e3bf988f0279902a60cd2ad6aa"
+    },
+    {
+      "repo": "anthonyreimche/Netpbm-Decoder",
+      "version": "1.0.0",
+      "commit": "c4f97bc6a91a9be4e017b0d52af27415993af279"
+    },
+    {
+      "repo": "OPGERUIMD97/safelight-near-black",
+      "version": "1.0.0",
+      "commit": "08819e418584931ae0ce43744f9e16143244626e"
+    },
+    {
+      "repo": "OPGERUIMD97/gmic-studio-bundle",
+      "version": "0.6.22",
+      "commit": "c4a9b975b3ef9703a28f70f9985a1257071703fe"
+    }
   ]
 }
