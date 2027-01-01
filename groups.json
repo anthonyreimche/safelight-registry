@@ -9,6 +9,7 @@
         "anthonyreimche/Library",
         "anthonyreimche/Advanced-Library-Sort",
         "anthonyreimche/Library-Groups",
+        "anthonyreimche/Calendar",
         "anthonyreimche/Library-Filters",
         "anthonyreimche/Folders",
         "anthonyreimche/Collections",
@@ -38,7 +39,18 @@
         "anthonyreimche/Immich-Web-Folders",
         "anthonyreimche/Sessions",
         "anthonyreimche/Duplicate-Photo-Detector",
-        "anthonyreimche/Catalogue-Import"
+        "anthonyreimche/Catalogue-Import",
+        "anthonyreimche/Video-Clips"
+      ]
+    },
+    {
+      "slug": "decoders",
+      "category": "library",
+      "label": "Open RAW and other files",
+      "extensions": [
+        "anthonyreimche/LibRaw-Decoder",
+        "anthonyreimche/Pixel-Shift-Merge",
+        "anthonyreimche/Demosaic"
       ]
     },
     {
@@ -274,7 +286,8 @@
         "anthonyreimche/High-Pass-Sharpen",
         "anthonyreimche/Sharpen-Edges",
         "anthonyreimche/Sharpen-Microcontrast",
-        "anthonyreimche/Blur-Reduction"
+        "anthonyreimche/Blur-Reduction",
+        "anthonyreimche/Upscale"
       ]
     },
     {
@@ -283,6 +296,7 @@
       "label": "Lens and sensor faults",
       "extensions": [
         "anthonyreimche/Lens-Correction",
+        "anthonyreimche/Lens-Profile-Maker",
         "anthonyreimche/Flat-Field-and-Dark-Frame",
         "anthonyreimche/Moire-Reduction",
         "anthonyreimche/Demosaic",
@@ -296,6 +310,7 @@
       "extensions": [
         "anthonyreimche/Heal",
         "anthonyreimche/Skin-Tone-Brush",
+        "anthonyreimche/Portrait-Tools",
         "anthonyreimche/Red-Eye-Correction",
         "anthonyreimche/Image-Warp",
         "anthonyreimche/Transform",
@@ -367,7 +382,8 @@
       "extensions": [
         "anthonyreimche/Export",
         "anthonyreimche/Export-Recipes",
-        "anthonyreimche/External-Editor"
+        "anthonyreimche/External-Editor",
+        "anthonyreimche/Video-Clips"
       ]
     },
     {
@@ -376,6 +392,7 @@
       "label": "Share and show clients",
       "extensions": [
         "anthonyreimche/Web-Tools",
+        "anthonyreimche/Slideshow",
         "anthonyreimche/Social-Export",
         "anthonyreimche/Studio-Collab"
       ]
@@ -387,7 +404,8 @@
       "extensions": [
         "OPGERUIMD97/safelight-print",
         "anthonyreimche/Soft-Proofing",
-        "OPGERUIMD97/safelight-mat-frame"
+        "OPGERUIMD97/safelight-mat-frame",
+        "anthonyreimche/Upscale"
       ]
     },
     {
