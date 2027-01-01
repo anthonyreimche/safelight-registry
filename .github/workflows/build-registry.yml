@@ -9,8 +9,10 @@ on:
   schedule:
     # Every 15 minutes, off the top of the hour. GitHub delays or drops
     # scheduled runs under load, worst at minute 0: an "0 * * * *" schedule
-    # ran only every 4 to 8 hours. A build is ~115 API calls, well inside the
-    # Actions token's 1,000 an hour.
+    # ran only every 4 to 8 hours. A build is one API call per extension and
+    # two for the search, ~175 in all, inside the Actions token's 1,000 an
+    # hour. Which Safelight each older release needs comes from the file CDN,
+    # once per release (release-needs.json).
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch: {} # manual "Run workflow" button
   # An extension repo's notify workflow, after a release or a push to its
@@ -71,9 +73,9 @@ jobs:
           # Stage first, THEN check the staged diff — `git diff` alone ignores a
           # new untracked file, so the first build (registry.json doesn't exist in
           # the repo yet) would otherwise look "unchanged" and never commit.
-          git add registry.json
+          git add registry.json release-needs.json
           if git diff --cached --quiet; then
-            echo "registry.json unchanged — nothing to commit."
+            echo "Nothing changed — nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
