@@ -168,8 +168,8 @@
     },
     {
       "repo": "anthonyreimche/Spektrafilm-Support",
-      "version": "2.6.0",
-      "commit": "8d68605d94b1d23b53b9aa240f8379452e733e86"
+      "version": "2.6.1",
+      "commit": "9e63112cd5ab12f4bbe3c997160be7cc6bc2a0f1"
     },
     {
       "repo": "anthonyreimche/Virtual-Copies",
@@ -573,8 +573,8 @@
     },
     {
       "repo": "anthonyreimche/Control-Points",
-      "version": "1.1.0",
-      "commit": "199674dbae14dbb52c774f86e57ca69895ef8cc6"
+      "version": "1.1.1",
+      "commit": "2961b033ca22ab6253061e12acfd8c9bb3a1237c"
     },
     {
       "repo": "anthonyreimche/Demosaic",
@@ -598,13 +598,13 @@
     },
     {
       "repo": "anthonyreimche/GMIC",
-      "version": "2.3.1",
-      "commit": "9fde171f47b00904987efe344c456b828c7abe58"
+      "version": "2.3.2",
+      "commit": "92a49fc23ef0b9d7740e0aefc910a815f1dbd9b0"
     },
     {
       "repo": "anthonyreimche/Graduated-Density",
-      "version": "1.3.1",
-      "commit": "da3a60b36812a0f2dd57f79db3cca46de8c1a28f"
+      "version": "1.3.2",
+      "commit": "91bb8edb0568d6c488c809713cc2f10209464de0"
     },
     {
       "repo": "anthonyreimche/Highlight-Inspection",
@@ -768,8 +768,8 @@
     },
     {
       "repo": "anthonyreimche/Advanced-Exposure",
-      "version": "1.1.0",
-      "commit": "36bfb37f5f1d64cc850519ba66b0dbe3083d47a3"
+      "version": "1.1.1",
+      "commit": "dce00d4c8e9063ab8a50ce6ea00de7301f716e85"
     },
     {
       "repo": "anthonyreimche/AI-Select",
@@ -793,8 +793,8 @@
     },
     {
       "repo": "anthonyreimche/Dodge-and-Burn",
-      "version": "1.2.0",
-      "commit": "b529a30ef693d28a0b1eb3735ca3f6c1cdcd1081"
+      "version": "1.2.1",
+      "commit": "ba0df7d2d10db6ab72975784a3fb6065a16af1c1"
     },
     {
       "repo": "anthonyreimche/Enlarger",
