@@ -63,8 +63,8 @@
     },
     {
       "repo": "anthonyreimche/3rd-Party-Preset-Tools",
-      "version": "1.3.2",
-      "commit": "3425378582ffdb833a9a9933c23f7099a36d2dcc"
+      "version": "1.3.3",
+      "commit": "f5c49b9913fb3db3dad44f419613a0b7763a4ae6"
     },
     {
       "repo": "anthonyreimche/Weighted-Colour",
@@ -148,8 +148,8 @@
     },
     {
       "repo": "anthonyreimche/JPG-Tone-Match",
-      "version": "1.4.0",
-      "commit": "3080fa92d9f628e4413b00eb7954ea13670f0deb"
+      "version": "1.4.1",
+      "commit": "c60be78c44a1029a5c6b8eec20ea21468942cce9"
     },
     {
       "repo": "anthonyreimche/Moire-Reduction",
@@ -463,8 +463,8 @@
     },
     {
       "repo": "anthonyreimche/Pyramid-Local-Contrast",
-      "version": "1.2.0",
-      "commit": "173a3537b5d3df8be9b8862834f4befdf80702d3"
+      "version": "1.2.1",
+      "commit": "010fe20c2a1ebc8d973fcf141fcdcabcafe8dac4"
     },
     {
       "repo": "anthonyreimche/RAW-Denoise",
@@ -473,8 +473,8 @@
     },
     {
       "repo": "anthonyreimche/Relight",
-      "version": "1.3.1",
-      "commit": "65fc103d86f61d8cde5e1199ce88c3cbd3a5e2bc"
+      "version": "1.3.2",
+      "commit": "bf8687c8107701c9f76a06076c0e827c12e9de77"
     },
     {
       "repo": "anthonyreimche/Saturation-and-Density",
@@ -503,13 +503,13 @@
     },
     {
       "repo": "anthonyreimche/Tone-Equalizer",
-      "version": "1.3.0",
-      "commit": "990837a94d331d66bbf051ea8cec3ac26edd4ee1"
+      "version": "1.3.1",
+      "commit": "285120cc8a308f6dca87382d91d0f7b845548b9b"
     },
     {
       "repo": "anthonyreimche/Tone-Levels",
-      "version": "1.3.0",
-      "commit": "57810100cd9776178bff0b1ed3bdfe2895888f48"
+      "version": "1.3.1",
+      "commit": "ef34aa1f64044db390f010bf42cfc7f07d6826d1"
     },
     {
       "repo": "anthonyreimche/USM-and-RL-Sharpening",
@@ -623,8 +623,8 @@
     },
     {
       "repo": "anthonyreimche/Local-Contrast",
-      "version": "1.2.1",
-      "commit": "fe975d62a5ce2500ff0cc92ee2dff3ee484d619c"
+      "version": "1.2.2",
+      "commit": "038d31c18f7b64159ad96da3bc4c7544f26db181"
     },
     {
       "repo": "anthonyreimche/Magnifier-Loupe",
@@ -678,8 +678,8 @@
     },
     {
       "repo": "anthonyreimche/Zones",
-      "version": "1.4.1",
-      "commit": "810cb6f659ff15121d6b080b0770138804d751b9"
+      "version": "1.4.2",
+      "commit": "d62e7821d6a7b4a3f8bdfa44cee69cbebd42e596"
     },
     {
       "repo": "OPGERUIMD97/safelight-classic-grey",
@@ -853,8 +853,8 @@
     },
     {
       "repo": "anthonyreimche/Texture-Brushes",
-      "version": "1.1.0",
-      "commit": "63d66209d40b20f281a52b211a78e0e4804f24d1"
+      "version": "1.1.1",
+      "commit": "fb82acf62893c2ff744056f39e3d169759a95b65"
     },
     {
       "repo": "anthonyreimche/AI-Denoise",
