@@ -38,8 +38,8 @@
     },
     {
       "repo": "anthonyreimche/Image-Comparison-Tools",
-      "version": "1.3.0",
-      "commit": "941ecf70206b563c9a85aa8c08b2b5fa44952336"
+      "version": "1.3.1",
+      "commit": "f0bf2a94828d75123762df1fe9e624ee56ef8bfa"
     },
     {
       "repo": "anthonyreimche/Advanced-Rendering",
@@ -383,8 +383,8 @@
     },
     {
       "repo": "anthonyreimche/Developer-Tools",
-      "version": "1.4.0",
-      "commit": "4af59a22c5f1b653525c9b9d560865a84245d35d"
+      "version": "1.4.1",
+      "commit": "736bc3481503a6f2f4163e83197f161961dfa8d6"
     },
     {
       "repo": "anthonyreimche/Export-Recipes",
@@ -393,8 +393,8 @@
     },
     {
       "repo": "anthonyreimche/Exposure-Histogram",
-      "version": "1.1.1",
-      "commit": "4528e7f2486be0cce5476691693431b854ef40fe"
+      "version": "1.1.2",
+      "commit": "fec4e854a4b5435855255162bc8d2ab979984d48"
     },
     {
       "repo": "anthonyreimche/Flat-Field-and-Dark-Frame",
@@ -428,8 +428,8 @@
     },
     {
       "repo": "anthonyreimche/History",
-      "version": "1.4.0",
-      "commit": "30168a58f6ac29e57b0bc5c7ac39782527e0f917"
+      "version": "1.4.1",
+      "commit": "137e811501ba01fe70ae2942e721a1a796e541cd"
     },
     {
       "repo": "anthonyreimche/Impulse-Noise-Reduction",
@@ -608,8 +608,8 @@
     },
     {
       "repo": "anthonyreimche/Highlight-Inspection",
-      "version": "1.1.0",
-      "commit": "5a5bf9674a88c9ab0910e59a87e8cc12313c636e"
+      "version": "1.1.1",
+      "commit": "0c524d7a23d43375f2affd637c852b024eb4e430"
     },
     {
       "repo": "anthonyreimche/High-Pass-Sharpen",
@@ -668,8 +668,8 @@
     },
     {
       "repo": "anthonyreimche/Terminal",
-      "version": "1.4.0",
-      "commit": "721547d46fd1b338dbc0cae260541e2794824f32"
+      "version": "1.4.1",
+      "commit": "9cf707420c9e2bbdd199d6e0352d73ce40d0e069"
     },
     {
       "repo": "anthonyreimche/Wavelet-Decompose",
@@ -783,8 +783,8 @@
     },
     {
       "repo": "anthonyreimche/Clipping-Warning",
-      "version": "1.1.0",
-      "commit": "2946ed19145b401e329a1c70b1427b21391cc6bc"
+      "version": "1.1.1",
+      "commit": "1c8658d8f9eea5b3fe5e6706be03b9438e92c77b"
     },
     {
       "repo": "anthonyreimche/Composite",
@@ -808,8 +808,8 @@
     },
     {
       "repo": "anthonyreimche/Git-History",
-      "version": "1.1.0",
-      "commit": "a8f7e27fa6b7bbfab43cfb4c6e69079ae7e93420"
+      "version": "1.1.1",
+      "commit": "6fdf98e9e8b76a8ec687e6b60b5164f19c0a6bae"
     },
     {
       "repo": "anthonyreimche/Immich-Web-Folders",
@@ -823,8 +823,8 @@
     },
     {
       "repo": "anthonyreimche/Panel-Switches",
-      "version": "1.4.0",
-      "commit": "38d11c8a4a0575fa803ff50700109d83c42eb97f"
+      "version": "1.4.1",
+      "commit": "85c8d197d59762ed08c83bef3425262c54578924"
     },
     {
       "repo": "anthonyreimche/Retinex",
