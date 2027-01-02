@@ -58,8 +58,8 @@
     },
     {
       "repo": "anthonyreimche/Batch-Tools",
-      "version": "1.5.0",
-      "commit": "b99a096f4f1d85c6502ca34395a0f91815e5106b"
+      "version": "1.5.1",
+      "commit": "9a286df63ddf6159cead60cb8e1007ff74a87c94"
     },
     {
       "repo": "anthonyreimche/3rd-Party-Preset-Tools",
@@ -68,8 +68,8 @@
     },
     {
       "repo": "anthonyreimche/Weighted-Colour",
-      "version": "1.1.0",
-      "commit": "2e8261ce054eaf964f0dc16f050cae797851eed1"
+      "version": "1.1.1",
+      "commit": "38665fe5ad00ac630ba656247ee5b0cc4ebc956c"
     },
     {
       "repo": "anthonyreimche/XMP-Tools",
@@ -158,8 +158,8 @@
     },
     {
       "repo": "anthonyreimche/Scopes",
-      "version": "1.1.0",
-      "commit": "2bf92f447277896192d4f261ca93c5ca005031ac"
+      "version": "1.1.1",
+      "commit": "115a49292c08488d88a3f3ced3fb119bf256c09e"
     },
     {
       "repo": "anthonyreimche/Speed-Edit",
@@ -438,8 +438,8 @@
     },
     {
       "repo": "anthonyreimche/Input-Colour-Profiles",
-      "version": "1.1.0",
-      "commit": "346a4d256e1dda09b81bdc205fb701027162b52b"
+      "version": "1.1.1",
+      "commit": "072a681bbc0b748a587a77c2fc33b647d6bcd809"
     },
     {
       "repo": "anthonyreimche/LUT-Tools",
@@ -453,8 +453,8 @@
     },
     {
       "repo": "anthonyreimche/Paint-Layers",
-      "version": "1.5.0",
-      "commit": "1742fcd4eaff058bc79b8e09d119c9b16109c357"
+      "version": "1.5.1",
+      "commit": "7af99f17df7d4f8b274fdae51d488bb3b4ccff58"
     },
     {
       "repo": "anthonyreimche/Parametric-Tone-Mappers",
@@ -638,8 +638,8 @@
     },
     {
       "repo": "anthonyreimche/Reference-View",
-      "version": "1.1.0",
-      "commit": "9bcb08ad5b27c071e7ff00d346a1b6cc53c1db0f"
+      "version": "1.1.1",
+      "commit": "21dfcc7f09d6e02783016b738c72aa8f9e1b3f14"
     },
     {
       "repo": "anthonyreimche/Snapshots",
@@ -653,8 +653,8 @@
     },
     {
       "repo": "anthonyreimche/Soft-Proofing",
-      "version": "1.1.0",
-      "commit": "6593854ae40c03aee8d4a122ec5324583bc19e2a"
+      "version": "1.1.1",
+      "commit": "1e7ffa78555f7785cebbd9a001f90252f12437b3"
     },
     {
       "repo": "anthonyreimche/Stacking-Tools",
