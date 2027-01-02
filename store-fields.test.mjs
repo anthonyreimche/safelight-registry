@@ -288,8 +288,8 @@ test("keywords are trimmed, lowercased, deduped and capped", () => {
 
 test("asset URLs: https kept, repo-relative to jsDelivr, the rest refused", () => {
   assert.equal(resolveAssetUrl("acme/one", "https://example.com/a.png"), "https://example.com/a.png");
-  assert.equal(resolveAssetUrl("acme/one", "./docs/a.png"), "https://cdn.jsdelivr.net/gh/acme/one/docs/a.png");
-  assert.equal(resolveAssetUrl("acme/one", "docs/a.png"), "https://cdn.jsdelivr.net/gh/acme/one/docs/a.png");
+  assert.equal(resolveAssetUrl("acme/one", "./docs/a.png"), "https://cdn.jsdelivr.net/gh/acme/one@HEAD/docs/a.png");
+  assert.equal(resolveAssetUrl("acme/one", "docs/a.png"), "https://cdn.jsdelivr.net/gh/acme/one@HEAD/docs/a.png");
   assert.equal(resolveAssetUrl("acme/one", "/etc/a.png"), null);
   assert.equal(resolveAssetUrl("acme/one", "../other/a.png"), null);
   assert.equal(resolveAssetUrl("acme/one", "http://example.com/a.png"), null);
@@ -307,13 +307,13 @@ test("asset URLs longer than the cap are refused, whatever their kind", () => {
   assert.equal(resolveAssetUrl("acme/one", `docs/${"a".repeat(LIMITS.assetUrl)}.png`), null);
   assert.equal(resolveAssetUrl("acme/one", `  ${atCap}  `), atCap);
   assert.deepEqual(cleanScreenshots("acme/one", { screenshots: [`${atCap}a`, "ok.png"] }), [
-    "https://cdn.jsdelivr.net/gh/acme/one/ok.png",
+    "https://cdn.jsdelivr.net/gh/acme/one@HEAD/ok.png",
   ]);
 });
 
 test("screenshots resolve like the icon, deduped, at most six", () => {
   assert.deepEqual(cleanScreenshots("acme/one", { screenshots: ["a.png", "./a.png", "/x.png", "https://e.com/b.png"] }), [
-    "https://cdn.jsdelivr.net/gh/acme/one/a.png",
+    "https://cdn.jsdelivr.net/gh/acme/one@HEAD/a.png",
     "https://e.com/b.png",
   ]);
   const many = Array.from({ length: 9 }, (_, i) => `s${i}.png`);

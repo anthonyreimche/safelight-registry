@@ -500,7 +500,7 @@ test("a readable manifest gives every store field", () => {
       categories: ["detail"],
       type: "pipeline",
       keywords: ["liquify", "warp"],
-      screenshots: ["https://cdn.jsdelivr.net/gh/acme/warp/docs/one.png"],
+      screenshots: ["https://cdn.jsdelivr.net/gh/acme/warp@HEAD/docs/one.png"],
     },
     declared: ["acme/other"],
     ignored: ["Develop"],
@@ -704,7 +704,7 @@ test("loadVerified logs one line naming a broken file and returns the empty set"
 
 test("the store icon refuses non-https schemes", () => {
   assert.equal(iconFromManifest(REPO, { icon: "http://example.com/i.png" }), null);
-  assert.equal(iconFromManifest(REPO, { icon: "icon.png" }), `https://cdn.jsdelivr.net/gh/${REPO}/icon.png`);
+  assert.equal(iconFromManifest(REPO, { icon: "icon.png" }), `https://cdn.jsdelivr.net/gh/${REPO}@HEAD/icon.png`);
 });
 
 test("downloads add up every asset of every published version release; drafts and other tags are left out", () => {
