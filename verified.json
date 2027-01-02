@@ -3,28 +3,28 @@
   "verified": [
     {
       "repo": "anthonyreimche/Graphite-Theme",
-      "version": "1.0.1",
-      "commit": "a5662ab4e97d732cda499f018b3005758a73b02b"
+      "version": "1.0.2",
+      "commit": "4fa34951d89e4210ff47af805c08e420469c0786"
     },
     {
       "repo": "anthonyreimche/Solarized-Theme",
-      "version": "1.0.2",
-      "commit": "3be88f375f1f7b5642f2d7b721c0e64b49d5a06d"
+      "version": "1.0.3",
+      "commit": "b9ecc83078492df61be7a90f552b78d8b614e21f"
     },
     {
       "repo": "anthonyreimche/Ivory-Theme",
-      "version": "1.0.1",
-      "commit": "608b1234310e23d0795582c71e1477d7181e9236"
+      "version": "1.0.2",
+      "commit": "9f042bb94d2d72dd1ac233dd0a567863a3c4bc5a"
     },
     {
       "repo": "anthonyreimche/Slate-Theme",
-      "version": "1.0.2",
-      "commit": "eeb2c827d9dad47dddda5a32d76e09c00a3e2cd5"
+      "version": "1.0.3",
+      "commit": "bdbaeb0ee3001fa70f90e334dc5bdb9d1f578cfc"
     },
     {
       "repo": "anthonyreimche/Darkroom-Amber-Theme",
-      "version": "1.0.2",
-      "commit": "0311d8155fa559794ef78a13ee2f236742b18092"
+      "version": "1.0.3",
+      "commit": "29fc651e6b99d9b7d7487b020526cac2c9501c59"
     },
     {
       "repo": "anthonyreimche/Advanced-Denoise-Tools",
@@ -98,8 +98,8 @@
     },
     {
       "repo": "anthonyreimche/Custom-Cursors",
-      "version": "1.1.0",
-      "commit": "55df9662e491b6ea4e609fe4d4ead29ace634813"
+      "version": "1.1.1",
+      "commit": "b341957a6794afdd3c3b93539c038e60ddd9d68c"
     },
     {
       "repo": "anthonyreimche/Panel-Toggle",
@@ -348,8 +348,8 @@
     },
     {
       "repo": "anthonyreimche/Accessibility",
-      "version": "1.3.0",
-      "commit": "2eb50ffbe835a1e1d27e1611e75f5a8179e37d68"
+      "version": "1.3.1",
+      "commit": "1f3102f465daab01df08bd51c9591666e169f073"
     },
     {
       "repo": "OPGERUIMD97/safelight-print",
@@ -513,8 +513,8 @@
     },
     {
       "repo": "anthonyreimche/USM-and-RL-Sharpening",
-      "version": "1.3.1",
-      "commit": "e74a0c92bc45c63674ed7a004e275c87532c3d05"
+      "version": "1.3.2",
+      "commit": "313d49ba4d88bb815f1b902f23c8233af12873a5"
     },
     {
       "repo": "anthonyreimche/3D-Colorimetric-Film",
@@ -613,8 +613,8 @@
     },
     {
       "repo": "anthonyreimche/High-Pass-Sharpen",
-      "version": "1.1.0",
-      "commit": "f174422d9bf9138aa06af2456a2a3c6167e74f8c"
+      "version": "1.1.1",
+      "commit": "03b044d851c893c3d3e18032b13d21655331d217"
     },
     {
       "repo": "anthonyreimche/Lens-Blur",
@@ -673,8 +673,8 @@
     },
     {
       "repo": "anthonyreimche/Wavelet-Decompose",
-      "version": "1.2.0",
-      "commit": "0d9a237ee42b491ac58adccaaf422b41e0afce81"
+      "version": "1.2.1",
+      "commit": "eb915b8e64c099da88c777a4fa0c2203078b89fb"
     },
     {
       "repo": "anthonyreimche/Zones",
@@ -803,8 +803,8 @@
     },
     {
       "repo": "anthonyreimche/Fill-Edges",
-      "version": "1.0.1",
-      "commit": "ef6dca397800fad477f08c5d7634a1995d505140"
+      "version": "1.0.2",
+      "commit": "0be0c14c39d2663a15b40e5e4604279787d46e58"
     },
     {
       "repo": "anthonyreimche/Git-History",
