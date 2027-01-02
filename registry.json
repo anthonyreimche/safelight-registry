@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:33:53.909Z",
+  "generatedAt": "2027-01-02T06:09:21.847Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -703,7 +703,12 @@
         "smart album",
         "edited"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/clip-search.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/clip-saved.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -711,12 +716,13 @@
         "anthonyreimche/AI-Keywords",
         "anthonyreimche/Library-Groups"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@HEAD/media/clip-search.webp",
       "latest": {
-        "version": "1.5.0",
-        "tag": "v1.5.0",
+        "version": "1.5.1",
+        "tag": "v1.5.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.5.0/Advanced-Library-Sort-1.5.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.5.1/Advanced-Library-Sort-1.5.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -749,17 +755,22 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@main/media/clip-transforms.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@main/media/panel.webp"
+      ],
       "groups": [
         "rendering"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@HEAD/media/clip-transforms.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Rendering/releases/download/v1.3.0/Advanced-Rendering-1.3.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Rendering/releases/download/v1.3.1/Advanced-Rendering-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -994,7 +1005,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.2.0/Colour-Correction-1.2.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.1.3/Colour-Correction-1.1.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 312
+      "downloads": 315
     },
     {
       "fullName": "anthonyreimche/Colour-Equaliser",
@@ -1054,7 +1065,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.2.0/Colour-Equaliser-1.2.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.2","tag":"v1.1.2","zips":["https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.1.2/Colour-Equaliser-1.1.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 320
+      "downloads": 323
     },
     {
       "fullName": "anthonyreimche/Colour-Harmonizer",
@@ -1113,7 +1124,7 @@
         {"version":"1.2.1","tag":"v1.2.1","zips":["https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.2.1/Colour-Harmonizer-1.2.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.1.1/Colour-Harmonizer-1.1.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 293
+      "downloads": 296
     },
     {
       "fullName": "anthonyreimche/Colour-Mapping",
@@ -1171,7 +1182,7 @@
         {"version":"1.1.2","tag":"v1.1.2","zips":["https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.1.2/Colour-Mapping-1.1.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.1.1/Colour-Mapping-1.1.1.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 30
+      "downloads": 33
     },
     {
       "fullName": "anthonyreimche/Continuous-2D-Color-Editor",
@@ -1231,7 +1242,7 @@
         {"version":"1.0.5","tag":"v1.0.5","zips":["https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.0.5/Continuous-2D-Color-Editor-1.0.5.zip"],"minAppVersion":"3.2.7"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.0.4/Continuous-2D-Color-Editor-1.0.4.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 278
+      "downloads": 281
     },
     {
       "fullName": "anthonyreimche/Contrast-Equalizer",
@@ -1368,17 +1379,22 @@
         "interface",
         "accessibility"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@main/media/clip-presets.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@main/media/panel.webp"
+      ],
       "groups": [
         "controls"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@HEAD/media/clip-presets.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.3.0/Custom-Input-Styling-1.3.0.zip"
+          "https://github.com/anthonyreimche/Custom-Input-Styling/releases/download/v1.3.1/Custom-Input-Styling-1.3.1.zip"
         ],
         "minAppVersion": "3.3.0"
       },
@@ -1778,19 +1794,24 @@
         "bloat",
         "freeze"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@main/media/clip-push.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@main/media/panel.webp"
+      ],
       "groups": [
         "retouch"
       ],
       "worksWith": [
         "anthonyreimche/Portrait-Tools"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@HEAD/media/clip-push.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Image-Warp/releases/download/v1.3.0/Image-Warp-1.3.0.zip"
+          "https://github.com/anthonyreimche/Image-Warp/releases/download/v1.3.1/Image-Warp-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3016,11 +3037,11 @@
         "anthonyreimche/Terminal"
       ],
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Action-Recorder/releases/download/v1.0.1/Action-Recorder-1.0.1.zip"
+          "https://github.com/anthonyreimche/Action-Recorder/releases/download/v1.0.2/Action-Recorder-1.0.2.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -3176,18 +3197,23 @@
         "dng",
         "ai"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@main/media/clip-city.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "noise"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@HEAD/media/clip-city.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/AI-Denoise/releases/download/v1.0.0/AI-Denoise-1.0.0.zip"
+          "https://github.com/anthonyreimche/AI-Denoise/releases/download/v1.0.1/AI-Denoise-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -3285,7 +3311,11 @@
         "people",
         "selection"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@main/media/clip-buildings.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "select"
@@ -3293,12 +3323,13 @@
       "worksWith": [
         "anthonyreimche/Masking"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@HEAD/media/clip-buildings.webp",
       "latest": {
-        "version": "1.1.4",
-        "tag": "v1.1.4",
+        "version": "1.1.5",
+        "tag": "v1.1.5",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/AI-Select/releases/download/v1.1.4/AI-Select-1.1.4.zip"
+          "https://github.com/anthonyreimche/AI-Select/releases/download/v1.1.5/AI-Select-1.1.5.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4030,7 +4061,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Channel-Mixer/releases/download/v1.0.3/Channel-Mixer-1.0.3.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Channel-Mixer/releases/download/v1.0.2/Channel-Mixer-1.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 41
+      "downloads": 44
     },
     {
       "fullName": "anthonyreimche/Clipping-Warning",
@@ -4199,7 +4230,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Colorise/releases/download/v1.1.1/Colorise-1.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Colorise/releases/download/v1.0.4/Colorise-1.0.4.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 47
+      "downloads": 50
     },
     {
       "fullName": "anthonyreimche/Colour-Look-Up-Table",
@@ -4261,7 +4292,7 @@
         {"version":"2.0.2","tag":"v2.0.2","zips":["https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.2/Colour-Look-Up-Table-2.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"2.0.0","tag":"v2.0.0","zips":["https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.0.0/Colour-Look-Up-Table-2.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 24
+      "downloads": 27
     },
     {
       "fullName": "anthonyreimche/Colour-Pull",
@@ -4372,7 +4403,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.0.1/Colour-Zones-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.0.0/Colour-Zones-1.0.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 42
+      "downloads": 45
     },
     {
       "fullName": "anthonyreimche/Composite",
@@ -4405,18 +4436,23 @@
         "blend mode",
         "layer"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@main/media/clip-gulls.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@main/media/panel.webp"
+      ],
       "groups": [
         "overlay",
         "merge"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@HEAD/media/clip-gulls.webp",
       "latest": {
-        "version": "1.2.2",
-        "tag": "v1.2.2",
+        "version": "1.2.3",
+        "tag": "v1.2.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Composite/releases/download/v1.2.2/Composite-1.2.2.zip"
+          "https://github.com/anthonyreimche/Composite/releases/download/v1.2.3/Composite-1.2.3.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4456,17 +4492,22 @@
         "highlights",
         "scene-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@main/media/clip-sizes.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@main/media/panel.webp"
+      ],
       "groups": [
         "contrast"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@HEAD/media/clip-sizes.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Contrast-and-Texture/releases/download/v1.1.0/Contrast-and-Texture-1.1.0.zip"
+          "https://github.com/anthonyreimche/Contrast-and-Texture/releases/download/v1.1.1/Contrast-and-Texture-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6670,7 +6711,11 @@
         "sequence",
         "batch"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@main/media/clip-blend.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@main/media/panel.webp"
+      ],
       "groups": [
         "match"
       ],
@@ -6678,12 +6723,13 @@
         "anthonyreimche/Batch-Consistency",
         "anthonyreimche/Library"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@HEAD/media/clip-blend.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Keyframes/releases/download/v1.1.0/Keyframes-1.1.0.zip"
+          "https://github.com/anthonyreimche/Keyframes/releases/download/v1.1.1/Keyframes-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6721,7 +6767,11 @@
         "library",
         "metadata"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@main/media/clip-filter.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@main/media/panel.webp"
+      ],
       "groups": [
         "keywords"
       ],
@@ -6730,12 +6780,13 @@
         "anthonyreimche/AI-Keywords",
         "anthonyreimche/People"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@HEAD/media/clip-filter.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Keywords/releases/download/v1.1.0/Keywords-1.1.0.zip"
+          "https://github.com/anthonyreimche/Keywords/releases/download/v1.1.1/Keywords-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6777,7 +6828,11 @@
         "depth mask",
         "mask"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@main/media/clip-depth.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "blur"
@@ -6785,12 +6840,13 @@
       "worksWith": [
         "anthonyreimche/Masking"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@HEAD/media/clip-depth.webp",
       "latest": {
-        "version": "1.4.1",
-        "tag": "v1.4.1",
+        "version": "1.4.2",
+        "tag": "v1.4.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.4.1/Lens-Blur-1.4.1.zip"
+          "https://github.com/anthonyreimche/Lens-Blur/releases/download/v1.4.2/Lens-Blur-1.4.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6953,7 +7009,11 @@
         "edited",
         "recent"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@main/media/clip-stars-and-label.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -6961,12 +7021,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Calendar"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@HEAD/media/clip-stars-and-label.webp",
       "latest": {
-        "version": "1.4.0",
-        "tag": "v1.4.0",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.4.0/Library-Filters-1.4.0.zip"
+          "https://github.com/anthonyreimche/Library-Filters/releases/download/v1.4.1/Library-Filters-1.4.1.zip"
         ],
         "minAppVersion": "3.2.12"
       },
@@ -7619,7 +7680,9 @@
         "keywords",
         "portrait"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/People@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "keywords"
@@ -7628,12 +7691,13 @@
         "anthonyreimche/Hierarchical-Keywording",
         "anthonyreimche/Keywords"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/People@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/People/releases/download/v1.3.0/People-1.3.0.zip"
+          "https://github.com/anthonyreimche/People/releases/download/v1.3.1/People-1.3.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -7734,7 +7798,9 @@
         "liquify",
         "face landmarks"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Portrait-Tools@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "retouch"
@@ -7744,12 +7810,13 @@
         "anthonyreimche/Heal",
         "anthonyreimche/Skin-Tone-Brush"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Portrait-Tools@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Portrait-Tools/releases/download/v1.0.0/Portrait-Tools-1.0.0.zip"
+          "https://github.com/anthonyreimche/Portrait-Tools/releases/download/v1.0.1/Portrait-Tools-1.0.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8217,7 +8284,11 @@
         "portrait",
         "selection"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@main/media/clip-fence.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "select"
@@ -8225,12 +8296,13 @@
       "worksWith": [
         "anthonyreimche/Masking"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@HEAD/media/clip-fence.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Select-Background/releases/download/v1.1.1/Select-Background-1.1.1.zip"
+          "https://github.com/anthonyreimche/Select-Background/releases/download/v1.1.2/Select-Background-1.1.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8267,7 +8339,11 @@
         "portrait",
         "selection"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@main/media/clip-bird.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "select"
@@ -8275,12 +8351,13 @@
       "worksWith": [
         "anthonyreimche/Masking"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@HEAD/media/clip-bird.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Select-Subject/releases/download/v1.1.1/Select-Subject-1.1.1.zip"
+          "https://github.com/anthonyreimche/Select-Subject/releases/download/v1.1.2/Select-Subject-1.1.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8425,17 +8502,22 @@
         "local contrast",
         "texture"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@main/media/clip-amount.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@main/media/panel.webp"
+      ],
       "groups": [
         "sharpness"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@HEAD/media/clip-amount.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Sharpen-Microcontrast/releases/download/v1.1.0/Sharpen-Microcontrast-1.1.0.zip"
+          "https://github.com/anthonyreimche/Sharpen-Microcontrast/releases/download/v1.1.1/Sharpen-Microcontrast-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8534,18 +8616,23 @@
         "landscape",
         "segmentation"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@main/media/clip-new-sky.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "overlay"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@HEAD/media/clip-new-sky.webp",
       "latest": {
-        "version": "1.1.4",
-        "tag": "v1.1.4",
+        "version": "1.1.5",
+        "tag": "v1.1.5",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.1.4/Sky-Replacement-1.1.4.zip"
+          "https://github.com/anthonyreimche/Sky-Replacement/releases/download/v1.1.5/Sky-Replacement-1.1.5.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -9325,19 +9412,24 @@
         "resolution",
         "ai"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@main/media/clip-heron.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@main/media/panel.webp"
+      ],
       "ai": "local",
       "groups": [
         "sharpness",
         "print"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@HEAD/media/clip-heron.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Upscale/releases/download/v1.0.0/Upscale-1.0.0.zip"
+          "https://github.com/anthonyreimche/Upscale/releases/download/v1.0.1/Upscale-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
