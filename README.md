@@ -335,8 +335,9 @@ The builder also copies, from the default branch's `safelight.json`:
 - `keywords`: searched by the store (at most 20, each up to 40 characters);
 - `screenshots`: https URLs or repo-relative paths of at most 2048 characters,
   shown on the detail page (at most 6). The manifest `icon` follows the same
-  rules. jsDelivr serves repo-relative screenshots from the default branch
-  and caches them for up to a week, so give a changed screenshot a new file name;
+  rules. jsDelivr serves repo-relative pictures from the default branch, so a
+  new one needs no release, and caches them for up to a week, so give a changed
+  one a new file name;
 - `worksWith`: `"owner/repo"` extensions it pairs well with (at most 6). The
   link shows on this extension's page, and on the other extension's page too
   when this one is verified;

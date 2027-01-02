@@ -324,15 +324,17 @@ export function cleanKeywords(manifest) {
 }
 
 /** An image URL for the registry: https only. An https URL is kept as it is,
- *  on any host; a repo-relative path goes to jsDelivr. Absolute paths, `..`,
- *  other schemes and anything over LIMITS.assetUrl characters are refused, so
- *  a manifest can't make every app download a huge URL from registry.json. */
+ *  on any host; a repo-relative path goes to jsDelivr, at the default branch
+ *  (`@HEAD`): without a version jsDelivr serves the newest release, where a
+ *  picture added since isn't yet. Absolute paths, `..`, other schemes and
+ *  anything over LIMITS.assetUrl characters are refused, so a manifest can't
+ *  make every app download a huge URL from registry.json. */
 export function resolveAssetUrl(repo, value) {
   const v = typeof value === "string" ? value.trim() : "";
   if (v.length > LIMITS.assetUrl) return null;
   if (/^https:\/\//i.test(v)) return v;
   if (!v || v.startsWith("/") || v.includes("..") || /^[a-z][a-z0-9+.-]*:/i.test(v)) return null;
-  return `https://cdn.jsdelivr.net/gh/${repo}/${v.replace(/^\.?\//, "")}`;
+  return `https://cdn.jsdelivr.net/gh/${repo}@HEAD/${v.replace(/^\.?\//, "")}`;
 }
 
 export function cleanScreenshots(repo, manifest) {
