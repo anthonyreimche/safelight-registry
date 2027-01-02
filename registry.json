@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:48:35.142Z",
+  "generatedAt": "2027-01-02T02:49:08.363Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -3131,7 +3131,7 @@
     },
     {
       "fullName": "anthonyreimche/AI-Keywords",
-      "description": "Suggests keywords for your photos, and finds photos when you…",
+      "description": "Suggests keywords, and finds photos when you describe them",
       "stars": 0,
       "createdAt": "2027-01-02T02:38:09Z",
       "updatedAt": "2027-01-02T02:40:01Z",
@@ -3170,7 +3170,9 @@
         "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/panel.png"
       ],
       "ai": "local",
-      "groups": [],
+      "groups": [
+        "keywords"
+      ],
       "worksWith": [
         "anthonyreimche/Advanced-Library-Sort",
         "anthonyreimche/Hierarchical-Keywording",
