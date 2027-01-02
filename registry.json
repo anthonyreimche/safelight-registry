@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T01:20:06.083Z",
+  "generatedAt": "2027-01-02T01:58:30.445Z",
   "topic": "safelight-extension",
   "count": 181,
   "categories": [
@@ -285,7 +285,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Lens Correction",
@@ -325,7 +325,7 @@
         {"version":"1.3.1","tag":"v1.3.1","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.3.1/Lens-Correction-1.3.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.2.5","tag":"v1.2.5","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.2.5/Lens-Correction-1.2.5.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 437
+      "downloads": 438
     },
     {
       "fullName": "digicrea/osp-rclip-bridge",
@@ -518,7 +518,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/3rd-Party-Preset-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/3rd-Party-Preset-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "3rd-Party Preset Tools",
@@ -572,7 +572,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced Denoise",
@@ -607,7 +607,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.2.0/Advanced-Denoise-Tools-1.2.0.zip"],"minAppVersion":"3.2.0"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.1.3/Advanced-Denoise-Tools-1.1.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 375
+      "downloads": 376
     },
     {
       "fullName": "anthonyreimche/Advanced-Exif-Tools",
@@ -623,7 +623,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced EXIF Tools",
@@ -679,7 +679,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Library-Sort@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced Library Sort",
@@ -719,7 +719,7 @@
         {"version":"1.3.0","tag":"v1.3.0","zips":["https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.3.0/Advanced-Library-Sort-1.3.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.1.3/Advanced-Library-Sort-1.1.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 225
+      "downloads": 226
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -734,7 +734,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced Rendering",
@@ -776,7 +776,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Batch Tools",
@@ -824,7 +824,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Black & White",
@@ -880,7 +880,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Collections",
@@ -938,7 +938,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Correction",
@@ -989,7 +989,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Equalizer",
@@ -1043,7 +1043,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Harmony",
@@ -1099,7 +1099,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Mapping",
@@ -1150,7 +1150,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Continuous 2D Colour Editor",
@@ -1204,7 +1204,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Contrast Equalizer",
@@ -1253,7 +1253,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Custom Cursors",
@@ -1302,7 +1302,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Input-Styling@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Input Styling",
@@ -1361,7 +1361,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Darkroom Amber",
@@ -1400,7 +1400,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Duplicate Photo Detector",
@@ -1453,7 +1453,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Filmstrip",
@@ -1504,7 +1504,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Graphite",
@@ -1542,7 +1542,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "HDR Editing",
@@ -1597,7 +1597,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Hierarchical-Keywording@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Hierarchical-Keywording@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Hierarchical Keywording",
@@ -1655,7 +1655,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Comparison-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Comparison-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Image Comparison",
@@ -1707,7 +1707,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Image-Warp@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Image Warp",
@@ -1763,7 +1763,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Ivory",
@@ -1799,7 +1799,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Library Groups",
@@ -1863,7 +1863,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Moire-Reduction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Moire-Reduction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Moiré Reduction",
@@ -1917,7 +1917,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Panel Toggle",
@@ -1969,7 +1969,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Red-Eye-Correction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Red-Eye-Correction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Red Eye Correction",
@@ -2012,7 +2012,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Vectorscope",
@@ -2065,7 +2065,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Slate",
@@ -2103,7 +2103,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Solarized Themes",
@@ -2142,7 +2142,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Speed-Edit@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Speed-Edit@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Speed Edit",
@@ -2196,7 +2196,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Spektrafilm Support",
@@ -2245,7 +2245,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Virtual Copies",
@@ -2296,7 +2296,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Web-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Web-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Web Tools",
@@ -2344,7 +2344,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/XMP-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/XMP-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "XMP Tools",
@@ -2756,7 +2756,7 @@
         "minAppVersion": "2.6.0"
       },
       "older": [],
-      "downloads": 26
+      "downloads": 27
     },
     {
       "fullName": "OPGERUIMD97/safelight-watermark",
@@ -2810,7 +2810,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/3D-Colorimetric-Film@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/3D-Colorimetric-Film@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "3D Colorimetric Film",
@@ -2862,7 +2862,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Accessibility",
@@ -2913,7 +2913,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Action Recorder",
@@ -2970,7 +2970,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced Exposure",
@@ -3031,7 +3031,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Advanced Layouts",
@@ -3084,7 +3084,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Denoise@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "AI Denoise",
@@ -3135,7 +3135,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Select@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "AI Select",
@@ -3189,7 +3189,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Astrophotography",
@@ -3251,7 +3251,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Base-Curve@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Base-Curve@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Base Curve",
@@ -3303,7 +3303,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Basic",
@@ -3360,7 +3360,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Batch Consistency",
@@ -3418,7 +3418,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Blur-Reduction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Blur-Reduction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Blur Reduction",
@@ -3472,7 +3472,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Blurs@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Blurs@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Blurs",
@@ -3524,7 +3524,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Burst Detection",
@@ -3579,7 +3579,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Calendar",
@@ -3634,7 +3634,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Capture Sharpening",
@@ -3684,7 +3684,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Card Ingest",
@@ -3730,7 +3730,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.1.0/Card-Ingest-1.1.0.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.0.0/Card-Ingest-1.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 16
+      "downloads": 17
     },
     {
       "fullName": "anthonyreimche/Catalogue-Import",
@@ -3745,7 +3745,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Catalogue-Import@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Catalogue-Import@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Catalogue Import",
@@ -3812,7 +3812,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Channel Mixer",
@@ -3863,7 +3863,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Clipping-Warning@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Clipping-Warning@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Clipping Warning",
@@ -3915,7 +3915,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Grading",
@@ -3969,7 +3969,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colorise",
@@ -4023,7 +4023,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Look Up Table",
@@ -4080,7 +4080,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Pull@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Pull@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Pull",
@@ -4132,7 +4132,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Colour Zones",
@@ -4186,7 +4186,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Composite@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Composite",
@@ -4236,7 +4236,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-and-Texture@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Contrast & Texture",
@@ -4289,7 +4289,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Control Points",
@@ -4338,7 +4338,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Crop & Straighten",
@@ -4393,7 +4393,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Demosaic@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Demosaic@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Demosaic",
@@ -4447,7 +4447,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Detail",
@@ -4501,7 +4501,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Develop@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Develop@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Develop",
@@ -4554,7 +4554,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Developer-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Developer-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Developer Tools",
@@ -4607,7 +4607,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/DNG-Decoder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/DNG-Decoder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "DNG Decoder",
@@ -4652,7 +4652,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Dodge & Burn",
@@ -4704,7 +4704,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Edit",
@@ -4754,7 +4754,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Effects",
@@ -4804,7 +4804,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Enlarger@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Enlarger@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Enlarger",
@@ -4858,7 +4858,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Export",
@@ -4915,7 +4915,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Export Recipes",
@@ -4973,7 +4973,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Exposure-Histogram@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Exposure-Histogram@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Exposure Histogram",
@@ -5024,7 +5024,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/External-Editor@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/External-Editor@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "External Editor",
@@ -5077,7 +5077,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Fill Edges",
@@ -5132,7 +5132,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Look@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Look@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Film Look",
@@ -5186,7 +5186,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Negative@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Negative@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Film Negative",
@@ -5245,7 +5245,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Flat-Field-and-Dark-Frame@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Flat-Field-and-Dark-Frame@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Flat Field & Dark Frame",
@@ -5303,7 +5303,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Focus Mask",
@@ -5357,7 +5357,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Folders",
@@ -5408,7 +5408,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Fuzzy Select",
@@ -5456,7 +5456,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Git-History@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Git-History@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Git History",
@@ -5510,7 +5510,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Glass",
@@ -5549,7 +5549,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glow@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glow@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Glow",
@@ -5601,7 +5601,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/GMIC@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/GMIC@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "G'MIC",
@@ -5638,7 +5638,7 @@
         {"version":"2.0.1","tag":"v2.0.1","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.0.1/GMIC-2.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"2.0.0","tag":"v2.0.0","zips":["https://github.com/anthonyreimche/GMIC/releases/download/v2.0.0/GMIC-2.0.0.zip"],"minAppVersion":"3.2.6"}
       ],
-      "downloads": 52
+      "downloads": 53
     },
     {
       "fullName": "anthonyreimche/GPS-Track",
@@ -5653,7 +5653,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/GPS-Track@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/GPS-Track@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "GPS Track",
@@ -5704,7 +5704,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Graduated Density",
@@ -5757,7 +5757,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Heal",
@@ -5810,7 +5810,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HEIC-Decoder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HEIC-Decoder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "HEIC Decoder",
@@ -5857,7 +5857,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "High Pass Sharpen",
@@ -5906,7 +5906,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Highlight-Inspection@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Highlight-Inspection@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Highlight Inspection",
@@ -5957,7 +5957,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Histogram",
@@ -6007,7 +6007,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/History@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/History@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "History",
@@ -6060,7 +6060,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "HSL",
@@ -6113,7 +6113,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Immich-Web-Folders@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Immich-Web-Folders@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Immich Web Folders",
@@ -6168,7 +6168,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Impulse Noise Reduction",
@@ -6219,7 +6219,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Info@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Info@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Info",
@@ -6271,7 +6271,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Input Colour Profiles",
@@ -6324,7 +6324,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/JPG-Tone-Match@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/JPG-Tone-Match@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "JPG Tone Match",
@@ -6375,7 +6375,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keyframes@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Keyframes",
@@ -6430,7 +6430,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Keywords@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Keywords",
@@ -6483,7 +6483,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Blur@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Lens Blur",
@@ -6539,7 +6539,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Profile-Maker@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Profile-Maker@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Lens Profile Maker",
@@ -6592,7 +6592,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Library",
@@ -6651,7 +6651,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Filters@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Library Filters",
@@ -6710,7 +6710,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/LibRaw-Decoder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/LibRaw-Decoder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "LibRaw Decoder",
@@ -6764,7 +6764,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Local-Contrast@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Local-Contrast@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Local Contrast",
@@ -6817,7 +6817,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "LUT Tools",
@@ -6874,7 +6874,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Magnifier Loupe",
@@ -6927,7 +6927,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Map",
@@ -6979,7 +6979,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Masking",
@@ -7040,7 +7040,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Netpbm-Decoder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Netpbm-Decoder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Netpbm Decoder",
@@ -7087,7 +7087,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Offline-Copies@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Offline-Copies@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Offline Copies",
@@ -7140,7 +7140,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Paint Layers",
@@ -7197,7 +7197,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Switches@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Switches@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Panel Switches",
@@ -7251,7 +7251,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Parametric-Tone-Mappers@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Parametric-Tone-Mappers@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Parametric Tone Mappers",
@@ -7303,7 +7303,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/People@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/People@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "People",
@@ -7358,7 +7358,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Pixel-Shift-Merge@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Pixel-Shift-Merge@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Pixel Shift Merge",
@@ -7414,7 +7414,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Portrait-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Portrait-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Portrait Tools",
@@ -7472,7 +7472,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Presets",
@@ -7526,7 +7526,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Pyramid-Local-Contrast@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Pyramid-Local-Contrast@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Pyramid Local Contrast",
@@ -7580,7 +7580,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "RAW Denoise",
@@ -7632,7 +7632,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Reference View",
@@ -7683,7 +7683,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Relight@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Relight@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Relight",
@@ -7739,7 +7739,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Retinex",
@@ -7791,7 +7791,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Saturation & Density",
@@ -7843,7 +7843,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Saturation Curve",
@@ -7893,7 +7893,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Background@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Select Background",
@@ -7943,7 +7943,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Select-Subject@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Select Subject",
@@ -7994,7 +7994,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sessions@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sessions@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Sessions",
@@ -8049,7 +8049,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Sharpen Edges",
@@ -8101,7 +8101,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Microcontrast@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Sharpen Microcontrast",
@@ -8150,7 +8150,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Skin-Tone-Brush@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Skin-Tone-Brush@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Skin Tone Brush",
@@ -8207,7 +8207,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sky-Replacement@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Sky Replacement",
@@ -8261,7 +8261,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Slideshow@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Slideshow@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Slideshow",
@@ -8322,7 +8322,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Snapshots",
@@ -8372,7 +8372,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Social-Export@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Social-Export@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Social Export",
@@ -8425,7 +8425,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Soft Proofing",
@@ -8484,7 +8484,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Stacking Tools",
@@ -8544,7 +8544,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Studio-Collab@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Studio-Collab@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Studio Collab",
@@ -8608,7 +8608,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Terminal@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Terminal@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Terminal",
@@ -8667,7 +8667,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Texture-Brushes@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Texture-Brushes@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Texture Brushes",
@@ -8715,7 +8715,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/TIFF-Decoder@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/TIFF-Decoder@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "TIFF Decoder",
@@ -8763,7 +8763,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Tone Curve",
@@ -8815,7 +8815,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Equalizer@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Equalizer@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Tone Equalizer",
@@ -8871,7 +8871,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Levels@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Levels@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Tone Levels",
@@ -8923,7 +8923,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Transform",
@@ -8979,7 +8979,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Upscale@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Upscale",
@@ -9033,7 +9033,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "USM and RL Sharpening",
@@ -9083,7 +9083,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Video-Clips@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Video-Clips@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Video Clips",
@@ -9144,7 +9144,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Wavelet Decompose",
@@ -9196,7 +9196,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Weighted Colour",
@@ -9244,7 +9244,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Welcome Animations",
@@ -9278,7 +9278,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 2
+      "downloads": 3
     },
     {
       "fullName": "anthonyreimche/White-Balance",
@@ -9294,7 +9294,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "White Balance",
@@ -9350,7 +9350,7 @@
       ],
       "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
       "thumbnail": {
-        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Zones@main/media/icon.jpg",
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/Zones@main/media/icon-2.jpg",
         "custom": true
       },
       "name": "Zones",
