@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:12:00.366Z",
+  "generatedAt": "2027-01-02T07:20:03.945Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -592,17 +592,22 @@
         "wavelet",
         "nlm"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@main/media/clip-methods.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "noise"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Denoise-Tools@HEAD/media/clip-methods.webp",
       "latest": {
-        "version": "1.4.0",
-        "tag": "v1.4.0",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.4.0/Advanced-Denoise-Tools-1.4.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Denoise-Tools/releases/download/v1.4.1/Advanced-Denoise-Tools-1.4.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -650,17 +655,22 @@
         "copyright",
         "keywords"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@main/media/clip-rename.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "details"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exif-Tools@HEAD/media/clip-rename.webp",
       "latest": {
-        "version": "1.5.0",
-        "tag": "v1.5.0",
+        "version": "1.5.1",
+        "tag": "v1.5.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Exif-Tools/releases/download/v1.5.0/Advanced-Exif-Tools-1.5.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Exif-Tools/releases/download/v1.5.1/Advanced-Exif-Tools-1.5.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -830,7 +840,7 @@
         {"version":"1.4.3","tag":"v1.4.3","zips":["https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.3/Batch-Tools-1.4.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.4.1","tag":"v1.4.1","zips":["https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.1/Batch-Tools-1.4.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 157
+      "downloads": 158
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
@@ -1277,17 +1287,22 @@
         "denoise",
         "equalizer"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@main/media/clip-curve.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@main/media/panel.webp"
+      ],
       "groups": [
         "contrast"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Contrast-Equalizer@HEAD/media/clip-curve.webp",
       "latest": {
-        "version": "2.4.0",
-        "tag": "v2.4.0",
+        "version": "2.4.1",
+        "tag": "v2.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.4.0/Contrast-Equalizer-2.4.0.zip"
+          "https://github.com/anthonyreimche/Contrast-Equalizer/releases/download/v2.4.1/Contrast-Equalizer-2.4.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1649,17 +1664,22 @@
         "rec2020",
         "webgpu"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@main/media/clip-visualize.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@main/media/panel.webp"
+      ],
       "groups": [
         "exposure"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/HDR-Editing@HEAD/media/clip-visualize.webp",
       "latest": {
-        "version": "1.2.1",
-        "tag": "v1.2.1",
+        "version": "1.2.2",
+        "tag": "v1.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/HDR-Editing/releases/download/v1.2.1/HDR-Editing-1.2.1.zip"
+          "https://github.com/anthonyreimche/HDR-Editing/releases/download/v1.2.2/HDR-Editing-1.2.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1990,17 +2010,21 @@
         "brush",
         "mask"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Moire-Reduction@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Moire-Reduction@main/media/panel.webp"
+      ],
       "groups": [
         "lens"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Moire-Reduction@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Moire-Reduction/releases/download/v1.2.0/Moire-Reduction-1.2.0.zip"
+          "https://github.com/anthonyreimche/Moire-Reduction/releases/download/v1.2.1/Moire-Reduction-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2091,17 +2115,20 @@
       ],
       "type": "panel",
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Red-Eye-Correction@main/media/panel.webp"
+      ],
       "groups": [
         "retouch"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Red-Eye-Correction@HEAD/media/panel.webp",
       "latest": {
-        "version": "2.3.1",
-        "tag": "v2.3.1",
+        "version": "2.3.2",
+        "tag": "v2.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Red-Eye-Correction/releases/download/v2.3.1/Red-Eye-Correction-2.3.1.zip"
+          "https://github.com/anthonyreimche/Red-Eye-Correction/releases/download/v2.3.2/Red-Eye-Correction-2.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2423,7 +2450,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.1.0/Virtual-Copies-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.0.1/Virtual-Copies-1.0.1.zip"],"minAppVersion":"2.4.5"}
       ],
-      "downloads": 191
+      "downloads": 193
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
@@ -2474,7 +2501,7 @@
         {"version":"0.2.2","tag":"v0.2.2","zips":["https://github.com/anthonyreimche/Web-Tools/releases/download/v0.2.2/Web-Tools-0.2.2.zip"],"minAppVersion":"3.2.5"},
         {"version":"0.2.1","tag":"v0.2.1","zips":["https://github.com/anthonyreimche/Web-Tools/releases/download/v0.2.1/Web-Tools-0.2.1.zip"],"minAppVersion":"2.4.4"}
       ],
-      "downloads": 131
+      "downloads": 133
     },
     {
       "fullName": "anthonyreimche/XMP-Tools",
@@ -3092,7 +3119,11 @@
         "auto tone",
         "export"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@main/media/clip-play.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@main/media/panel.webp"
+      ],
       "groups": [],
       "worksWith": [
         "anthonyreimche/Batch-Tools",
@@ -3100,12 +3131,13 @@
         "anthonyreimche/Presets",
         "anthonyreimche/Terminal"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Action-Recorder@HEAD/media/clip-play.webp",
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Action-Recorder/releases/download/v1.0.2/Action-Recorder-1.0.2.zip"
+          "https://github.com/anthonyreimche/Action-Recorder/releases/download/v1.0.3/Action-Recorder-1.0.3.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -3210,17 +3242,22 @@
         "panels",
         "arrangement"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@main/media/panel.webp"
+      ],
       "groups": [
         "workspace"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Layouts@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.2.0/Advanced-Layouts-1.2.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Layouts/releases/download/v1.2.1/Advanced-Layouts-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3919,17 +3956,22 @@
         "raw",
         "sharpen"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@main/media/clip-mask.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@main/media/panel.webp"
+      ],
       "groups": [
         "sharpness"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Capture-Sharpening@HEAD/media/clip-mask.webp",
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Capture-Sharpening/releases/download/v1.3.1/Capture-Sharpening-1.3.1.zip"
+          "https://github.com/anthonyreimche/Capture-Sharpening/releases/download/v1.3.2/Capture-Sharpening-1.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4741,12 +4783,16 @@
         "decoder",
         "raw"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Demosaic@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Demosaic@main/media/panel.webp"
+      ],
       "groups": [
         "lens",
         "decoders"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Demosaic@HEAD/media/panel.webp",
       "latest": {
         "version": "1.1.0",
         "tag": "v1.1.0",
@@ -5241,7 +5287,11 @@
         "sharpening",
         "preset"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@main/media/clip-folder.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@main/media/panel.webp"
+      ],
       "groups": [
         "files"
       ],
@@ -5249,12 +5299,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Export-Recipes"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export@HEAD/media/clip-folder.webp",
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Export/releases/download/v1.3.1/Export-1.3.1.zip"
+          "https://github.com/anthonyreimche/Export/releases/download/v1.3.2/Export-1.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5327,7 +5378,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.1.0/Export-Recipes-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.0.0/Export-Recipes-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 29
+      "downloads": 31
     },
     {
       "fullName": "anthonyreimche/Exposure-Histogram",
@@ -5595,17 +5646,20 @@
         "black and white",
         "darkroom print"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Negative@main/media/panel.webp"
+      ],
       "groups": [
         "film"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Negative@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Film-Negative/releases/download/v1.2.0/Film-Negative-1.2.0.zip"
+          "https://github.com/anthonyreimche/Film-Negative/releases/download/v1.2.1/Film-Negative-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5652,19 +5706,23 @@
         "dust",
         "astrophotography"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Flat-Field-and-Dark-Frame@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Flat-Field-and-Dark-Frame@main/media/panel.webp"
+      ],
       "groups": [
         "lens"
       ],
       "worksWith": [
         "anthonyreimche/Astrophotography"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Flat-Field-and-Dark-Frame@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Flat-Field-and-Dark-Frame/releases/download/v1.2.0/Flat-Field-and-Dark-Frame-1.2.0.zip"
+          "https://github.com/anthonyreimche/Flat-Field-and-Dark-Frame/releases/download/v1.2.1/Flat-Field-and-Dark-Frame-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5819,19 +5877,24 @@
         "magic wand",
         "selection"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@main/media/clip-pod.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@main/media/panel.webp"
+      ],
       "groups": [
         "select"
       ],
       "worksWith": [
         "anthonyreimche/Masking"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fuzzy-Select@HEAD/media/clip-pod.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Fuzzy-Select/releases/download/v1.1.0/Fuzzy-Select-1.1.0.zip"
+          "https://github.com/anthonyreimche/Fuzzy-Select/releases/download/v1.1.1/Fuzzy-Select-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5941,7 +6004,7 @@
         "minAppVersion": "3.2.3"
       },
       "older": [],
-      "downloads": 20
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Glow",
@@ -6256,17 +6319,21 @@
         "decoder",
         "libheif"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HEIC-Decoder@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HEIC-Decoder@main/media/panel.webp"
+      ],
       "groups": [
         "decoders"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/HEIC-Decoder@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/HEIC-Decoder/releases/download/v1.0.0/HEIC-Decoder-1.0.0.zip"
+          "https://github.com/anthonyreimche/HEIC-Decoder/releases/download/v1.0.1/HEIC-Decoder-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -6642,17 +6709,22 @@
         "denoise",
         "cleanup"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@main/media/clip-hot-pixels.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@main/media/panel.webp"
+      ],
       "groups": [
         "noise"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Impulse-Noise-Reduction@HEAD/media/clip-hot-pixels.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Impulse-Noise-Reduction/releases/download/v1.2.0/Impulse-Noise-Reduction-1.2.0.zip"
+          "https://github.com/anthonyreimche/Impulse-Noise-Reduction/releases/download/v1.2.1/Impulse-Noise-Reduction-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6771,7 +6843,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.1/Input-Colour-Profiles-1.0.1.zip"],"minAppVersion":"3.2.4"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.0/Input-Colour-Profiles-1.0.0.zip"],"minAppVersion":"3.2.3"}
       ],
-      "downloads": 33
+      "downloads": 34
     },
     {
       "fullName": "anthonyreimche/JPG-Tone-Match",
@@ -7037,13 +7109,16 @@
         "lensfun",
         "lens correction"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Profile-Maker@main/media/panel.webp"
+      ],
       "groups": [
         "lens"
       ],
       "worksWith": [
         "anthonyreimche/Lens-Correction"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Profile-Maker@HEAD/media/panel.webp",
       "latest": {
         "version": "1.0.0",
         "tag": "v1.0.0",
@@ -7221,17 +7296,21 @@
         "rw2",
         "pef"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/LibRaw-Decoder@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/LibRaw-Decoder@main/media/panel.webp"
+      ],
       "groups": [
         "decoders"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/LibRaw-Decoder@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.1.1/LibRaw-Decoder-1.1.1.zip"
+          "https://github.com/anthonyreimche/LibRaw-Decoder/releases/download/v1.1.2/LibRaw-Decoder-1.1.2.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -7324,7 +7403,11 @@
         "colour grading",
         "export lut"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@main/media/clip-hover.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "grade",
         "filters",
@@ -7333,12 +7416,13 @@
       "worksWith": [
         "anthonyreimche/Video-Clips"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/LUT-Tools@HEAD/media/clip-hover.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/LUT-Tools/releases/download/v1.1.1/LUT-Tools-1.1.1.zip"
+          "https://github.com/anthonyreimche/LUT-Tools/releases/download/v1.1.2/LUT-Tools-1.1.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -7436,19 +7520,24 @@
         "location",
         "module"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@main/media/clip-place.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@main/media/panel.webp"
+      ],
       "groups": [
         "places"
       ],
       "worksWith": [
         "anthonyreimche/GPS-Track"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Map@HEAD/media/clip-place.webp",
       "latest": {
-        "version": "2.2.0",
-        "tag": "v2.2.0",
+        "version": "2.2.1",
+        "tag": "v2.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Map/releases/download/v2.2.0/Map-2.2.0.zip"
+          "https://github.com/anthonyreimche/Map/releases/download/v2.2.1/Map-2.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -7555,17 +7644,21 @@
         "pnm",
         "decoder"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Netpbm-Decoder@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Netpbm-Decoder@main/media/panel.webp"
+      ],
       "groups": [
         "decoders"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Netpbm-Decoder@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Netpbm-Decoder/releases/download/v1.0.0/Netpbm-Decoder-1.0.0.zip"
+          "https://github.com/anthonyreimche/Netpbm-Decoder/releases/download/v1.0.1/Netpbm-Decoder-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -7687,7 +7780,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.1.0/Paint-Layers-1.1.0.zip"],"minAppVersion":"3.2.5"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.0.0/Paint-Layers-1.0.0.zip"],"minAppVersion":"3.2.1"}
       ],
-      "downloads": 54
+      "downloads": 55
     },
     {
       "fullName": "anthonyreimche/Panel-Switches",
@@ -7897,19 +7990,23 @@
         "decoder",
         "raw"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Pixel-Shift-Merge@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Pixel-Shift-Merge@main/media/panel.webp"
+      ],
       "groups": [
         "lens",
         "decoders",
         "merge"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Pixel-Shift-Merge@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Pixel-Shift-Merge/releases/download/v1.1.0/Pixel-Shift-Merge-1.1.0.zip"
+          "https://github.com/anthonyreimche/Pixel-Shift-Merge/releases/download/v1.1.1/Pixel-Shift-Merge-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8204,7 +8301,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.1/Reference-View-1.0.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.0/Reference-View-1.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 21
+      "downloads": 22
     },
     {
       "fullName": "anthonyreimche/Relight",
@@ -8292,17 +8389,22 @@
         "local contrast",
         "transmission"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@main/media/clip-fog.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@main/media/panel.webp"
+      ],
       "groups": [
         "contrast"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Retinex@HEAD/media/clip-fog.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Retinex/releases/download/v1.2.0/Retinex-1.2.0.zip"
+          "https://github.com/anthonyreimche/Retinex/releases/download/v1.2.1/Retinex-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8344,17 +8446,22 @@
         "jzazbz",
         "colour slices"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@main/media/clip-sunset.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@main/media/panel.webp"
+      ],
       "groups": [
         "grade"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-and-Density@HEAD/media/clip-sunset.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Saturation-and-Density/releases/download/v1.2.0/Saturation-and-Density-1.2.0.zip"
+          "https://github.com/anthonyreimche/Saturation-and-Density/releases/download/v1.2.1/Saturation-and-Density-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8396,17 +8503,22 @@
         "hue vs sat",
         "lab"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@main/media/clip-grass.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Saturation-Curve@HEAD/media/clip-grass.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Saturation-Curve/releases/download/v1.2.0/Saturation-Curve-1.2.0.zip"
+          "https://github.com/anthonyreimche/Saturation-Curve/releases/download/v1.2.1/Saturation-Curve-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8612,11 +8724,16 @@
         "lab",
         "display-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@main/media/clip-amount.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@main/media/panel.webp"
+      ],
       "groups": [
         "sharpness"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Sharpen-Edges@HEAD/media/clip-amount.webp",
       "latest": {
         "version": "1.1.0",
         "tag": "v1.1.0",
@@ -8956,17 +9073,20 @@
         "post",
         "alt text"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Social-Export@main/media/panel.webp"
+      ],
       "groups": [
         "share"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Social-Export@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Social-Export/releases/download/v1.0.1/Social-Export-1.0.1.zip"
+          "https://github.com/anthonyreimche/Social-Export/releases/download/v1.0.2/Social-Export-1.0.2.zip"
         ],
         "minAppVersion": "3.2.7"
       },
@@ -9100,7 +9220,7 @@
       "older": [
         {"version":"2.7.5","tag":"v2.7.5","zips":["https://github.com/anthonyreimche/Stacking-Tools/releases/download/v2.7.5/Stacking-Tools-2.7.5.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 17
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Studio-Collab",
@@ -9166,7 +9286,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.0.1/Studio-Collab-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.0.0/Studio-Collab-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 27
+      "downloads": 29
     },
     {
       "fullName": "anthonyreimche/Terminal",
@@ -9312,17 +9432,21 @@
         "16-bit",
         "decoder"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/TIFF-Decoder@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/TIFF-Decoder@main/media/panel.webp"
+      ],
       "groups": [
         "decoders"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/TIFF-Decoder@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/TIFF-Decoder/releases/download/v1.0.0/TIFF-Decoder-1.0.0.zip"
+          "https://github.com/anthonyreimche/TIFF-Decoder/releases/download/v1.0.1/TIFF-Decoder-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -9841,7 +9965,7 @@
         "minAppVersion": "3.2.11"
       },
       "older": [],
-      "downloads": 9
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Welcome-Animations",
@@ -9876,17 +10000,22 @@
         "start",
         "fun"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@main/media/clip-snow.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@main/media/panel.webp"
+      ],
       "groups": [
         "controls"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Welcome-Animations@HEAD/media/clip-snow.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Welcome-Animations/releases/download/v1.0.0/Welcome-Animations-1.0.0.zip"
+          "https://github.com/anthonyreimche/Welcome-Animations/releases/download/v1.0.1/Welcome-Animations-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
