@@ -273,13 +273,13 @@
     },
     {
       "repo": "anthonyreimche/Heal",
-      "version": "3.2.0",
-      "commit": "b8b0251cb4c2e66f92916840d119b7b7d6a0ed58"
+      "version": "3.3.0",
+      "commit": "b8ac073e98d20b4a9dadc60fe0ba2e360f06d7d3"
     },
     {
       "repo": "anthonyreimche/Masking",
-      "version": "3.6.1",
-      "commit": "c31d1ad5f6bec4a9692a93f087237c20658922e4"
+      "version": "3.7.0",
+      "commit": "fccb221fe3037651950273165104a768c53c60ff"
     },
     {
       "repo": "anthonyreimche/White-Balance",
@@ -453,8 +453,8 @@
     },
     {
       "repo": "anthonyreimche/Paint-Layers",
-      "version": "1.4.0",
-      "commit": "fcfecdc5c3cc5c1e3106411b81610648add51ff0"
+      "version": "1.5.0",
+      "commit": "1742fcd4eaff058bc79b8e09d119c9b16109c357"
     },
     {
       "repo": "anthonyreimche/Parametric-Tone-Mappers",
@@ -498,8 +498,8 @@
     },
     {
       "repo": "anthonyreimche/Skin-Tone-Brush",
-      "version": "1.2.0",
-      "commit": "e59133f9acc512209fbbc1298e4770c4d2cb9d50"
+      "version": "1.3.0",
+      "commit": "77ccf3796b71ca644a123556a26e990702b98ab6"
     },
     {
       "repo": "anthonyreimche/Tone-Equalizer",
@@ -793,8 +793,8 @@
     },
     {
       "repo": "anthonyreimche/Dodge-and-Burn",
-      "version": "1.1.0",
-      "commit": "d7ea1432935c5504e3b5c51b20653755ad3322c4"
+      "version": "1.2.0",
+      "commit": "b529a30ef693d28a0b1eb3735ca3f6c1cdcd1081"
     },
     {
       "repo": "anthonyreimche/Enlarger",
@@ -900,6 +900,11 @@
       "repo": "OPGERUIMD97/gmic-studio-bundle",
       "version": "0.6.22",
       "commit": "c4a9b975b3ef9703a28f70f9985a1257071703fe"
+    },
+    {
+      "repo": "anthonyreimche/Welcome-Animations",
+      "version": "1.0.0",
+      "commit": "06cfb08613bbc4f853c93c9a2139eeddd365d392"
     }
   ]
 }
