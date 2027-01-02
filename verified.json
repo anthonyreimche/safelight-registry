@@ -900,6 +900,11 @@
       "repo": "OPGERUIMD97/gmic-studio-bundle",
       "version": "0.6.22",
       "commit": "c4a9b975b3ef9703a28f70f9985a1257071703fe"
+    },
+    {
+      "repo": "anthonyreimche/Welcome-Animations",
+      "version": "1.0.0",
+      "commit": "06cfb08613bbc4f853c93c9a2139eeddd365d392"
     }
   ]
 }
