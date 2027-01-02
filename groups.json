@@ -483,7 +483,8 @@
       "extensions": [
         "anthonyreimche/Custom-Input-Styling",
         "anthonyreimche/Custom-Cursors",
-        "anthonyreimche/Accessibility"
+        "anthonyreimche/Accessibility",
+        "anthonyreimche/Welcome-Animations"
       ]
     }
   ]
