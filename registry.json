@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T05:07:36.280Z",
+  "generatedAt": "2027-01-02T05:33:53.909Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -725,7 +725,7 @@
         {"version":"1.3.0","tag":"v1.3.0","zips":["https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.3.0/Advanced-Library-Sort-1.3.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.1.3/Advanced-Library-Sort-1.1.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 232
+      "downloads": 233
     },
     {
       "fullName": "anthonyreimche/Advanced-Rendering",
@@ -939,7 +939,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Collections/releases/download/v1.0.3/Collections-1.0.3.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Collections/releases/download/v1.0.2/Collections-1.0.2.zip"],"minAppVersion":"2.5.1"}
       ],
-      "downloads": 223
+      "downloads": 226
     },
     {
       "fullName": "anthonyreimche/Colour-Correction",
@@ -971,17 +971,22 @@
         "saturation",
         "lab"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@main/media/clip-split-tone.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@main/media/panel.webp"
+      ],
       "groups": [
         "grade"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Correction@HEAD/media/clip-split-tone.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.3.0/Colour-Correction-1.3.0.zip"
+          "https://github.com/anthonyreimche/Colour-Correction/releases/download/v1.3.1/Colour-Correction-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1024,17 +1029,22 @@
         "lut",
         "ucs"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@main/media/clip-sea.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Equaliser@HEAD/media/clip-sea.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.3.0/Colour-Equaliser-1.3.0.zip"
+          "https://github.com/anthonyreimche/Colour-Equaliser/releases/download/v1.3.1/Colour-Equaliser-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1079,17 +1089,22 @@
         "grading",
         "ucs"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@main/media/clip-pull.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@main/media/panel.webp"
+      ],
       "groups": [
         "grade"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Harmonizer@HEAD/media/clip-pull.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.3.0/Colour-Harmonizer-1.3.0.zip"
+          "https://github.com/anthonyreimche/Colour-Harmonizer/releases/download/v1.3.1/Colour-Harmonizer-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1131,18 +1146,23 @@
         "look",
         "reinhard"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@main/media/clip-match.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@main/media/panel.webp"
+      ],
       "groups": [
         "accurate",
         "match"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Mapping@HEAD/media/clip-match.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.3.0/Colour-Mapping-1.3.0.zip"
+          "https://github.com/anthonyreimche/Colour-Mapping/releases/download/v1.3.1/Colour-Mapping-1.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1187,17 +1207,22 @@
         "2d",
         "colour wheel"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@main/media/clip-wall.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Continuous-2D-Color-Editor@HEAD/media/clip-wall.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.2.0/Continuous-2D-Color-Editor-1.2.0.zip"
+          "https://github.com/anthonyreimche/Continuous-2D-Color-Editor/releases/download/v1.2.1/Continuous-2D-Color-Editor-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1459,7 +1484,7 @@
       "older": [
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Duplicate-Photo-Detector/releases/download/v1.0.4/Duplicate-Photo-Detector-1.0.4.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 199
+      "downloads": 202
     },
     {
       "fullName": "anthonyreimche/Filmstrip",
@@ -1880,7 +1905,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Library-Groups/releases/download/v1.0.0/Library-Groups-1.0.0.zip"],"minAppVersion":"3.3.1"}
       ],
-      "downloads": 7
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Moire-Reduction",
@@ -3348,7 +3373,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 3
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Base-Curve",
@@ -3530,7 +3555,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.2/Batch-Consistency-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.0.0/Batch-Consistency-1.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 15
+      "downloads": 19
     },
     {
       "fullName": "anthonyreimche/Blur-Reduction",
@@ -3762,7 +3787,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 3
+      "downloads": 6
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
@@ -3879,7 +3904,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.1.0/Card-Ingest-1.1.0.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.0.0/Card-Ingest-1.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 17
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Catalogue-Import",
@@ -3948,7 +3973,7 @@
       "older": [
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.0/Catalogue-Import-1.1.0.zip"],"minAppVersion":"3.3.1"}
       ],
-      "downloads": 7
+      "downloads": 12
     },
     {
       "fullName": "anthonyreimche/Channel-Mixer",
@@ -3981,18 +4006,23 @@
         "b&w",
         "monochrome"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@main/media/clip-maple.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@main/media/panel.webp"
+      ],
       "groups": [
         "grade",
         "mono"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Channel-Mixer@HEAD/media/clip-maple.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Channel-Mixer/releases/download/v1.1.0/Channel-Mixer-1.1.0.zip"
+          "https://github.com/anthonyreimche/Channel-Mixer/releases/download/v1.1.1/Channel-Mixer-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4144,18 +4174,23 @@
         "lab",
         "creative"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@main/media/clip-tint.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@main/media/panel.webp"
+      ],
       "groups": [
         "grade",
         "mono"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colorise@HEAD/media/clip-tint.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colorise/releases/download/v1.2.0/Colorise-1.2.0.zip"
+          "https://github.com/anthonyreimche/Colorise/releases/download/v1.2.1/Colorise-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4202,17 +4237,22 @@
         "profile",
         "scene-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@main/media/clip-petals.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Look-Up-Table@HEAD/media/clip-petals.webp",
       "latest": {
-        "version": "2.2.1",
-        "tag": "v2.2.1",
+        "version": "2.2.2",
+        "tag": "v2.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.2.1/Colour-Look-Up-Table-2.2.1.zip"
+          "https://github.com/anthonyreimche/Colour-Look-Up-Table/releases/download/v2.2.2/Colour-Look-Up-Table-2.2.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4307,17 +4347,22 @@
         "curve",
         "lab"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@main/media/clip-sky.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Colour-Zones@HEAD/media/clip-sky.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.1.0/Colour-Zones-1.1.0.zip"
+          "https://github.com/anthonyreimche/Colour-Zones/releases/download/v1.1.1/Colour-Zones-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5250,7 +5295,7 @@
         "minAppVersion": "3.3.1"
       },
       "older": [],
-      "downloads": 6
+      "downloads": 9
     },
     {
       "fullName": "anthonyreimche/Fill-Edges",
@@ -5597,7 +5642,7 @@
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Folders/releases/download/v1.1.3/Folders-1.1.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Folders/releases/download/v1.1.1/Folders-1.1.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 623
+      "downloads": 626
     },
     {
       "fullName": "anthonyreimche/Fuzzy-Select",
@@ -5794,7 +5839,7 @@
         {"version":"1.0.6","tag":"v1.0.6","zips":["https://github.com/anthonyreimche/Glow/releases/download/v1.0.6/Glow-1.0.6.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Glow/releases/download/v1.0.3/Glow-1.0.3.zip"],"minAppVersion":"3.1.0"}
       ],
-      "downloads": 52
+      "downloads": 54
     },
     {
       "fullName": "anthonyreimche/GMIC",
@@ -5899,7 +5944,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/GPS-Track/releases/download/v1.0.2/GPS-Track-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/GPS-Track/releases/download/v1.0.1/GPS-Track-1.0.1.zip"],"minAppVersion":"3.0.1"}
       ],
-      "downloads": 25
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Graduated-Density",
@@ -6013,7 +6058,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.0/Heal-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.0.1/Heal-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 641
+      "downloads": 644
     },
     {
       "fullName": "anthonyreimche/HEIC-Decoder",
@@ -6382,7 +6427,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.1.0/Immich-Web-Folders-1.1.0.zip"],"minAppVersion":"3.2.5"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.0.0/Immich-Web-Folders-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 11
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Impulse-Noise-Reduction",
@@ -6871,7 +6916,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.1.0/Library-1.1.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Library/releases/download/v1.0.1/Library-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 692
+      "downloads": 695
     },
     {
       "fullName": "anthonyreimche/Library-Filters",
@@ -7153,7 +7198,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.0.1/Magnifier-Loupe-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.0.0/Magnifier-Loupe-1.0.0.zip"],"minAppVersion":"3.2.7"}
       ],
-      "downloads": 39
+      "downloads": 42
     },
     {
       "fullName": "anthonyreimche/Map",
