@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T00:02:14.555Z",
+  "generatedAt": "2027-01-02T00:52:22.488Z",
   "topic": "safelight-extension",
-  "count": 180,
+  "count": 181,
   "categories": [
     {
       "slug": "library",
@@ -9231,6 +9231,54 @@
       },
       "older": [],
       "downloads": 7
+    },
+    {
+      "fullName": "anthonyreimche/Welcome-Animations",
+      "description": "Something quiet to play with on the welcome screen: snow that…",
+      "stars": 0,
+      "createdAt": "2027-01-02T00:32:08Z",
+      "updatedAt": "2027-01-02T00:32:19Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-theme"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://avatars.githubusercontent.com/u/17351880?v=4",
+        "custom": false
+      },
+      "name": "Welcome Animations",
+      "categories": [
+        "theme"
+      ],
+      "type": null,
+      "keywords": [
+        "welcome",
+        "animation",
+        "snow",
+        "bokeh",
+        "background",
+        "festive",
+        "holiday",
+        "christmas",
+        "halloween",
+        "start",
+        "fun"
+      ],
+      "screenshots": [],
+      "groups": [],
+      "worksWith": [],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/Welcome-Animations/releases/download/v1.0.0/Welcome-Animations-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 0
     },
     {
       "fullName": "anthonyreimche/White-Balance",
