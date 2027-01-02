@@ -598,8 +598,8 @@
     },
     {
       "repo": "anthonyreimche/GMIC",
-      "version": "2.3.0",
-      "commit": "99b6bd6549270db6ae1e13a81719748e506464f2"
+      "version": "2.3.1",
+      "commit": "9fde171f47b00904987efe344c456b828c7abe58"
     },
     {
       "repo": "anthonyreimche/Graduated-Density",
@@ -708,8 +708,8 @@
     },
     {
       "repo": "anthonyreimche/Library-Groups",
-      "version": "1.0.0",
-      "commit": "e800c77d4b29949251aba6fbe71ce8ad0cdb3f77"
+      "version": "1.1.0",
+      "commit": "f2ace25d17721d916b18d1fdad4973b16a69632c"
     },
     {
       "repo": "anthonyreimche/Action-Recorder",
