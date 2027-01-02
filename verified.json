@@ -173,13 +173,13 @@
     },
     {
       "repo": "anthonyreimche/Virtual-Copies",
-      "version": "1.2.0",
-      "commit": "196b29ffb9e7b704dbf700944fbe6361df52dce8"
+      "version": "1.2.1",
+      "commit": "4b3d427802978ef39aee620645de0c60a7b5f4a6"
     },
     {
       "repo": "anthonyreimche/Web-Tools",
-      "version": "0.3.0",
-      "commit": "d6a11bdc139a1a89df7271d12953c39682751daf"
+      "version": "0.3.1",
+      "commit": "f37d2aa66ccb00783a5d9be08d026b760fd33d65"
     },
     {
       "repo": "OPGERUIMD97/safelight-claude-theme",
@@ -388,8 +388,8 @@
     },
     {
       "repo": "anthonyreimche/Export-Recipes",
-      "version": "1.2.0",
-      "commit": "3275c40397a67f682aee838d06b20195d946a585"
+      "version": "1.2.1",
+      "commit": "fecc09e0aa67a3268d58af7b62082cbf2b5219b0"
     },
     {
       "repo": "anthonyreimche/Exposure-Histogram",
@@ -658,13 +658,13 @@
     },
     {
       "repo": "anthonyreimche/Stacking-Tools",
-      "version": "2.8.1",
-      "commit": "f3dfcbd463305149d42ee8e407491bf878b2b980"
+      "version": "2.8.2",
+      "commit": "6187ea869df74c49b2e286bc0ae959ca9ab9c77f"
     },
     {
       "repo": "anthonyreimche/Studio-Collab",
-      "version": "1.2.1",
-      "commit": "4770688c448365b0f118c00543517f65901d182f"
+      "version": "1.2.2",
+      "commit": "f666ad71779be695247e34c1cba96618cd6e7cea"
     },
     {
       "repo": "anthonyreimche/Terminal",
