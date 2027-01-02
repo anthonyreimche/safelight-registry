@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:30:34.657Z",
+  "generatedAt": "2027-01-02T02:36:28.104Z",
   "topic": "safelight-extension",
   "count": 181,
   "categories": [
@@ -9290,7 +9290,7 @@
     },
     {
       "fullName": "anthonyreimche/Welcome-Animations",
-      "description": "Something quiet to play with on the welcome screen: snow that…",
+      "description": "Plays snow, bokeh and more behind your recent projects",
       "stars": 0,
       "createdAt": "2027-01-02T00:32:08Z",
       "updatedAt": "2027-01-02T00:32:19Z",
@@ -9322,7 +9322,9 @@
         "fun"
       ],
       "screenshots": [],
-      "groups": [],
+      "groups": [
+        "controls"
+      ],
       "worksWith": [],
       "latest": {
         "version": "1.0.0",
