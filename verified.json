@@ -33,8 +33,8 @@
     },
     {
       "repo": "anthonyreimche/Advanced-Library-Sort",
-      "version": "1.5.0",
-      "commit": "3743b77a478926d90b43165aa59c2967d1994a81"
+      "version": "1.5.1",
+      "commit": "d2fe93a9ddbefe95f7422cf8025e04495d1c2473"
     },
     {
       "repo": "anthonyreimche/Image-Comparison-Tools",
@@ -133,8 +133,8 @@
     },
     {
       "repo": "anthonyreimche/Custom-Input-Styling",
-      "version": "1.3.0",
-      "commit": "b666a3dda034eda43775c7584f0283e19cfc2a19"
+      "version": "1.3.1",
+      "commit": "d28267053125331bf9bc9db7293baae83d8fd15a"
     },
     {
       "repo": "anthonyreimche/Filmstrip",
@@ -328,13 +328,13 @@
     },
     {
       "repo": "anthonyreimche/Library-Filters",
-      "version": "1.4.0",
-      "commit": "f31f0e2fcbd3f29ae3a020a0fd75ac79b1f2b500"
+      "version": "1.4.1",
+      "commit": "986647d986aeccb955df8647501e16bd043413f0"
     },
     {
       "repo": "anthonyreimche/Keywords",
-      "version": "1.1.0",
-      "commit": "3200c13c4c19937f88caeb2119bcc47179326e86"
+      "version": "1.1.1",
+      "commit": "d4ab4998e0c2aeff8991bb4859acffcaf44be0a5"
     },
     {
       "repo": "anthonyreimche/Info",
@@ -753,8 +753,8 @@
     },
     {
       "repo": "anthonyreimche/Upscale",
-      "version": "1.0.0",
-      "commit": "7ed7caf17dac3e82a3e10fc31128832532371446"
+      "version": "1.0.1",
+      "commit": "32fd1e83ebf8b93dd4bb8ff0c0f68b0f20be5d6a"
     },
     {
       "repo": "anthonyreimche/Video-Clips",
@@ -773,8 +773,8 @@
     },
     {
       "repo": "anthonyreimche/AI-Select",
-      "version": "1.1.4",
-      "commit": "938b942b3ac08d1ef740e275515a617f60b4517f"
+      "version": "1.1.5",
+      "commit": "5e915f3b1348c16fa26c4050745a31e60556afae"
     },
     {
       "repo": "anthonyreimche/Blurs",
@@ -818,8 +818,8 @@
     },
     {
       "repo": "anthonyreimche/Keyframes",
-      "version": "1.1.0",
-      "commit": "c370028fe8749204fde6fa92760ac43cfd055f19"
+      "version": "1.1.1",
+      "commit": "0d529d622aa2dc68de30880f9cdceca5af239d37"
     },
     {
       "repo": "anthonyreimche/Panel-Switches",
@@ -833,13 +833,13 @@
     },
     {
       "repo": "anthonyreimche/Select-Background",
-      "version": "1.1.1",
-      "commit": "f16357fb7344e8c53abdce64cb3a508b4a809612"
+      "version": "1.1.2",
+      "commit": "107416d79a1f82341b8f6cd6c572e60d48b3eb69"
     },
     {
       "repo": "anthonyreimche/Select-Subject",
-      "version": "1.1.1",
-      "commit": "82b2ed2ee0406e30f3f22477a049a45b91bfce31"
+      "version": "1.1.2",
+      "commit": "ae66def015968338465fee103ec3487be656a77d"
     },
     {
       "repo": "anthonyreimche/Sessions",
