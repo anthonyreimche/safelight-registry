@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:21:29.517Z",
+  "generatedAt": "2027-01-02T07:23:57.651Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -776,11 +776,11 @@
       "worksWith": [],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Rendering@HEAD/media/clip-transforms.webp",
       "latest": {
-        "version": "1.3.2",
-        "tag": "v1.3.2",
+        "version": "1.3.3",
+        "tag": "v1.3.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Rendering/releases/download/v1.3.2/Advanced-Rendering-1.3.2.zip"
+          "https://github.com/anthonyreimche/Advanced-Rendering/releases/download/v1.3.3/Advanced-Rendering-1.3.3.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2450,7 +2450,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.1.0/Virtual-Copies-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.0.1/Virtual-Copies-1.0.1.zip"],"minAppVersion":"2.4.5"}
       ],
-      "downloads": 193
+      "downloads": 194
     },
     {
       "fullName": "anthonyreimche/Web-Tools",
@@ -2501,7 +2501,7 @@
         {"version":"0.2.2","tag":"v0.2.2","zips":["https://github.com/anthonyreimche/Web-Tools/releases/download/v0.2.2/Web-Tools-0.2.2.zip"],"minAppVersion":"3.2.5"},
         {"version":"0.2.1","tag":"v0.2.1","zips":["https://github.com/anthonyreimche/Web-Tools/releases/download/v0.2.1/Web-Tools-0.2.1.zip"],"minAppVersion":"2.4.4"}
       ],
-      "downloads": 133
+      "downloads": 134
     },
     {
       "fullName": "anthonyreimche/XMP-Tools",
@@ -5378,7 +5378,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.1.0/Export-Recipes-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.0.0/Export-Recipes-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 31
+      "downloads": 32
     },
     {
       "fullName": "anthonyreimche/Exposure-Histogram",
@@ -9220,7 +9220,7 @@
       "older": [
         {"version":"2.7.5","tag":"v2.7.5","zips":["https://github.com/anthonyreimche/Stacking-Tools/releases/download/v2.7.5/Stacking-Tools-2.7.5.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 19
+      "downloads": 20
     },
     {
       "fullName": "anthonyreimche/Studio-Collab",
@@ -9286,7 +9286,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.0.1/Studio-Collab-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.0.0/Studio-Collab-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 29
+      "downloads": 30
     },
     {
       "fullName": "anthonyreimche/Terminal",
