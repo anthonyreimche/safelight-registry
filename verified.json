@@ -73,8 +73,8 @@
     },
     {
       "repo": "anthonyreimche/XMP-Tools",
-      "version": "1.3.0",
-      "commit": "968f4395906c690053de1a21c0ab9247f6efbafa"
+      "version": "1.3.1",
+      "commit": "8ccf4905ea17a8b339f93a3434aa6875851642ab"
     },
     {
       "repo": "anthonyreimche/Continuous-2D-Color-Editor",
@@ -143,8 +143,8 @@
     },
     {
       "repo": "anthonyreimche/Hierarchical-Keywording",
-      "version": "1.1.1",
-      "commit": "2422e6d1fcd9e035c0fc29289c33e841d26eaa1b"
+      "version": "1.1.2",
+      "commit": "8d5bf1259c8ae762e33f6cf3cde7b0900dd29dee"
     },
     {
       "repo": "anthonyreimche/JPG-Tone-Match",
@@ -338,8 +338,8 @@
     },
     {
       "repo": "anthonyreimche/Info",
-      "version": "1.2.1",
-      "commit": "fcf082ffe57b85d0d81f058c6a0340e114054a88"
+      "version": "1.2.2",
+      "commit": "b56124e10f232b019d157353d4cb280f26e9ca26"
     },
     {
       "repo": "anthonyreimche/Export",
@@ -723,8 +723,8 @@
     },
     {
       "repo": "anthonyreimche/Offline-Copies",
-      "version": "1.1.1",
-      "commit": "624f4ab921ba83a20a7e3b8a14681185414c43e0"
+      "version": "1.1.2",
+      "commit": "bdba2d1b089e509505e88240058eebdbf3be5ac6"
     },
     {
       "repo": "anthonyreimche/Catalogue-Import",
@@ -743,8 +743,8 @@
     },
     {
       "repo": "anthonyreimche/Slideshow",
-      "version": "1.0.0",
-      "commit": "c75468b0e79ace79a3a949c312be0159ab1cb406"
+      "version": "1.0.1",
+      "commit": "da7660764afcb33b70915f4ac740bc614cbe77f0"
     },
     {
       "repo": "anthonyreimche/Portrait-Tools",
@@ -843,8 +843,8 @@
     },
     {
       "repo": "anthonyreimche/Sessions",
-      "version": "1.1.0",
-      "commit": "af50d4f0bd2e3772ca9cf2850475bb8962c8a01d"
+      "version": "1.1.1",
+      "commit": "84ec691926df5fa429ae5dbd91c86fc1a6a77377"
     },
     {
       "repo": "anthonyreimche/Sky-Replacement",
