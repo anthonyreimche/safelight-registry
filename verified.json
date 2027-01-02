@@ -273,13 +273,13 @@
     },
     {
       "repo": "anthonyreimche/Heal",
-      "version": "3.3.0",
-      "commit": "b8ac073e98d20b4a9dadc60fe0ba2e360f06d7d3"
+      "version": "3.3.1",
+      "commit": "3710419e6c5d5e4abf9ad2b01cede16c2ce4a7e9"
     },
     {
       "repo": "anthonyreimche/Masking",
-      "version": "3.7.0",
-      "commit": "fccb221fe3037651950273165104a768c53c60ff"
+      "version": "3.7.1",
+      "commit": "e1a533326d5f06850481fb0dd8bc69854c0d9bb9"
     },
     {
       "repo": "anthonyreimche/White-Balance",
