@@ -488,8 +488,8 @@
     },
     {
       "repo": "anthonyreimche/Sharpen-Edges",
-      "version": "1.1.0",
-      "commit": "99db11f2febd36108ca90fb9415ccb6ab9d8ec29"
+      "version": "1.1.1",
+      "commit": "8ee686d5ef2b1173194686846d704f7c581f117b"
     },
     {
       "repo": "anthonyreimche/Sharpen-Microcontrast",
@@ -578,8 +578,8 @@
     },
     {
       "repo": "anthonyreimche/Demosaic",
-      "version": "1.1.0",
-      "commit": "960ab36a3690f8af73bda467f880bc8f2a4eec14"
+      "version": "1.1.1",
+      "commit": "14e146568ec440e126c6ed8153b86c231731940d"
     },
     {
       "repo": "anthonyreimche/Film-Look",
@@ -733,8 +733,8 @@
     },
     {
       "repo": "anthonyreimche/Lens-Profile-Maker",
-      "version": "1.0.0",
-      "commit": "d2b86a882100ea8dcb2b3e7ed96e6687f965fa1f"
+      "version": "1.0.1",
+      "commit": "519ba71eafbc42bdef8be3c52d92cd5ecbcdfd9d"
     },
     {
       "repo": "anthonyreimche/Calendar",
