@@ -258,18 +258,18 @@
     },
     {
       "repo": "anthonyreimche/Histogram",
-      "version": "1.1.0",
-      "commit": "5988ade2ef2e3ec59dc6eb8707223d595dcd063a"
+      "version": "1.1.1",
+      "commit": "ba0430710dfe704764dc6d3279de280b64462fcb"
     },
     {
       "repo": "anthonyreimche/Transform",
-      "version": "3.3.0",
-      "commit": "fb51148eb0a9bc3b7c29b7a2435d9e152a49a518"
+      "version": "3.3.1",
+      "commit": "53a7e3d3975f9c45a34808a445781f922f2edb61"
     },
     {
       "repo": "anthonyreimche/Crop",
-      "version": "3.4.0",
-      "commit": "8c17adacf7f361ece98ef8f3fff60d7564e6c3d1"
+      "version": "3.4.1",
+      "commit": "6ee5663993020c1d5d0188b9f97fd395e568381e"
     },
     {
       "repo": "anthonyreimche/Heal",
@@ -283,13 +283,13 @@
     },
     {
       "repo": "anthonyreimche/White-Balance",
-      "version": "3.3.0",
-      "commit": "f31059708fb1179186516d51d49f70c62fc15008"
+      "version": "3.3.1",
+      "commit": "813bea1ef4044f2d70778a6a058ee4c4dd33ffd7"
     },
     {
       "repo": "anthonyreimche/Basic",
-      "version": "3.2.0",
-      "commit": "f98176b293f9abd5a5f223ea7e6af2f0a774d289"
+      "version": "3.2.1",
+      "commit": "023f3e800df3f464df4656d29e734afec8924179"
     },
     {
       "repo": "anthonyreimche/Tone-Curve",
@@ -298,28 +298,28 @@
     },
     {
       "repo": "anthonyreimche/Color-Grading",
-      "version": "3.3.0",
-      "commit": "60c2121e5d324d37a10a3336ee44aab7eb9c6edd"
+      "version": "3.3.1",
+      "commit": "33d4ffc973814c9fa18efabb5511e3a229812e65"
     },
     {
       "repo": "anthonyreimche/Detail",
-      "version": "3.1.0",
-      "commit": "13cac198c375a4ce86e6d3ba70e3b40f51577688"
+      "version": "3.1.1",
+      "commit": "e86ff31e39a45e1ed948e764f8b8c3eb0ae784ff"
     },
     {
       "repo": "anthonyreimche/Effects",
-      "version": "3.2.0",
-      "commit": "f3fb2385c1d8778208f46b0cd185217d045b7d34"
+      "version": "3.2.1",
+      "commit": "23cf1e9b1f22b65330383783c831b82a3cbf7b0d"
     },
     {
       "repo": "anthonyreimche/HSL",
-      "version": "3.3.0",
-      "commit": "d425da7b81369b16c7fdb96fb5a4ff202c2cb1b3"
+      "version": "3.3.1",
+      "commit": "f748d9e64361c941de49b1bbdaaf7870e56f4630"
     },
     {
       "repo": "anthonyreimche/Presets",
-      "version": "1.2.1",
-      "commit": "e9d2e585103fd394f0bb7bc528e1c2db75d0253e"
+      "version": "1.2.2",
+      "commit": "c6c6a684179491c7b8dba1c8bd1d7a673d3e841a"
     },
     {
       "repo": "anthonyreimche/Folders",
@@ -543,8 +543,8 @@
     },
     {
       "repo": "anthonyreimche/Burst-Detection",
-      "version": "1.1.1",
-      "commit": "111a2da477c61bf9ef276a8e951626e2a4542fad"
+      "version": "1.1.2",
+      "commit": "8aa81ec689bdbcf1b1cf35ac9a7eabb1ac070238"
     },
     {
       "repo": "anthonyreimche/Capture-Sharpening",
