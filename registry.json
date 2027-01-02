@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:45:26.166Z",
+  "generatedAt": "2027-01-02T02:48:35.142Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -845,17 +845,21 @@
         "channel-mixer",
         "film"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@main/media/clip-black-and-white.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "mono"
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.4.0",
-        "tag": "v1.4.0",
+        "version": "1.4.1",
+        "tag": "v1.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/BW-Tools/releases/download/v1.4.0/BW-Tools-1.4.0.zip"
+          "https://github.com/anthonyreimche/BW-Tools/releases/download/v1.4.1/BW-Tools-1.4.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8891,7 +8895,11 @@
         "rgb curve",
         "channel curve"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@main/media/clip-tone-curve.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@main/media/panel.webp"
+      ],
       "groups": [
         "exposure"
       ],
@@ -8899,11 +8907,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.3.0",
-        "tag": "v3.3.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.3.0/Tone-Curve-3.3.0.zip"
+          "https://github.com/anthonyreimche/Tone-Curve/releases/download/v3.3.1/Tone-Curve-3.3.1.zip"
         ],
         "minAppVersion": "3.2.12"
       },
