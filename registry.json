@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T04:34:06.392Z",
+  "generatedAt": "2027-01-02T04:56:10.677Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -303,7 +303,11 @@
         "lcp",
         "optical correction"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@main/media/clip-profile.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@main/media/panel.webp"
+      ],
       "groups": [
         "lens"
       ],
@@ -311,6 +315,7 @@
         "anthonyreimche/Fill-Edges",
         "anthonyreimche/Lens-Profile-Maker"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Lens-Correction@HEAD/media/clip-profile.webp",
       "latest": {
         "version": "1.6.1",
         "tag": "v1.6.1",
@@ -325,7 +330,7 @@
         {"version":"1.3.1","tag":"v1.3.1","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.3.1/Lens-Correction-1.3.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.2.5","tag":"v1.2.5","zips":["https://github.com/anthonyreimche/Lens-Correction/releases/download/v1.2.5/Lens-Correction-1.2.5.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 438
+      "downloads": 441
     },
     {
       "fullName": "digicrea/osp-rclip-bridge",
@@ -854,6 +859,7 @@
         "mono"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/BW-Tools@HEAD/media/clip-black-and-white.webp",
       "latest": {
         "version": "1.4.1",
         "tag": "v1.4.1",
@@ -1477,12 +1483,17 @@
         "browser",
         "list view"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@main/media/clip-step.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@main/media/panel.webp"
+      ],
       "groups": [
         "speed",
         "cull"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Filmstrip@HEAD/media/clip-step.webp",
       "latest": {
         "version": "1.4.2",
         "tag": "v1.4.2",
@@ -1495,7 +1506,7 @@
       "older": [
         {"version":"1.3.2","tag":"v1.3.2","zips":["https://github.com/anthonyreimche/Filmstrip/releases/download/v1.3.2/Filmstrip-1.3.2.zip"],"minAppVersion":"2.5.1"}
       ],
-      "downloads": 250
+      "downloads": 253
     },
     {
       "fullName": "anthonyreimche/Graphite-Theme",
@@ -1942,11 +1953,16 @@
         "compare",
         "off"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@main/media/clip-hold.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@main/media/panel.webp"
+      ],
       "groups": [
         "workspace"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Panel-Toggle@HEAD/media/clip-hold.webp",
       "latest": {
         "version": "1.3.1",
         "tag": "v1.3.1",
@@ -1960,7 +1976,7 @@
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.2.0/Panel-Toggle-1.2.0.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Panel-Toggle/releases/download/v1.0.1/Panel-Toggle-1.0.1.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 184
+      "downloads": 187
     },
     {
       "fullName": "anthonyreimche/Red-Eye-Correction",
@@ -2168,11 +2184,15 @@
         "contrast",
         "tactile"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Speed-Edit@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Speed-Edit@main/media/clip-wheel.webp"
+      ],
       "groups": [
         "speed"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Speed-Edit@HEAD/media/clip-wheel.webp",
       "latest": {
         "version": "1.2.1",
         "tag": "v1.2.1",
@@ -2187,7 +2207,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Speed-Edit/releases/download/v1.1.0/Speed-Edit-1.1.0.zip"],"minAppVersion":"3.2.0"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Speed-Edit/releases/download/v1.0.1/Speed-Edit-1.0.1.zip"],"minAppVersion":"2.4.5"}
       ],
-      "downloads": 154
+      "downloads": 157
     },
     {
       "fullName": "anthonyreimche/Spektrafilm-Support",
@@ -2845,6 +2865,7 @@
         "rendering"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/3D-Colorimetric-Film@HEAD/media/clip-auto-adjust.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -3182,6 +3203,7 @@
         "anthonyreimche/Hierarchical-Keywording",
         "anthonyreimche/Keywords"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@HEAD/media/clip-find.webp",
       "latest": {
         "version": "1.0.0",
         "tag": "v1.0.0",
@@ -3349,6 +3371,7 @@
         "rendering"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Base-Curve@HEAD/media/clip-curve.webp",
       "latest": {
         "version": "1.2.1",
         "tag": "v1.2.1",
@@ -3411,6 +3434,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@HEAD/media/clip-dawn.webp",
       "latest": {
         "version": "3.2.1",
         "tag": "v3.2.1",
@@ -3581,6 +3605,7 @@
         "blur"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Blurs@HEAD/media/clip-orton.webp",
       "latest": {
         "version": "1.1.2",
         "tag": "v1.1.2",
@@ -3639,6 +3664,7 @@
       "worksWith": [
         "anthonyreimche/Library"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@HEAD/media/clip-find.webp",
       "latest": {
         "version": "1.1.2",
         "tag": "v1.1.2",
@@ -4030,6 +4056,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@HEAD/media/clip-wheels.webp",
       "latest": {
         "version": "3.3.1",
         "tag": "v3.3.1",
@@ -4460,6 +4487,7 @@
         "anthonyreimche/Develop",
         "anthonyreimche/Fill-Edges"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@HEAD/media/clip-level.webp",
       "latest": {
         "version": "3.4.1",
         "tag": "v3.4.1",
@@ -4575,6 +4603,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@HEAD/media/clip-noise.webp",
       "latest": {
         "version": "3.1.1",
         "tag": "v3.1.1",
@@ -4822,13 +4851,18 @@
         "history",
         "edit"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@main/media/clip-undo.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@main/media/panel.webp"
+      ],
       "groups": [
         "compare"
       ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Edit-History@HEAD/media/clip-undo.webp",
       "latest": {
         "version": "1.2.2",
         "tag": "v1.2.2",
@@ -4842,7 +4876,7 @@
         {"version":"1.1.3","tag":"v1.1.3","zips":["https://github.com/anthonyreimche/Edit-History/releases/download/v1.1.3/Edit-History-1.1.3.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Edit-History/releases/download/v1.0.1/Edit-History-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 625
+      "downloads": 628
     },
     {
       "fullName": "anthonyreimche/Effects",
@@ -4882,6 +4916,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@HEAD/media/clip-vignette-and-grain.webp",
       "latest": {
         "version": "3.2.1",
         "tag": "v3.2.1",
@@ -4941,6 +4976,7 @@
         "mono"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Enlarger@HEAD/media/clip-print.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -5272,6 +5308,7 @@
         "film"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Film-Look@HEAD/media/clip-looks.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -5436,12 +5473,17 @@
         "culling",
         "overlay"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@main/media/clip-sharp.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@main/media/panel.webp"
+      ],
       "groups": [
         "check",
         "cull"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Focus-Mask@HEAD/media/clip-sharp.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -5456,7 +5498,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Focus-Mask/releases/download/v1.0.1/Focus-Mask-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Focus-Mask/releases/download/v1.0.0/Focus-Mask-1.0.0.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 51
+      "downloads": 54
     },
     {
       "fullName": "anthonyreimche/Folders",
@@ -5692,6 +5734,7 @@
         "blur"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glow@HEAD/media/clip-lamp.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -5904,6 +5947,7 @@
         "anthonyreimche/Develop",
         "anthonyreimche/Portrait-Tools"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@HEAD/media/clip-spots.webp",
       "latest": {
         "version": "3.3.2",
         "tag": "v3.3.2",
@@ -6107,6 +6151,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@HEAD/media/clip-drag.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -6215,6 +6260,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@HEAD/media/clip-target.webp",
       "latest": {
         "version": "3.3.1",
         "tag": "v3.3.1",
@@ -7147,6 +7193,7 @@
         "anthonyreimche/Select-Background",
         "anthonyreimche/Select-Subject"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@HEAD/media/clip-rocks.webp",
       "latest": {
         "version": "3.7.1",
         "tag": "v3.7.1",
@@ -7417,6 +7464,7 @@
         "rendering"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Parametric-Tone-Mappers@HEAD/media/clip-sigmoid.webp",
       "latest": {
         "version": "1.2.1",
         "tag": "v1.2.1",
@@ -7642,6 +7690,7 @@
         "anthonyreimche/Develop",
         "anthonyreimche/Action-Recorder"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@HEAD/media/clip-hover.webp",
       "latest": {
         "version": "1.2.2",
         "tag": "v1.2.2",
@@ -7743,13 +7792,18 @@
         "raw",
         "denoise"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@main/media/clip-threshold.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@main/media/panel.webp"
+      ],
       "groups": [
         "noise"
       ],
       "worksWith": [
         "anthonyreimche/Astrophotography"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/RAW-Denoise@HEAD/media/clip-threshold.webp",
       "latest": {
         "version": "1.3.1",
         "tag": "v1.3.1",
@@ -7764,7 +7818,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/RAW-Denoise/releases/download/v1.1.1/RAW-Denoise-1.1.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/RAW-Denoise/releases/download/v1.0.1/RAW-Denoise-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 72
+      "downloads": 77
     },
     {
       "fullName": "anthonyreimche/Reference-View",
@@ -8485,13 +8539,18 @@
         "compare",
         "edit"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@main/media/clip-looks.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@main/media/panel.webp"
+      ],
       "groups": [
         "compare"
       ],
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Snapshots@HEAD/media/clip-looks.webp",
       "latest": {
         "version": "1.1.1",
         "tag": "v1.1.1",
@@ -8506,7 +8565,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Snapshots/releases/download/v1.0.1/Snapshots-1.0.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Snapshots/releases/download/v1.0.0/Snapshots-1.0.0.zip"],"minAppVersion":"3.2.6"}
       ],
-      "downloads": 31
+      "downloads": 34
     },
     {
       "fullName": "anthonyreimche/Social-Export",
@@ -8937,6 +8996,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Tone-Curve@HEAD/media/clip-tone-curve.webp",
       "latest": {
         "version": "3.3.1",
         "tag": "v3.3.1",
@@ -9105,6 +9165,7 @@
         "anthonyreimche/Develop",
         "anthonyreimche/Fill-Edges"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@HEAD/media/clip-upright.webp",
       "latest": {
         "version": "3.3.2",
         "tag": "v3.3.2",
@@ -9120,7 +9181,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.1.0/Transform-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.0.1/Transform-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 634
+      "downloads": 635
     },
     {
       "fullName": "anthonyreimche/Upscale",
@@ -9483,6 +9544,7 @@
       "worksWith": [
         "anthonyreimche/Develop"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@HEAD/media/clip-picker.webp",
       "latest": {
         "version": "3.3.1",
         "tag": "v3.3.1",
@@ -9722,6 +9784,7 @@
         "filters"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/OPGERUIMD97/gmic-studio-bundle@HEAD/docs/screenshots/gmic-studio.jpg",
       "latest": {
         "version": "0.6.22",
         "tag": "v0.6.22",
