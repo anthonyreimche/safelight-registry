@@ -498,8 +498,8 @@
     },
     {
       "repo": "anthonyreimche/Skin-Tone-Brush",
-      "version": "1.3.0",
-      "commit": "77ccf3796b71ca644a123556a26e990702b98ab6"
+      "version": "1.3.1",
+      "commit": "913a1b72f992641c63829b62cb74fec53d3c13a5"
     },
     {
       "repo": "anthonyreimche/Tone-Equalizer",
@@ -538,8 +538,8 @@
     },
     {
       "repo": "anthonyreimche/Blur-Reduction",
-      "version": "1.2.0",
-      "commit": "bdb364eda4ad997af2fba65b93061ddb1a62db58"
+      "version": "1.2.1",
+      "commit": "a78de26fa2609e01b29bf1a5ba989a9acda7226f"
     },
     {
       "repo": "anthonyreimche/Burst-Detection",
