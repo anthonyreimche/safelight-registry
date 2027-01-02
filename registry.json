@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:22:01.089Z",
+  "generatedAt": "2027-01-02T06:22:59.827Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -4796,11 +4796,11 @@
       ],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Develop@HEAD/media/clip-zoom.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Develop/releases/download/v1.2.0/Develop-1.2.0.zip"
+          "https://github.com/anthonyreimche/Develop/releases/download/v1.2.1/Develop-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
