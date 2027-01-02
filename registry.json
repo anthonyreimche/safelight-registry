@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T04:56:10.677Z",
+  "generatedAt": "2027-01-02T05:07:36.280Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -911,7 +911,11 @@
         "target collection",
         "dam"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@main/media/clip-drag.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -920,12 +924,13 @@
         "anthonyreimche/Catalogue-Import",
         "anthonyreimche/Slideshow"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Collections@HEAD/media/clip-drag.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Collections/releases/download/v1.2.0/Collections-1.2.0.zip"
+          "https://github.com/anthonyreimche/Collections/releases/download/v1.2.1/Collections-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1431,18 +1436,23 @@
         "cleanup",
         "library"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@main/media/clip-scan.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@main/media/panel.webp"
+      ],
       "groups": [
         "cull",
         "import"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Duplicate-Photo-Detector@HEAD/media/clip-scan.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Duplicate-Photo-Detector/releases/download/v1.1.1/Duplicate-Photo-Detector-1.1.1.zip"
+          "https://github.com/anthonyreimche/Duplicate-Photo-Detector/releases/download/v1.1.2/Duplicate-Photo-Detector-1.1.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1843,7 +1853,11 @@
         "timeline",
         "organize"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@main/media/clip-months.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -1853,12 +1867,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Calendar"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library-Groups@HEAD/media/clip-months.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library-Groups/releases/download/v1.1.0/Library-Groups-1.1.0.zip"
+          "https://github.com/anthonyreimche/Library-Groups/releases/download/v1.1.1/Library-Groups-1.1.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -3308,7 +3323,11 @@
         "tripod",
         "tracker"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@main/media/clip-sky.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@main/media/panel.webp"
+      ],
       "groups": [
         "merge",
         "overlay"
@@ -3318,12 +3337,13 @@
         "anthonyreimche/RAW-Denoise",
         "anthonyreimche/Stacking-Tools"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Astrophotography@HEAD/media/clip-sky.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Astrophotography/releases/download/v1.0.0/Astrophotography-1.0.0.zip"
+          "https://github.com/anthonyreimche/Astrophotography/releases/download/v1.0.1/Astrophotography-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -3484,7 +3504,11 @@
         "event",
         "sync"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@main/media/clip-match.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@main/media/panel.webp"
+      ],
       "groups": [
         "match"
       ],
@@ -3492,12 +3516,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Keyframes"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Consistency@HEAD/media/clip-match.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.1.0/Batch-Consistency-1.1.0.zip"
+          "https://github.com/anthonyreimche/Batch-Consistency/releases/download/v1.1.1/Batch-Consistency-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3713,7 +3738,11 @@
         "filter",
         "count"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@main/media/clip-months.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -3722,12 +3751,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Library-Filters"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Calendar@HEAD/media/clip-months.webp",
       "latest": {
-        "version": "1.0.0",
-        "tag": "v1.0.0",
+        "version": "1.0.1",
+        "tag": "v1.0.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Calendar/releases/download/v1.0.0/Calendar-1.0.0.zip"
+          "https://github.com/anthonyreimche/Calendar/releases/download/v1.0.1/Calendar-1.0.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -3823,19 +3853,24 @@
         "hot folder",
         "wi-fi"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@main/media/clip-copy.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@main/media/panel.webp"
+      ],
       "groups": [
         "import"
       ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Card-Ingest@HEAD/media/clip-copy.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.3.0/Card-Ingest-1.3.0.zip"
+          "https://github.com/anthonyreimche/Card-Ingest/releases/download/v1.3.1/Card-Ingest-1.3.1.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -3887,7 +3922,9 @@
         "collections",
         "develop settings"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Catalogue-Import@main/media/panel.webp"
+      ],
       "groups": [
         "import",
         "switching"
@@ -3898,12 +3935,13 @@
         "anthonyreimche/Hierarchical-Keywording",
         "anthonyreimche/XMP-Tools"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Catalogue-Import@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.1/Catalogue-Import-1.1.1.zip"
+          "https://github.com/anthonyreimche/Catalogue-Import/releases/download/v1.1.2/Catalogue-Import-1.1.2.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -5192,19 +5230,22 @@
         "open with",
         "stack"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/External-Editor@main/media/panel.webp"
+      ],
       "groups": [
         "files"
       ],
       "worksWith": [
         "anthonyreimche/Library"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/External-Editor@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/External-Editor/releases/download/v1.0.2/External-Editor-1.0.2.zip"
+          "https://github.com/anthonyreimche/External-Editor/releases/download/v1.0.3/External-Editor-1.0.3.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -5530,7 +5571,11 @@
         "move",
         "rename"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@main/media/clip-move.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -5538,12 +5583,13 @@
         "anthonyreimche/Library",
         "anthonyreimche/Immich-Web-Folders"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Folders@HEAD/media/clip-move.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Folders/releases/download/v1.2.0/Folders-1.2.0.zip"
+          "https://github.com/anthonyreimche/Folders/releases/download/v1.2.1/Folders-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5830,19 +5876,22 @@
         "track",
         "location"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/GPS-Track@main/media/panel.webp"
+      ],
       "groups": [
         "places"
       ],
       "worksWith": [
         "anthonyreimche/Map"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/GPS-Track@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/GPS-Track/releases/download/v1.1.0/GPS-Track-1.1.0.zip"
+          "https://github.com/anthonyreimche/GPS-Track/releases/download/v1.1.1/GPS-Track-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6309,19 +6358,22 @@
         "library",
         "cloud"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Immich-Web-Folders@main/media/panel.webp"
+      ],
       "groups": [
         "import"
       ],
       "worksWith": [
         "anthonyreimche/Folders"
       ],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Immich-Web-Folders@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.2.0/Immich-Web-Folders-1.2.0.zip"
+          "https://github.com/anthonyreimche/Immich-Web-Folders/releases/download/v1.2.1/Immich-Web-Folders-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6786,7 +6838,11 @@
         "rating",
         "sort"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@main/media/clip-stars.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@main/media/panel.webp"
+      ],
       "groups": [
         "find"
       ],
@@ -6798,12 +6854,13 @@
         "anthonyreimche/Card-Ingest",
         "anthonyreimche/Export"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Library@HEAD/media/clip-stars.webp",
       "latest": {
-        "version": "1.2.1",
-        "tag": "v1.2.1",
+        "version": "1.2.2",
+        "tag": "v1.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Library/releases/download/v1.2.1/Library-1.2.1.zip"
+          "https://github.com/anthonyreimche/Library/releases/download/v1.2.2/Library-1.2.2.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -7071,17 +7128,22 @@
         "culling",
         "100%"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@main/media/clip-castle.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@main/media/panel.webp"
+      ],
       "groups": [
         "cull"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Magnifier-Loupe@HEAD/media/clip-castle.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.2.0/Magnifier-Loupe-1.2.0.zip"
+          "https://github.com/anthonyreimche/Magnifier-Loupe/releases/download/v1.2.1/Magnifier-Loupe-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
