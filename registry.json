@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:54:14.549Z",
+  "generatedAt": "2027-01-02T07:07:35.206Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -803,7 +803,11 @@
       ],
       "type": "panel",
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@main/media/clip-paste.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "match",
         "speed",
@@ -812,12 +816,13 @@
       "worksWith": [
         "anthonyreimche/Action-Recorder"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Batch-Tools@HEAD/media/clip-paste.webp",
       "latest": {
-        "version": "1.5.0",
-        "tag": "v1.5.0",
+        "version": "1.5.1",
+        "tag": "v1.5.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.5.0/Batch-Tools-1.5.0.zip"
+          "https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.5.1/Batch-Tools-1.5.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1345,7 +1350,7 @@
       "older": [
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Custom-Cursors/releases/download/v1.0.3/Custom-Cursors-1.0.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 143
+      "downloads": 146
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
@@ -1452,7 +1457,7 @@
         "minAppVersion": "2.4.3"
       },
       "older": [],
-      "downloads": 36
+      "downloads": 39
     },
     {
       "fullName": "anthonyreimche/Duplicate-Photo-Detector",
@@ -1608,7 +1613,7 @@
           "https://github.com/anthonyreimche/Graphite-Theme/releases/download/v1.0.2/Graphite-Theme-1.0.2.zip"
         ]
       },
-      "downloads": 42
+      "downloads": 45
     },
     {
       "fullName": "anthonyreimche/HDR-Editing",
@@ -1883,7 +1888,7 @@
           "https://github.com/anthonyreimche/Ivory-Theme/releases/download/v1.0.2/Ivory-Theme-1.0.2.zip"
         ]
       },
-      "downloads": 22
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/Library-Groups",
@@ -2141,18 +2146,23 @@
         "skin-tone",
         "color-grading"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@main/media/clip-hover.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@main/media/panel.webp"
+      ],
       "groups": [
         "accurate",
         "check"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Scopes@HEAD/media/clip-hover.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Scopes/releases/download/v1.1.0/Scopes-1.1.0.zip"
+          "https://github.com/anthonyreimche/Scopes/releases/download/v1.1.1/Scopes-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2202,7 +2212,7 @@
         "minAppVersion": "2.4.3"
       },
       "older": [],
-      "downloads": 27
+      "downloads": 30
     },
     {
       "fullName": "anthonyreimche/Solarized-Theme",
@@ -2246,7 +2256,7 @@
         "minAppVersion": "2.4.3"
       },
       "older": [],
-      "downloads": 21
+      "downloads": 24
     },
     {
       "fullName": "anthonyreimche/Speed-Edit",
@@ -2385,11 +2395,16 @@
         "alternate",
         "non-destructive"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@main/media/clip-second-version.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@main/media/panel.webp"
+      ],
       "groups": [
         "compare"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@HEAD/media/clip-second-version.webp",
       "latest": {
         "version": "1.2.0",
         "tag": "v1.2.0",
@@ -2433,11 +2448,14 @@
         "client",
         "web"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Web-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "share"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Web-Tools@HEAD/media/panel.webp",
       "latest": {
         "version": "0.3.0",
         "tag": "v0.3.0",
@@ -3031,7 +3049,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.1.0/Accessibility-1.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.4","tag":"v1.0.4","zips":["https://github.com/anthonyreimche/Accessibility/releases/download/v1.0.4/Accessibility-1.0.4.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 614
+      "downloads": 617
     },
     {
       "fullName": "anthonyreimche/Action-Recorder",
@@ -5262,7 +5280,11 @@
         "folder",
         "filename"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@main/media/clip-three-ways.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@main/media/panel.webp"
+      ],
       "groups": [
         "files"
       ],
@@ -5270,6 +5292,7 @@
         "anthonyreimche/Export",
         "anthonyreimche/Action-Recorder"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@HEAD/media/clip-three-ways.webp",
       "latest": {
         "version": "1.2.0",
         "tag": "v1.2.0",
@@ -5455,7 +5478,7 @@
         "minAppVersion": "3.3.1"
       },
       "older": [],
-      "downloads": 6
+      "downloads": 9
     },
     {
       "fullName": "anthonyreimche/Film-Look",
@@ -6269,7 +6292,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/High-Pass-Sharpen/releases/download/v1.0.3/High-Pass-Sharpen-1.0.3.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/High-Pass-Sharpen/releases/download/v1.0.2/High-Pass-Sharpen-1.0.2.zip"],"minAppVersion":"3.2.3"}
       ],
-      "downloads": 30
+      "downloads": 33
     },
     {
       "fullName": "anthonyreimche/Highlight-Inspection",
@@ -6691,17 +6714,22 @@
         "prophoto",
         "wide gamut"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@main/media/clip-assign.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@main/media/panel.webp"
+      ],
       "groups": [
         "accurate"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Input-Colour-Profiles@HEAD/media/clip-assign.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.1.0/Input-Colour-Profiles-1.1.0.zip"
+          "https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.1.1/Input-Colour-Profiles-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -7598,18 +7626,23 @@
         "burn",
         "colour"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@main/media/clip-tint.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@main/media/panel.webp"
+      ],
       "groups": [
         "grade",
         "overlay"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Paint-Layers@HEAD/media/clip-tint.webp",
       "latest": {
-        "version": "1.5.0",
-        "tag": "v1.5.0",
+        "version": "1.5.1",
+        "tag": "v1.5.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.5.0/Paint-Layers-1.5.0.zip"
+          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.5.1/Paint-Layers-1.5.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -8114,18 +8147,23 @@
         "consistency",
         "develop"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@main/media/clip-beside.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@main/media/panel.webp"
+      ],
       "groups": [
         "match",
         "compare"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Reference-View@HEAD/media/clip-beside.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Reference-View/releases/download/v1.1.0/Reference-View-1.1.0.zip"
+          "https://github.com/anthonyreimche/Reference-View/releases/download/v1.1.1/Reference-View-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8939,18 +8977,23 @@
         "gamut warning",
         "rendering intent"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@main/media/clip-paper.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@main/media/panel.webp"
+      ],
       "groups": [
         "accurate",
         "print"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Soft-Proofing@HEAD/media/clip-paper.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.1.0/Soft-Proofing-1.1.0.zip"
+          "https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.1.1/Soft-Proofing-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8999,7 +9042,11 @@
         "landscape",
         "opencv"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@main/media/clip-panorama.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@main/media/panel.webp"
+      ],
       "groups": [
         "merge"
       ],
@@ -9007,6 +9054,7 @@
         "anthonyreimche/Astrophotography",
         "anthonyreimche/Fill-Edges"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@HEAD/media/clip-panorama.webp",
       "latest": {
         "version": "2.8.1",
         "tag": "v2.8.1",
@@ -9061,12 +9109,15 @@
         "assign",
         "branches"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Studio-Collab@main/media/panel.webp"
+      ],
       "groups": [
         "cull",
         "share"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Studio-Collab@HEAD/media/panel.webp",
       "latest": {
         "version": "1.2.1",
         "tag": "v1.2.1",
@@ -9585,7 +9636,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/USM-and-RL-Sharpening/releases/download/v1.1.0/USM-and-RL-Sharpening-1.1.0.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/USM-and-RL-Sharpening/releases/download/v1.0.2/USM-and-RL-Sharpening-1.0.2.zip"],"minAppVersion":"3.2.2"}
       ],
-      "downloads": 52
+      "downloads": 55
     },
     {
       "fullName": "anthonyreimche/Video-Clips",
@@ -9702,7 +9753,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.1.1/Wavelet-Decompose-1.1.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.0.1/Wavelet-Decompose-1.0.1.zip"],"minAppVersion":"3.2.3"}
       ],
-      "downloads": 33
+      "downloads": 36
     },
     {
       "fullName": "anthonyreimche/Weighted-Colour",
@@ -9737,17 +9788,22 @@
         "palette",
         "selective colour"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@main/media/clip-grass.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@main/media/panel.webp"
+      ],
       "groups": [
         "grade"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Weighted-Colour@HEAD/media/clip-grass.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Weighted-Colour/releases/download/v1.1.0/Weighted-Colour-1.1.0.zip"
+          "https://github.com/anthonyreimche/Weighted-Colour/releases/download/v1.1.1/Weighted-Colour-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
