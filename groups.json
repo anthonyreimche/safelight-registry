@@ -87,6 +87,7 @@
       "extensions": [
         "anthonyreimche/Keywords",
         "anthonyreimche/Hierarchical-Keywording",
+        "anthonyreimche/AI-Keywords",
         "anthonyreimche/People"
       ]
     },
