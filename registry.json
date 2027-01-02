@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T06:22:59.827Z",
+  "generatedAt": "2027-01-02T06:54:14.549Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -1323,17 +1323,22 @@
         "theme",
         "accessibility"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@main/media/clip-eyedropper.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@main/media/panel.webp"
+      ],
       "groups": [
         "controls"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Custom-Cursors@HEAD/media/clip-eyedropper.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Custom-Cursors/releases/download/v1.1.0/Custom-Cursors-1.1.0.zip"
+          "https://github.com/anthonyreimche/Custom-Cursors/releases/download/v1.1.1/Custom-Cursors-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1427,17 +1432,22 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "dark-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Darkroom-Amber-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Darkroom-Amber-Theme/releases/download/v1.0.2/Darkroom-Amber-Theme-1.0.2.zip"
+          "https://github.com/anthonyreimche/Darkroom-Amber-Theme/releases/download/v1.0.3/Darkroom-Amber-Theme-1.0.3.zip"
         ],
         "minAppVersion": "2.4.3"
       },
@@ -1580,17 +1590,22 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "dark-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graphite-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Graphite-Theme/releases/download/v1.0.1/Graphite-Theme-1.0.1.zip"
+          "https://github.com/anthonyreimche/Graphite-Theme/releases/download/v1.0.2/Graphite-Theme-1.0.2.zip"
         ]
       },
       "downloads": 42
@@ -1765,7 +1780,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.1/Image-Comparison-Tools-1.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Image-Comparison-Tools/releases/download/v1.1.0/Image-Comparison-Tools-1.1.0.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 228
+      "downloads": 232
     },
     {
       "fullName": "anthonyreimche/Image-Warp",
@@ -1850,17 +1865,22 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "light-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Ivory-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Ivory-Theme/releases/download/v1.0.1/Ivory-Theme-1.0.1.zip"
+          "https://github.com/anthonyreimche/Ivory-Theme/releases/download/v1.0.2/Ivory-Theme-1.0.2.zip"
         ]
       },
       "downloads": 22
@@ -2162,17 +2182,22 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "dark-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Slate-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Slate-Theme/releases/download/v1.0.2/Slate-Theme-1.0.2.zip"
+          "https://github.com/anthonyreimche/Slate-Theme/releases/download/v1.0.3/Slate-Theme-1.0.3.zip"
         ],
         "minAppVersion": "2.4.3"
       },
@@ -2200,18 +2225,23 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "dark-themes",
         "light-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Solarized-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.0.2",
-        "tag": "v1.0.2",
+        "version": "1.0.3",
+        "tag": "v1.0.3",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Solarized-Theme/releases/download/v1.0.2/Solarized-Theme-1.0.2.zip"
+          "https://github.com/anthonyreimche/Solarized-Theme/releases/download/v1.0.3/Solarized-Theme-1.0.3.zip"
         ],
         "minAppVersion": "2.4.3"
       },
@@ -2976,17 +3006,23 @@
         "reduced motion",
         "keyboard"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/clip-contrast.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/clip-labels.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@main/media/panel.webp"
+      ],
       "groups": [
         "controls"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Accessibility@HEAD/media/clip-contrast.webp",
       "latest": {
-        "version": "1.3.0",
-        "tag": "v1.3.0",
+        "version": "1.3.1",
+        "tag": "v1.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Accessibility/releases/download/v1.3.0/Accessibility-1.3.0.zip"
+          "https://github.com/anthonyreimche/Accessibility/releases/download/v1.3.1/Accessibility-1.3.1.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -3823,7 +3859,7 @@
         "minAppVersion": "3.4.0"
       },
       "older": [],
-      "downloads": 6
+      "downloads": 7
     },
     {
       "fullName": "anthonyreimche/Capture-Sharpening",
@@ -4123,7 +4159,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.1/Clipping-Warning-1.0.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Clipping-Warning/releases/download/v1.0.0/Clipping-Warning-1.0.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 22
+      "downloads": 25
     },
     {
       "fullName": "anthonyreimche/Color-Grading",
@@ -4808,7 +4844,7 @@
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Develop/releases/download/v1.1.1/Develop-1.1.1.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Develop/releases/download/v1.1.0/Develop-1.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 653
+      "downloads": 656
     },
     {
       "fullName": "anthonyreimche/Developer-Tools",
@@ -4867,7 +4903,7 @@
         {"version":"1.1.2","tag":"v1.1.2","zips":["https://github.com/anthonyreimche/Developer-Tools/releases/download/v1.1.2/Developer-Tools-1.1.2.zip"],"minAppVersion":"3.2.7"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Developer-Tools/releases/download/v1.1.0/Developer-Tools-1.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 81
+      "downloads": 85
     },
     {
       "fullName": "anthonyreimche/DNG-Decoder",
@@ -5304,7 +5340,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Exposure-Histogram/releases/download/v1.0.2/Exposure-Histogram-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Exposure-Histogram/releases/download/v1.0.1/Exposure-Histogram-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 41
+      "downloads": 44
     },
     {
       "fullName": "anthonyreimche/External-Editor",
@@ -5396,7 +5432,11 @@
         "lens correction",
         "borders"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@main/media/clip-corners.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@main/media/panel.webp"
+      ],
       "groups": [],
       "worksWith": [
         "anthonyreimche/Lens-Correction",
@@ -5404,12 +5444,13 @@
         "anthonyreimche/Stacking-Tools",
         "anthonyreimche/Transform"
       ],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Fill-Edges@HEAD/media/clip-corners.webp",
       "latest": {
-        "version": "1.0.1",
-        "tag": "v1.0.1",
+        "version": "1.0.2",
+        "tag": "v1.0.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Fill-Edges/releases/download/v1.0.1/Fill-Edges-1.0.1.zip"
+          "https://github.com/anthonyreimche/Fill-Edges/releases/download/v1.0.2/Fill-Edges-1.0.2.zip"
         ],
         "minAppVersion": "3.3.1"
       },
@@ -5814,7 +5855,7 @@
       "older": [
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Git-History/releases/download/v1.0.0/Git-History-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 7
+      "downloads": 10
     },
     {
       "fullName": "anthonyreimche/Glass-Theme",
@@ -6205,17 +6246,22 @@
         "detail",
         "display-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@main/media/clip-amount.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@main/media/panel.webp"
+      ],
       "groups": [
         "sharpness"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/High-Pass-Sharpen@HEAD/media/clip-amount.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/High-Pass-Sharpen/releases/download/v1.1.0/High-Pass-Sharpen-1.1.0.zip"
+          "https://github.com/anthonyreimche/High-Pass-Sharpen/releases/download/v1.1.1/High-Pass-Sharpen-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6278,7 +6324,7 @@
       "older": [
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Highlight-Inspection/releases/download/v1.0.1/Highlight-Inspection-1.0.1.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 11
+      "downloads": 14
     },
     {
       "fullName": "anthonyreimche/Histogram",
@@ -6391,7 +6437,7 @@
         {"version":"1.2.1","tag":"v1.2.1","zips":["https://github.com/anthonyreimche/History/releases/download/v1.2.1/History-1.2.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/History/releases/download/v1.1.0/History-1.1.0.zip"],"minAppVersion":"3.2.5"}
       ],
-      "downloads": 71
+      "downloads": 74
     },
     {
       "fullName": "anthonyreimche/HSL",
@@ -7634,7 +7680,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Panel-Switches/releases/download/v1.1.0/Panel-Switches-1.1.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Panel-Switches/releases/download/v1.0.0/Panel-Switches-1.0.0.zip"],"minAppVersion":"3.2.9"}
       ],
-      "downloads": 25
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Parametric-Tone-Mappers",
@@ -9102,7 +9148,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Terminal/releases/download/v1.1.0/Terminal-1.1.0.zip"],"minAppVersion":"3.2.6"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Terminal/releases/download/v1.0.0/Terminal-1.0.0.zip"],"minAppVersion":"3.2.5"}
       ],
-      "downloads": 32
+      "downloads": 35
     },
     {
       "fullName": "anthonyreimche/Texture-Brushes",
@@ -9515,17 +9561,22 @@
         "halo control",
         "detail"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@main/media/clip-methods.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@main/media/panel.webp"
+      ],
       "groups": [
         "sharpness"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/USM-and-RL-Sharpening@HEAD/media/clip-methods.webp",
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/USM-and-RL-Sharpening/releases/download/v1.3.1/USM-and-RL-Sharpening-1.3.1.zip"
+          "https://github.com/anthonyreimche/USM-and-RL-Sharpening/releases/download/v1.3.2/USM-and-RL-Sharpening-1.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -9627,17 +9678,22 @@
         "detail",
         "display-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@main/media/clip-scales.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@main/media/panel.webp"
+      ],
       "groups": [
         "noise"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Wavelet-Decompose@HEAD/media/clip-scales.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.2.0/Wavelet-Decompose-1.2.0.zip"
+          "https://github.com/anthonyreimche/Wavelet-Decompose/releases/download/v1.2.1/Wavelet-Decompose-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
