@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T01:58:30.445Z",
+  "generatedAt": "2027-01-02T02:30:34.657Z",
   "topic": "safelight-extension",
   "count": 181,
   "categories": [
@@ -3325,7 +3325,11 @@
         "saturation",
         "auto tone"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@main/media/clip-dawn.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Basic@main/media/panel.webp"
+      ],
       "groups": [
         "exposure"
       ],
@@ -3333,11 +3337,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.2.0",
-        "tag": "v3.2.0",
+        "version": "3.2.1",
+        "tag": "v3.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Basic/releases/download/v3.2.0/Basic-3.2.0.zip"
+          "https://github.com/anthonyreimche/Basic/releases/download/v3.2.1/Basic-3.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3544,7 +3548,11 @@
         "stack",
         "library"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@main/media/clip-find.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Burst-Detection@main/media/panel.webp"
+      ],
       "groups": [
         "cull"
       ],
@@ -3552,11 +3560,11 @@
         "anthonyreimche/Library"
       ],
       "latest": {
-        "version": "1.1.1",
-        "tag": "v1.1.1",
+        "version": "1.1.2",
+        "tag": "v1.1.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.1.1/Burst-Detection-1.1.1.zip"
+          "https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.1.2/Burst-Detection-1.1.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -3931,7 +3939,11 @@
         "tint",
         "toning"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@main/media/clip-wheels.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Color-Grading@main/media/panel.webp"
+      ],
       "groups": [
         "grade"
       ],
@@ -3939,11 +3951,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.3.0",
-        "tag": "v3.3.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Color-Grading/releases/download/v3.3.0/Color-Grading-3.3.0.zip"
+          "https://github.com/anthonyreimche/Color-Grading/releases/download/v3.3.1/Color-Grading-3.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4355,7 +4367,12 @@
         "golden ratio",
         "composition"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/clip-crop.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/clip-level.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Crop@main/media/panel.webp"
+      ],
       "groups": [
         "retouch"
       ],
@@ -4364,11 +4381,11 @@
         "anthonyreimche/Fill-Edges"
       ],
       "latest": {
-        "version": "3.4.0",
-        "tag": "v3.4.0",
+        "version": "3.4.1",
+        "tag": "v3.4.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Crop/releases/download/v3.4.0/Crop-3.4.0.zip"
+          "https://github.com/anthonyreimche/Crop/releases/download/v3.4.1/Crop-3.4.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4465,7 +4482,12 @@
         "texture",
         "clarity"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/clip-noise.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/clip-edges.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Detail@main/media/panel.webp"
+      ],
       "groups": [
         "noise",
         "sharpness"
@@ -4474,11 +4496,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.1.0",
-        "tag": "v3.1.0",
+        "version": "3.1.1",
+        "tag": "v3.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Detail/releases/download/v3.1.0/Detail-3.1.0.zip"
+          "https://github.com/anthonyreimche/Detail/releases/download/v3.1.1/Detail-3.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4678,15 +4700,16 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.2.0",
+        "tag": "v1.2.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.1.0/Dodge-and-Burn-1.1.0.zip"
+          "https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.2.0/Dodge-and-Burn-1.2.0.zip"
         ],
-        "minAppVersion": "3.2.11"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.1.0/Dodge-and-Burn-1.1.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.0.0/Dodge-and-Burn-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
       "downloads": 23
@@ -4768,7 +4791,11 @@
         "film grain",
         "effects"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@main/media/clip-vignette-and-grain.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Effects@main/media/panel.webp"
+      ],
       "groups": [
         "film"
       ],
@@ -4776,11 +4803,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.2.0",
-        "tag": "v3.2.0",
+        "version": "3.2.1",
+        "tag": "v3.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Effects/releases/download/v3.2.0/Effects-3.2.0.zip"
+          "https://github.com/anthonyreimche/Effects/releases/download/v3.2.1/Effects-3.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5773,7 +5800,11 @@
         "blemish",
         "retouch"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@main/media/clip-spots.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Heal@main/media/panel.webp"
+      ],
       "groups": [
         "retouch"
       ],
@@ -5782,15 +5813,16 @@
         "anthonyreimche/Portrait-Tools"
       ],
       "latest": {
-        "version": "3.2.0",
-        "tag": "v3.2.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Heal/releases/download/v3.2.0/Heal-3.2.0.zip"
+          "https://github.com/anthonyreimche/Heal/releases/download/v3.3.1/Heal-3.3.1.zip"
         ],
-        "minAppVersion": "3.2.11"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.2.0/Heal-3.2.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"3.1.2","tag":"v3.1.2","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.2/Heal-3.1.2.zip"],"minAppVersion":"3.2.10"},
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.1/Heal-3.1.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.0/Heal-3.1.0.zip"],"minAppVersion":"3.2.8"},
@@ -5972,7 +6004,11 @@
         "levels",
         "tonal"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@main/media/clip-drag.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Histogram@main/media/panel.webp"
+      ],
       "groups": [
         "check"
       ],
@@ -5980,11 +6016,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Histogram/releases/download/v1.1.0/Histogram-1.1.0.zip"
+          "https://github.com/anthonyreimche/Histogram/releases/download/v1.1.1/Histogram-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6076,7 +6112,11 @@
         "luminance",
         "target tool"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@main/media/clip-target.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/HSL@main/media/panel.webp"
+      ],
       "groups": [
         "one-colour"
       ],
@@ -6084,11 +6124,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.3.0",
-        "tag": "v3.3.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/HSL/releases/download/v3.3.0/HSL-3.3.0.zip"
+          "https://github.com/anthonyreimche/HSL/releases/download/v3.3.1/HSL-3.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6998,7 +7038,11 @@
         "luminance range",
         "colour range"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@main/media/clip-rocks.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Masking@main/media/panel.webp"
+      ],
       "groups": [
         "select"
       ],
@@ -7011,15 +7055,16 @@
         "anthonyreimche/Select-Subject"
       ],
       "latest": {
-        "version": "3.6.1",
-        "tag": "v3.6.1",
+        "version": "3.7.1",
+        "tag": "v3.7.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Masking/releases/download/v3.6.1/Masking-3.6.1.zip"
+          "https://github.com/anthonyreimche/Masking/releases/download/v3.7.1/Masking-3.7.1.zip"
         ],
-        "minAppVersion": "3.2.12"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"3.6.1","tag":"v3.6.1","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.6.1/Masking-3.6.1.zip"],"minAppVersion":"3.2.12"},
         {"version":"3.3.0","tag":"v3.3.0","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.3.0/Masking-3.3.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.2.0/Masking-3.2.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"3.1.4","tag":"v3.1.4","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.1.4/Masking-3.1.4.zip"],"minAppVersion":"3.2.9"},
@@ -7167,15 +7212,16 @@
       ],
       "worksWith": [],
       "latest": {
-        "version": "1.4.0",
-        "tag": "v1.4.0",
+        "version": "1.5.0",
+        "tag": "v1.5.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.4.0/Paint-Layers-1.4.0.zip"
+          "https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.5.0/Paint-Layers-1.5.0.zip"
         ],
-        "minAppVersion": "3.2.11"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"1.4.0","tag":"v1.4.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.4.0/Paint-Layers-1.4.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"1.3.0","tag":"v1.3.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.3.0/Paint-Layers-1.3.0.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.2.1","tag":"v1.2.1","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.2.1/Paint-Layers-1.2.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.2.0/Paint-Layers-1.2.0.zip"],"minAppVersion":"3.2.8"},
@@ -7487,7 +7533,11 @@
         "export",
         "develop"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@main/media/clip-hover.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Presets@main/media/panel.webp"
+      ],
       "groups": [
         "reuse"
       ],
@@ -7496,11 +7546,11 @@
         "anthonyreimche/Action-Recorder"
       ],
       "latest": {
-        "version": "1.2.1",
-        "tag": "v1.2.1",
+        "version": "1.2.2",
+        "tag": "v1.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Presets/releases/download/v1.2.1/Presets-1.2.1.zip"
+          "https://github.com/anthonyreimche/Presets/releases/download/v1.2.2/Presets-1.2.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -8177,15 +8227,16 @@
         "anthonyreimche/Portrait-Tools"
       ],
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.3.0",
+        "tag": "v1.3.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.2.0/Skin-Tone-Brush-1.2.0.zip"
+          "https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.3.0/Skin-Tone-Brush-1.3.0.zip"
         ],
-        "minAppVersion": "3.2.11"
+        "minAppVersion": "3.4.0"
       },
       "older": [
+        {"version":"1.2.0","tag":"v1.2.0","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.2.0/Skin-Tone-Brush-1.2.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"1.1.2","tag":"v1.1.2","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.2/Skin-Tone-Brush-1.1.2.zip"],"minAppVersion":"3.2.10"},
         {"version":"1.1.1","tag":"v1.1.1","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.1/Skin-Tone-Brush-1.1.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.0/Skin-Tone-Brush-1.1.0.zip"],"minAppVersion":"3.2.8"},
@@ -8940,7 +8991,12 @@
         "verticals",
         "level"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/clip-upright.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/clip-guided.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Transform@main/media/panel.webp"
+      ],
       "groups": [
         "retouch"
       ],
@@ -8949,11 +9005,11 @@
         "anthonyreimche/Fill-Edges"
       ],
       "latest": {
-        "version": "3.3.0",
-        "tag": "v3.3.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Transform/releases/download/v3.3.0/Transform-3.3.0.zip"
+          "https://github.com/anthonyreimche/Transform/releases/download/v3.3.1/Transform-3.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -9313,7 +9369,11 @@
         "white balance presets",
         "chromatic adaptation"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@main/media/clip-picker.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/White-Balance@main/media/panel.webp"
+      ],
       "groups": [
         "accurate"
       ],
@@ -9321,11 +9381,11 @@
         "anthonyreimche/Develop"
       ],
       "latest": {
-        "version": "3.3.0",
-        "tag": "v3.3.0",
+        "version": "3.3.1",
+        "tag": "v3.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/White-Balance/releases/download/v3.3.0/White-Balance-3.3.0.zip"
+          "https://github.com/anthonyreimche/White-Balance/releases/download/v3.3.1/White-Balance-3.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
