@@ -263,8 +263,8 @@
     },
     {
       "repo": "anthonyreimche/Transform",
-      "version": "3.3.1",
-      "commit": "53a7e3d3975f9c45a34808a445781f922f2edb61"
+      "version": "3.3.2",
+      "commit": "2d51fb2d579b41b10882feb36a0238cfb7dd664c"
     },
     {
       "repo": "anthonyreimche/Crop",
@@ -273,8 +273,8 @@
     },
     {
       "repo": "anthonyreimche/Heal",
-      "version": "3.3.1",
-      "commit": "3710419e6c5d5e4abf9ad2b01cede16c2ce4a7e9"
+      "version": "3.3.2",
+      "commit": "49e234642fa999795897e37164142531ac4299fe"
     },
     {
       "repo": "anthonyreimche/Masking",
