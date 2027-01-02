@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:09:19.725Z",
+  "generatedAt": "2027-01-02T07:10:44.005Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -830,7 +830,7 @@
         {"version":"1.4.3","tag":"v1.4.3","zips":["https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.3/Batch-Tools-1.4.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.4.1","tag":"v1.4.1","zips":["https://github.com/anthonyreimche/Batch-Tools/releases/download/v1.4.1/Batch-Tools-1.4.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 155
+      "downloads": 157
     },
     {
       "fullName": "anthonyreimche/BW-Tools",
@@ -1350,7 +1350,7 @@
       "older": [
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Custom-Cursors/releases/download/v1.0.3/Custom-Cursors-1.0.3.zip"],"minAppVersion":"2.4.3"}
       ],
-      "downloads": 146
+      "downloads": 147
     },
     {
       "fullName": "anthonyreimche/Custom-Input-Styling",
@@ -2344,11 +2344,16 @@
         "halation",
         "grain"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@main/media/clip-stocks.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@main/media/panel.webp"
+      ],
       "groups": [
         "film"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Spektrafilm-Support@HEAD/media/clip-stocks.webp",
       "latest": {
         "version": "2.6.0",
         "tag": "v2.6.0",
@@ -3147,17 +3152,22 @@
         "clipping",
         "match exposure"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@main/media/clip-compression.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@main/media/panel.webp"
+      ],
       "groups": [
         "exposure"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Advanced-Exposure@HEAD/media/clip-compression.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.1.0/Advanced-Exposure-1.1.0.zip"
+          "https://github.com/anthonyreimche/Advanced-Exposure/releases/download/v1.1.1/Advanced-Exposure-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -4611,17 +4621,22 @@
         "colour",
         "tone"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@main/media/clip-sky.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@main/media/panel.webp"
+      ],
       "groups": [
         "select"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Control-Points@HEAD/media/clip-sky.webp",
       "latest": {
-        "version": "1.1.0",
-        "tag": "v1.1.0",
+        "version": "1.1.1",
+        "tag": "v1.1.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Control-Points/releases/download/v1.1.0/Control-Points-1.1.0.zip"
+          "https://github.com/anthonyreimche/Control-Points/releases/download/v1.1.1/Control-Points-1.1.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5000,17 +5015,22 @@
         "local adjustment",
         "retouch"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@main/media/clip-dodge.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@main/media/panel.webp"
+      ],
       "groups": [
         "light"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Dodge-and-Burn@HEAD/media/clip-dodge.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.2.0/Dodge-and-Burn-1.2.0.zip"
+          "https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.2.1/Dodge-and-Burn-1.2.1.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -5912,11 +5932,11 @@
       "worksWith": [],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@HEAD/media/clip-switch.webp",
       "latest": {
-        "version": "1.9.1",
-        "tag": "v1.9.1",
+        "version": "1.9.2",
+        "tag": "v1.9.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Glass-Theme/releases/download/v1.9.1/Glass-Theme-1.9.1.zip"
+          "https://github.com/anthonyreimche/Glass-Theme/releases/download/v1.9.2/Glass-Theme-1.9.2.zip"
         ],
         "minAppVersion": "3.2.3"
       },
@@ -6009,17 +6029,20 @@
         "scripts",
         "artistic"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/GMIC@main/media/panel.webp"
+      ],
       "groups": [
         "filters"
       ],
       "worksWith": [],
+      "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/GMIC@HEAD/media/panel.webp",
       "latest": {
-        "version": "2.3.1",
-        "tag": "v2.3.1",
+        "version": "2.3.2",
+        "tag": "v2.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/GMIC/releases/download/v2.3.1/GMIC-2.3.1.zip"
+          "https://github.com/anthonyreimche/GMIC/releases/download/v2.3.2/GMIC-2.3.2.zip"
         ],
         "minAppVersion": "3.4.0"
       },
@@ -6117,17 +6140,22 @@
         "tint",
         "scene-referred"
       ],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@main/media/clip-sky.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@main/media/panel.webp"
+      ],
       "groups": [
         "light"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Graduated-Density@HEAD/media/clip-sky.webp",
       "latest": {
-        "version": "1.3.1",
-        "tag": "v1.3.1",
+        "version": "1.3.2",
+        "tag": "v1.3.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Graduated-Density/releases/download/v1.3.1/Graduated-Density-1.3.1.zip"
+          "https://github.com/anthonyreimche/Graduated-Density/releases/download/v1.3.2/Graduated-Density-1.3.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -6743,7 +6771,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.1/Input-Colour-Profiles-1.0.1.zip"],"minAppVersion":"3.2.4"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Input-Colour-Profiles/releases/download/v1.0.0/Input-Colour-Profiles-1.0.0.zip"],"minAppVersion":"3.2.3"}
       ],
-      "downloads": 31
+      "downloads": 33
     },
     {
       "fullName": "anthonyreimche/JPG-Tone-Match",
@@ -7659,7 +7687,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.1.0/Paint-Layers-1.1.0.zip"],"minAppVersion":"3.2.5"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.0.0/Paint-Layers-1.0.0.zip"],"minAppVersion":"3.2.1"}
       ],
-      "downloads": 52
+      "downloads": 54
     },
     {
       "fullName": "anthonyreimche/Panel-Switches",
@@ -8176,7 +8204,7 @@
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.1/Reference-View-1.0.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Reference-View/releases/download/v1.0.0/Reference-View-1.0.0.zip"],"minAppVersion":"3.2.8"}
       ],
-      "downloads": 19
+      "downloads": 21
     },
     {
       "fullName": "anthonyreimche/Relight",
@@ -9007,7 +9035,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.0.2/Soft-Proofing-1.0.2.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Soft-Proofing/releases/download/v1.0.1/Soft-Proofing-1.0.1.zip"],"minAppVersion":"3.2.4"}
       ],
-      "downloads": 25
+      "downloads": 28
     },
     {
       "fullName": "anthonyreimche/Stacking-Tools",
@@ -9813,7 +9841,7 @@
         "minAppVersion": "3.2.11"
       },
       "older": [],
-      "downloads": 7
+      "downloads": 9
     },
     {
       "fullName": "anthonyreimche/Welcome-Animations",
