@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T07:07:35.206Z",
+  "generatedAt": "2027-01-02T07:09:19.725Z",
   "topic": "safelight-extension",
   "count": 182,
   "categories": [
@@ -2406,11 +2406,11 @@
       "worksWith": [],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Virtual-Copies@HEAD/media/clip-second-version.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.2.0/Virtual-Copies-1.2.0.zip"
+          "https://github.com/anthonyreimche/Virtual-Copies/releases/download/v1.2.1/Virtual-Copies-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -2457,11 +2457,11 @@
       "worksWith": [],
       "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Web-Tools@HEAD/media/panel.webp",
       "latest": {
-        "version": "0.3.0",
-        "tag": "v0.3.0",
+        "version": "0.3.1",
+        "tag": "v0.3.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Web-Tools/releases/download/v0.3.0/Web-Tools-0.3.0.zip"
+          "https://github.com/anthonyreimche/Web-Tools/releases/download/v0.3.1/Web-Tools-0.3.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5294,11 +5294,11 @@
       ],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Export-Recipes@HEAD/media/clip-three-ways.webp",
       "latest": {
-        "version": "1.2.0",
-        "tag": "v1.2.0",
+        "version": "1.2.1",
+        "tag": "v1.2.1",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.2.0/Export-Recipes-1.2.0.zip"
+          "https://github.com/anthonyreimche/Export-Recipes/releases/download/v1.2.1/Export-Recipes-1.2.1.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -5901,11 +5901,16 @@
       ],
       "type": null,
       "keywords": [],
-      "screenshots": [],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@main/media/clip-switch.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@main/media/panel.webp"
+      ],
       "groups": [
         "dark-themes"
       ],
       "worksWith": [],
+      "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Glass-Theme@HEAD/media/clip-switch.webp",
       "latest": {
         "version": "1.9.1",
         "tag": "v1.9.1",
@@ -9056,11 +9061,11 @@
       ],
       "clip": "https://cdn.jsdelivr.net/gh/anthonyreimche/Stacking-Tools@HEAD/media/clip-panorama.webp",
       "latest": {
-        "version": "2.8.1",
-        "tag": "v2.8.1",
+        "version": "2.8.2",
+        "tag": "v2.8.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Stacking-Tools/releases/download/v2.8.1/Stacking-Tools-2.8.1.zip"
+          "https://github.com/anthonyreimche/Stacking-Tools/releases/download/v2.8.2/Stacking-Tools-2.8.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -9119,11 +9124,11 @@
       "worksWith": [],
       "shot": "https://cdn.jsdelivr.net/gh/anthonyreimche/Studio-Collab@HEAD/media/panel.webp",
       "latest": {
-        "version": "1.2.1",
-        "tag": "v1.2.1",
+        "version": "1.2.2",
+        "tag": "v1.2.2",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.2.1/Studio-Collab-1.2.1.zip"
+          "https://github.com/anthonyreimche/Studio-Collab/releases/download/v1.2.2/Studio-Collab-1.2.2.zip"
         ],
         "minAppVersion": "3.2.11"
       },
