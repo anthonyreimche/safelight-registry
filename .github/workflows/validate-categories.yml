@@ -22,7 +22,9 @@ on:
       - validate-groups.mjs
       - validate-groups.test.mjs
       - build-registry.mjs
+      - description-media.mjs
       - build-registry.test.mjs
+      - description-media.test.mjs
       - .github/workflows/validate-categories.yml
   push:
     branches: [main]
@@ -40,7 +42,9 @@ on:
       - validate-groups.mjs
       - validate-groups.test.mjs
       - build-registry.mjs
+      - description-media.mjs
       - build-registry.test.mjs
+      - description-media.test.mjs
       - .github/workflows/validate-categories.yml
 
 # Read-only: the job only checks files out and runs the validator.
@@ -55,7 +59,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --test store-fields.test.mjs validate-categories.test.mjs validate-descriptions.test.mjs validate-groups.test.mjs build-registry.test.mjs
+      - run: node --test store-fields.test.mjs validate-categories.test.mjs validate-descriptions.test.mjs validate-groups.test.mjs build-registry.test.mjs description-media.test.mjs
       - run: node validate-categories.mjs
       - run: node validate-descriptions.mjs
       - run: node validate-groups.mjs
