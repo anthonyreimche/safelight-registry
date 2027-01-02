@@ -33,8 +33,8 @@
     },
     {
       "repo": "anthonyreimche/Advanced-Library-Sort",
-      "version": "1.4.1",
-      "commit": "079ca91ab0046716a12f8ce3127099106e3d8832"
+      "version": "1.5.0",
+      "commit": "3743b77a478926d90b43165aa59c2967d1994a81"
     },
     {
       "repo": "anthonyreimche/Image-Comparison-Tools",
@@ -905,6 +905,11 @@
       "repo": "anthonyreimche/Welcome-Animations",
       "version": "1.0.0",
       "commit": "06cfb08613bbc4f853c93c9a2139eeddd365d392"
+    },
+    {
+      "repo": "anthonyreimche/AI-Keywords",
+      "version": "1.0.0",
+      "commit": "fdce6c5d627c6fe7bc08f0a9bf27a5e05be53494"
     }
   ]
 }
