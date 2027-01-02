@@ -33,6 +33,7 @@ on:
       - build-registry.mjs
       - apply-changes.mjs
       - store-fields.mjs
+      - description-media.mjs
       - .github/workflows/build-registry.yml
 
 # Allow the job to commit the regenerated registry.json back to the repo.

@@ -23,6 +23,7 @@
 //         avatarUrl, thumbnail: { url, custom }, name?,
 //         categories: [slug], type: slug | null, keywords: [string],
 //         screenshots: [url], worksWith: ["owner/repo"],
+//         clip?, shot?: the description's first moving and first still picture,
 //         ai?: "local" | "server",
 //         deprecated?: { replacedBy: "owner/repo" | null, message: string | null },
 //         latest?: { version, from: "release", tag, zips, minAppVersion? }
@@ -58,6 +59,7 @@ import {
   resolveGroups,
   resolveType,
 } from "./store-fields.mjs";
+import { descriptionMedia } from "./description-media.mjs";
 
 const TOPIC = process.env.SAFELIGHT_TOPIC || "safelight-extension";
 const TOKEN = process.env.GITHUB_TOKEN || "";
@@ -714,6 +716,7 @@ async function main() {
     const key = r.full_name.toLowerCase();
     declared.set(key, own.declared);
     const versions = await versionFields(r.full_name, manifest, previous, knownNeeds.get(key));
+    const media = await descriptionMedia(r.full_name, previous);
     needs.set(key, versions.known);
     return {
       fullName: r.full_name,
@@ -727,6 +730,7 @@ async function main() {
       ...withCuratedDeprecation(own.fields, deprecated, r.full_name),
       groups: resolveGroups(r.full_name, own.fields.categories, storeConfig),
       worksWith: [],
+      ...media,
       ...versions.fields,
     };
   });
