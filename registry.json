@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-02T02:36:28.104Z",
+  "generatedAt": "2027-01-02T02:45:26.166Z",
   "topic": "safelight-extension",
-  "count": 181,
+  "count": 182,
   "categories": [
     {
       "slug": "library",
@@ -703,14 +703,15 @@
         "find"
       ],
       "worksWith": [
+        "anthonyreimche/AI-Keywords",
         "anthonyreimche/Library-Groups"
       ],
       "latest": {
-        "version": "1.4.1",
-        "tag": "v1.4.1",
+        "version": "1.5.0",
+        "tag": "v1.5.0",
         "from": "release",
         "zips": [
-          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.4.1/Advanced-Library-Sort-1.4.1.zip"
+          "https://github.com/anthonyreimche/Advanced-Library-Sort/releases/download/v1.5.0/Advanced-Library-Sort-1.5.0.zip"
         ],
         "minAppVersion": "3.2.11"
       },
@@ -1622,6 +1623,7 @@
         "keywords"
       ],
       "worksWith": [
+        "anthonyreimche/AI-Keywords",
         "anthonyreimche/Catalogue-Import",
         "anthonyreimche/People"
       ],
@@ -3124,6 +3126,65 @@
       "downloads": 5
     },
     {
+      "fullName": "anthonyreimche/AI-Keywords",
+      "description": "Suggests keywords for your photos, and finds photos when you…",
+      "stars": 0,
+      "createdAt": "2027-01-02T02:38:09Z",
+      "updatedAt": "2027-01-02T02:40:01Z",
+      "topics": [
+        "safelight-extension",
+        "safelight-library",
+        "safelight-metadata",
+        "safelight-panel"
+      ],
+      "avatarUrl": "https://avatars.githubusercontent.com/u/17351880?v=4",
+      "thumbnail": {
+        "url": "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/icon.jpg",
+        "custom": true
+      },
+      "name": "AI Keywords",
+      "categories": [
+        "library",
+        "metadata"
+      ],
+      "type": "panel",
+      "keywords": [
+        "keywords",
+        "tags",
+        "tagging",
+        "auto tag",
+        "search",
+        "find",
+        "describe",
+        "content",
+        "ai"
+      ],
+      "screenshots": [
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/still.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/clip-find.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/clip-suggest.webp",
+        "https://cdn.jsdelivr.net/gh/anthonyreimche/AI-Keywords@main/media/panel.png"
+      ],
+      "ai": "local",
+      "groups": [],
+      "worksWith": [
+        "anthonyreimche/Advanced-Library-Sort",
+        "anthonyreimche/Hierarchical-Keywording",
+        "anthonyreimche/Keywords"
+      ],
+      "latest": {
+        "version": "1.0.0",
+        "tag": "v1.0.0",
+        "from": "release",
+        "zips": [
+          "https://github.com/anthonyreimche/AI-Keywords/releases/download/v1.0.0/AI-Keywords-1.0.0.zip"
+        ],
+        "minAppVersion": "3.4.0"
+      },
+      "older": [],
+      "downloads": 0
+    },
+    {
       "fullName": "anthonyreimche/AI-Select",
       "description": "Masks the subject, sky, people, water, mountains or buildings",
       "stars": 0,
@@ -3349,7 +3410,7 @@
         {"version":"3.1.3","tag":"v3.1.3","zips":["https://github.com/anthonyreimche/Basic/releases/download/v3.1.3/Basic-3.1.3.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Basic/releases/download/v3.0.2/Basic-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 638
+      "downloads": 641
     },
     {
       "fullName": "anthonyreimche/Batch-Consistency",
@@ -3572,7 +3633,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.2/Burst-Detection-1.0.2.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Burst-Detection/releases/download/v1.0.0/Burst-Detection-1.0.0.zip"],"minAppVersion":"3.2.6"}
       ],
-      "downloads": 28
+      "downloads": 31
     },
     {
       "fullName": "anthonyreimche/Calendar",
@@ -3965,7 +4026,7 @@
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Color-Grading/releases/download/v3.1.1/Color-Grading-3.1.1.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Color-Grading/releases/download/v3.0.1/Color-Grading-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 621
+      "downloads": 624
     },
     {
       "fullName": "anthonyreimche/Colorise",
@@ -4395,7 +4456,7 @@
         {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/Crop/releases/download/v3.2.0/Crop-3.2.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Crop/releases/download/v3.1.0/Crop-3.1.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 684
+      "downloads": 687
     },
     {
       "fullName": "anthonyreimche/Demosaic",
@@ -4507,7 +4568,7 @@
       "older": [
         {"version":"3.0.3","tag":"v3.0.3","zips":["https://github.com/anthonyreimche/Detail/releases/download/v3.0.3/Detail-3.0.3.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 614
+      "downloads": 617
     },
     {
       "fullName": "anthonyreimche/Develop",
@@ -4712,7 +4773,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.1.0/Dodge-and-Burn-1.1.0.zip"],"minAppVersion":"3.2.11"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Dodge-and-Burn/releases/download/v1.0.0/Dodge-and-Burn-1.0.0.zip"],"minAppVersion":"3.2.10"}
       ],
-      "downloads": 23
+      "downloads": 26
     },
     {
       "fullName": "anthonyreimche/Edit-History",
@@ -4815,7 +4876,7 @@
         {"version":"3.1.2","tag":"v3.1.2","zips":["https://github.com/anthonyreimche/Effects/releases/download/v3.1.2/Effects-3.1.2.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Effects/releases/download/v3.0.2/Effects-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 617
+      "downloads": 620
     },
     {
       "fullName": "anthonyreimche/Enlarger",
@@ -5828,7 +5889,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.1.0/Heal-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Heal/releases/download/v3.0.1/Heal-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 633
+      "downloads": 640
     },
     {
       "fullName": "anthonyreimche/HEIC-Decoder",
@@ -6028,7 +6089,7 @@
         {"version":"1.0.3","tag":"v1.0.3","zips":["https://github.com/anthonyreimche/Histogram/releases/download/v1.0.3/Histogram-1.0.3.zip"],"minAppVersion":"3.2.9"},
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Histogram/releases/download/v1.0.2/Histogram-1.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 597
+      "downloads": 600
     },
     {
       "fullName": "anthonyreimche/History",
@@ -6138,7 +6199,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/HSL/releases/download/v3.1.0/HSL-3.1.0.zip"],"minAppVersion":"3.2.1"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/HSL/releases/download/v3.0.1/HSL-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 633
+      "downloads": 636
     },
     {
       "fullName": "anthonyreimche/Immich-Web-Folders",
@@ -6492,6 +6553,7 @@
       ],
       "worksWith": [
         "anthonyreimche/Library",
+        "anthonyreimche/AI-Keywords",
         "anthonyreimche/People"
       ],
       "latest": {
@@ -7071,7 +7133,7 @@
         {"version":"3.1.1","tag":"v3.1.1","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.1.1/Masking-3.1.1.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.2","tag":"v3.0.2","zips":["https://github.com/anthonyreimche/Masking/releases/download/v3.0.2/Masking-3.0.2.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 709
+      "downloads": 716
     },
     {
       "fullName": "anthonyreimche/Netpbm-Decoder",
@@ -7228,7 +7290,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.1.0/Paint-Layers-1.1.0.zip"],"minAppVersion":"3.2.5"},
         {"version":"1.0.0","tag":"v1.0.0","zips":["https://github.com/anthonyreimche/Paint-Layers/releases/download/v1.0.0/Paint-Layers-1.0.0.zip"],"minAppVersion":"3.2.1"}
       ],
-      "downloads": 49
+      "downloads": 52
     },
     {
       "fullName": "anthonyreimche/Panel-Switches",
@@ -7560,7 +7622,7 @@
         {"version":"1.0.2","tag":"v1.0.2","zips":["https://github.com/anthonyreimche/Presets/releases/download/v1.0.2/Presets-1.0.2.zip"],"minAppVersion":"3.2.4"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Presets/releases/download/v1.0.1/Presets-1.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 612
+      "downloads": 615
     },
     {
       "fullName": "anthonyreimche/Pyramid-Local-Contrast",
@@ -8242,7 +8304,7 @@
         {"version":"1.1.0","tag":"v1.1.0","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.1.0/Skin-Tone-Brush-1.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"1.0.1","tag":"v1.0.1","zips":["https://github.com/anthonyreimche/Skin-Tone-Brush/releases/download/v1.0.1/Skin-Tone-Brush-1.0.1.zip"],"minAppVersion":"3.2.3"}
       ],
-      "downloads": 35
+      "downloads": 38
     },
     {
       "fullName": "anthonyreimche/Sky-Replacement",
@@ -9019,7 +9081,7 @@
         {"version":"3.1.0","tag":"v3.1.0","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.1.0/Transform-3.1.0.zip"],"minAppVersion":"3.2.8"},
         {"version":"3.0.1","tag":"v3.0.1","zips":["https://github.com/anthonyreimche/Transform/releases/download/v3.0.1/Transform-3.0.1.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 629
+      "downloads": 632
     },
     {
       "fullName": "anthonyreimche/Upscale",
@@ -9396,7 +9458,7 @@
         {"version":"3.2.1","tag":"v3.2.1","zips":["https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.1/White-Balance-3.2.1.zip"],"minAppVersion":"3.2.9"},
         {"version":"3.2.0","tag":"v3.2.0","zips":["https://github.com/anthonyreimche/White-Balance/releases/download/v3.2.0/White-Balance-3.2.0.zip"],"minAppVersion":"3.2.0"}
       ],
-      "downloads": 653
+      "downloads": 656
     },
     {
       "fullName": "anthonyreimche/Zones",
